@@ -4,7 +4,7 @@ import { BookOpen, Bookmark, Check, ChevronRight, CircleCheck, Cloud, Download, 
 import { seed, materialKey, type Pattern, type Material } from "./patterns";
 import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./material-canonical";
 import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
-import {type StockEntry,stockMaterial,stockKey,validStock,parseStock,mergeStock} from "./inventory-stock";
+import {type StockEntry,stockMaterial,stockKey,validStock,parseStock} from "./inventory-stock";
 import { patternMedia, photoSearch, safeHttp, videoId } from "./pattern-media";
 import { materialReadiness, missingPrimaryKeys } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, type ColorRecipe } from "./streamer-colorways";
@@ -100,6 +100,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const [notice,setNotice]=useState("");
  const [stockForm,setStockForm]=useState<string|null>(null);
  const [stockError,setStockError]=useState("");
+ const [stockSaving,setStockSaving]=useState(false);
  const queue=useRef(Promise.resolve());
  const lastSaved=useRef("");
  const saveSerial=useRef(0);
@@ -115,25 +116,29 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
   }catch{setSync("load-error");setReady(false)}
  };
  useEffect(()=>{active.current=true; if(initialUser)void load(); return()=>{active.current=false}},[]);
- const scheduleSave=(snapshot:State)=>{
+ const scheduleSave=(snapshot:State,replace=false)=>{
   const serialized=JSON.stringify(snapshot);
   const version=++saveSerial.current;
   setSync("saving");
   queue.current=queue.current.catch(()=>{}).then(async()=>{
    try{
-    const r=await fetch("/api/library",{method:"PUT",headers:{"Content-Type":"application/json"},body:serialized}); if(r.status===401){if(active.current){setSessionUser(null);setReady(false);}throw Error();} if(!r.ok)throw Error();
+    const r=await fetch("/api/library",{method:"PUT",headers:{"Content-Type":"application/json",...(replace?{"X-Flybrary-Replace":"backup"}:{})},body:serialized}); if(r.status===401){if(active.current){setSessionUser(null);setReady(false);}throw Error();} if(!r.ok)throw Error();
+    const j=await r.json() as {state?:unknown};
     lastSaved.current=serialized;
-    if(active.current&&version===saveSerial.current)setSync("saved");
+    if(active.current&&version===saveSerial.current){
+     if(validState(j.state)){const saved={...j.state,owned:normalizeOwnedKeys(j.state.owned)};stateRef.current=saved;setState(saved);lastSaved.current=JSON.stringify(saved);}
+     setSync("saved");
+    }
    }catch{if(active.current&&version===saveSerial.current)setSync("error")}
   })
  };
  const stateRef=useRef(state);
  useEffect(()=>{stateRef.current=state},[state]);
- const update=(fn:(s:State)=>State)=>{
+ const update=(fn:(s:State)=>State,replace=false)=>{
   if(!ready){setNotice("Library sync is unavailable. Try loading again before making changes.");return;}
   const changed=fn(stateRef.current);
   const next={...changed,owned:normalizeOwnedKeys(changed.owned)};
-  stateRef.current=next; setState(next);scheduleSave(next);
+  stateRef.current=next; setState(next);scheduleSave(next,replace);
  };
  const toggle=(kind:"favorites"|"tied"|"owned",id:string)=>update(s=>({...s,[kind]:s[kind].includes(id)?s[kind].filter(x=>x!==id):[...s[kind],id]}));
  const patterns=useMemo(()=>[...seed,...state.custom].filter(p=>!state.hidden.includes(p.id)),[state.custom,state.hidden]);
@@ -242,16 +247,25 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
   const blob=new Blob([JSON.stringify({version:1,state:stateRef.current},null,2)],{type:"application/json"});
   const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="flybrary-backup.json";a.click();URL.revokeObjectURL(url);
  };
- const saveStock=(e:React.FormEvent)=>{
-  e.preventDefault();if(stockForm===null||!ready)return;
+ const saveStock=async(e:React.FormEvent)=>{
+  e.preventDefault();if(stockForm===null||!ready||stockSaving)return;
   try{
    const added=parseStock(stockForm);
    const distinct=new Set(added.map(stockKey));
-   update(s=>({...s,stock:mergeStock(s.stock||[],added),owned:[...new Set([...s.owned,...distinct])]}));
+   setStockSaving(true);setStockError("");
+   await queue.current.catch(()=>{});
+   setSync("saving");
+   const response=await fetch("/api/library",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({stock:added})});
+   const data=await response.json() as {state?:unknown;error?:string};
+   if(!response.ok||!validState(data.state))throw new Error(data.error||"Could not save materials.");
+   const saved={...data.state,owned:normalizeOwnedKeys(data.state.owned)};
+   // Confirm the server returned every added entry before closing the form.
+   if([...distinct].some(key=>!saved.owned.includes(key)))throw new Error("Some materials were not saved. Please retry.");
+   stateRef.current=saved;setState(saved);lastSaved.current=JSON.stringify(saved);setSync("saved");
    setStockForm(null);setStockError("");setOnlyMissing(false);setTypeFilter("All types");setCollection("All collections");setMaterialFilter("");setOpenMaterialTypes(["Beads & weights"]);setNotice(distinct.size+" materials added or marked owned.");
-  }catch(err){setStockError(err instanceof Error?err.message:"Could not import materials.")}
+  }catch(err){setStockError(err instanceof Error?err.message:"Could not import materials.");setSync("error")}finally{setStockSaving(false)}
  };
- const importData=async(e:React.ChangeEvent<HTMLInputElement>)=>{try{const f=e.target.files?.[0];if(!f)return;const j=JSON.parse(await f.text());if(!validState(j.state))throw Error();if(!confirm("Replace your saved recipes, favorites, notes and material inventory with this backup?"))return;update(()=>j.state);setNotice("Backup imported.");}catch{setNotice("That file is not a valid Flybrary backup.")}finally{e.target.value=""}};
+ const importData=async(e:React.ChangeEvent<HTMLInputElement>)=>{try{const f=e.target.files?.[0];if(!f)return;const j=JSON.parse(await f.text());if(!validState(j.state))throw Error();if(!confirm("Replace your saved recipes, favorites, notes and material inventory with this backup?"))return;update(()=>j.state,true);setNotice("Backup imported.");}catch{setNotice("That file is not a valid Flybrary backup.")}finally{e.target.value=""}};
  useEffect(()=>{const close=(e:KeyboardEvent)=>{if(e.key==="Escape"){if(form){setForm(null)}else if(selected){setSelected(null)}else setNav(false)}};window.addEventListener("keydown",close);return()=>window.removeEventListener("keydown",close)},[selected,form]);
  const title=view==="home"?"Home":view==="materials"?"Materials":view==="favorites"?"Favorites":view==="tied"?"Tied patterns":category!=="All patterns"?(collection==="All collections"?plural(category):collection+" / "+plural(category)):collection==="All collections"?"All recipes":collection;
  const [copied,setCopied]=useState(false);
@@ -340,7 +354,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    <div className="detail-section"><h2>My notes</h2><textarea placeholder="Bead sizes, favorite colors, tying tweaks, or where it worked..." value={state.notes[current.id]||""} onChange={e=>update(s=>({...s,notes:{...s.notes,[current.id]:e.target.value}}))} disabled={!ready}/></div>
    {current.custom&&<div className="custom-actions"><button className="secondary" onClick={()=>edit(current)}><Pencil size={16}/> Edit recipe</button><button className="danger" onClick={()=>{if(confirm("Delete this custom recipe?")){update(s=>({...s,custom:s.custom.filter(p=>p.id!==current.id)}));setSelected(null)}}}><Trash2 size={16}/> Delete recipe</button></div>}
   </section></div>}
-  {stockForm!==null&&<div className="modal-backdrop form-overlay" onClick={()=>setStockForm(null)}><section className="form-modal" role="dialog" aria-modal="true" aria-label="Add materials" onClick={e=>e.stopPropagation()}><div className="detail-top"><h2>Add materials</h2><button className="iconbtn" aria-label="Close material form" onClick={()=>setStockForm(null)}><X size={22}/></button></div><form onSubmit={saveStock}><label>Materials <small>One per line: material | color and size | brand (optional) | notes (optional)</small><textarea rows={12} required value={stockForm} onChange={e=>setStockForm(e.target.value)} placeholder={"Slotted Tungsten Beads | Gold · 2.8 mm | Hareline | 20 pack\nUNI-Thread | Olive · 8/0 | UNI"}/></label>{stockError&&<p className="warning" role="alert">{stockError}</p>}<div className="form-actions"><button type="button" className="secondary" onClick={()=>setStockForm(null)}>Cancel</button><button type="submit" className="primary" disabled={!ready}><Check size={17}/> Save materials</button></div></form></section></div>}
+  {stockForm!==null&&<div className="modal-backdrop form-overlay" onClick={()=>{if(!stockSaving)setStockForm(null)}}><section className="form-modal" role="dialog" aria-modal="true" aria-label="Add materials" onClick={e=>e.stopPropagation()}><div className="detail-top"><h2>Add materials</h2><button className="iconbtn" aria-label="Close material form" disabled={stockSaving} onClick={()=>setStockForm(null)}><X size={22}/></button></div><form onSubmit={saveStock}><label>Materials <small>One per line: material | color and size | brand (optional) | notes (optional)</small><textarea rows={12} required disabled={stockSaving} value={stockForm} onChange={e=>setStockForm(e.target.value)} placeholder={"Slotted Tungsten Beads | Gold · 2.8 mm | Hareline | 20 pack\nUNI-Thread | Olive · 8/0 | UNI"}/></label>{stockError&&<p className="warning" role="alert">{stockError}</p>}<div className="form-actions"><button type="button" className="secondary" disabled={stockSaving} onClick={()=>setStockForm(null)}>Cancel</button><button type="submit" className="primary" disabled={!ready||stockSaving}><Check size={17}/> {stockSaving?"Saving materials…":"Save materials"}</button></div></form></section></div>}
   {form&&<div className="modal-backdrop form-overlay" onClick={()=>setForm(null)}><section className="form-modal" role="dialog" aria-modal="true" aria-label="Add recipe" onClick={e=>e.stopPropagation()}><div className="detail-top"><h2>{editing?"Edit recipe":"Add a recipe"}</h2><button className="iconbtn" aria-label="Close form" onClick={()=>setForm(null)}><X size={22}/></button></div><form onSubmit={saveForm}><label>Pattern name<input required value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="e.g. Olive Zebra Midge"/></label><div className="form-grid"><label>Collection<input required list="collection-options" value={form.collection} onChange={e=>setForm({...form,collection:e.target.value})}/><datalist id="collection-options">{collections.map(c=><option key={c} value={c}/>)}</datalist></label><label>Category<select value={form.category} onChange={e=>setForm({...form,category:e.target.value})}>{cats.slice(1).map(c=><option key={c}>{c}</option>)}</select></label></div><div className="form-grid"><label>Hook sizes<input value={form.size} onChange={e=>setForm({...form,size:e.target.value})} placeholder="#16–20"/></label><label>Source URL<input type="url" value={form.source} onChange={e=>setForm({...form,source:e.target.value})} placeholder="https://..."/></label></div><label>Description<input value={form.summary} onChange={e=>setForm({...form,summary:e.target.value})} placeholder="Short pattern description"/></label><label>Materials <small>One per line: role | material | color or size</small><textarea rows={5} value={form.materials} onChange={e=>setForm({...form,materials:e.target.value})} placeholder={"Hook | Fulling Mill 5125 | #18\nBead | TFF slotted tungsten bead | Copper"}/></label><label>Tying steps <small>One step per line.</small><textarea rows={5} value={form.steps} onChange={e=>setForm({...form,steps:e.target.value})} placeholder="Start the thread behind the bead..."/></label><div className="form-actions"><button type="button" className="secondary" onClick={()=>setForm(null)}>Cancel</button><button type="submit" className="primary" disabled={!ready}><Check size={17}/> Save recipe</button></div></form></section></div>}
  </div>
 }
