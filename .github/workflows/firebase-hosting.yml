@@ -1,0 +1,39 @@
+name: Deploy Flybrary to Firebase Hosting
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: flybrary-firebase-hosting
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node scripts/test-material-canonical.cjs
+      - run: npm run build:firebase
+      - name: Install Firebase CLI
+        run: npm install --prefix "$RUNNER_TEMP/firebase-cli" --no-audit --no-fund firebase-tools@16.0.1
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3
+        with:
+          project_id: flybrary-2dogz
+          workload_identity_provider: projects/979326672780/locations/global/workloadIdentityPools/github-actions/providers/flybrary
+          service_account: flybrary-hosting-ci@flybrary-2dogz.iam.gserviceaccount.com
+      - name: Deploy live Hosting site
+        run: '"$RUNNER_TEMP/firebase-cli/node_modules/.bin/firebase" deploy --only hosting --project flybrary-2dogz --non-interactive --message "$GITHUB_SHA"'

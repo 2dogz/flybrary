@@ -42,6 +42,8 @@ yarn-error.log*
 /work/
 /Flybrary.bundle
 firebase-debug*.log
+/.firebase/
+/gha-creds-*.json
 
 # OS metadata
 .DS_Store
