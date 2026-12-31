@@ -1,5 +1,5 @@
 import type { Material } from "./patterns";
-import {normalizeSlottedBead} from "./bead-canonical";
+import {normalizeRoundBead,normalizeSlottedBead} from "./bead-canonical";
 
 // Stock identity is independent of a material's role in a recipe. Keep recipe
 // text untouched; normalize only the inventory, ownership and shopping keys.
@@ -30,7 +30,7 @@ const aliasGroups: Record<string, string[]> = {
   "Pine Squirrel Strips": ["pine squirrel strip", "pine squirrel strips", "pine squirrel zonker"],
   "Rabbit Zonker Strips": ["rabbit zonker strip", "rabbit zonker strips"],
   "Super Glue": ["super glue", "superglue"],
-  "Lead-Free Round Wire": ["lead free round wire", "lead-free round wire"],
+  "Lead-Free Round Wire": ["lead free round wire", "lead-free round wire", "lead-free wire", "lead free wire"],
   "Lead Wire": ["lead wire", "lead wire spool"],
   "Sybai UVR Thread": ["sybai uvr thread"],
   "UV Craft Resin": ["uv craft resin", "uvcraft resin"],
@@ -124,7 +124,7 @@ export function canonicalMaterial(material: Material): Material {
     .replace(/\b(cdc) feathers?$/i,"CDC Feathers")
     .replace(/\beuro nymph flash dubbing$/i,"Euro Nymph Flash Dub");
   let variant=normalizeVariant(material.variant);
-  const slotted=normalizeSlottedBead(rawName,variant);
+  const slotted=normalizeSlottedBead(rawName,variant)||normalizeRoundBead(rawName,variant);
   if(slotted)return {...material,...slotted};
   for(const [re,family] of threadFamilies) {
     const match=rawName.match(re);

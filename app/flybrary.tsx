@@ -3,14 +3,15 @@ import {useEffect,useMemo,useRef,useState} from "react";
 import { BookOpen, Bookmark, Check, ChevronRight, CircleCheck, Cloud, Download, ExternalLink, Filter, Fish, Folder, Grid, Menu, Plus, Search, ShoppingBag, X, Pencil, Trash2, ListChecks, Package, Sparkles, AlertCircle, Home, ChevronDown, ImageIcon, Play, Feather, LogIn, LogOut } from "lucide-react";
 import { seed, materialKey, type Pattern, type Material } from "./patterns";
 import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./material-canonical";
-import { SLOTTED_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
+import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
+import {type StockEntry,stockMaterial,stockKey,validStock,parseStock,mergeStock} from "./inventory-stock";
 import { patternMedia, photoSearch, safeHttp, videoId } from "./pattern-media";
 import { materialReadiness, missingPrimaryKeys } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, type ColorRecipe } from "./streamer-colorways";
 import { materialType, materialTypes, type MaterialType } from "./material-types";
 
-type State={custom:Pattern[];favorites:string[];tied:string[];owned:string[];notes:Record<string,string>;hidden:string[]};
-const blank:State={custom:[],favorites:[],tied:[],owned:[],notes:{},hidden:[]};
+type State={custom:Pattern[];favorites:string[];tied:string[];owned:string[];notes:Record<string,string>;hidden:string[];stock?:StockEntry[]};
+const blank:State={custom:[],favorites:[],tied:[],owned:[],notes:{},hidden:[],stock:[]};
 const cats=["All patterns","Perdigon","Nymph","Midge","Dry fly","Streamer","Attractor","Other"];
 const plural=(c:string)=>({"Perdigon":"Perdigons","Nymph":"Nymphs","Midge":"Midges","Dry fly":"Dry flies","Streamer":"Streamers","Attractor":"Attractors"}[c]||c);
 const collectionHubs:Record<string,{url:string;label:string}>={
@@ -33,7 +34,7 @@ const safeUrl=(s:string)=>{try{const u=new URL(s);return ["https:","http:"].incl
 function validState(v:unknown):v is State{
  if(!v||typeof v!=="object")return false;
  const s=v as State;
- return [s.favorites,s.tied,s.owned,s.hidden].every(x=>Array.isArray(x)&&x.every(y=>typeof y==="string"))&&!!s.notes&&typeof s.notes==="object"&&!Array.isArray(s.notes)&&Object.values(s.notes).every(x=>typeof x==="string")&&Array.isArray(s.custom)&&s.custom.every(p=>p&&["id","name","collection","category","summary","source","size"].every(k=>typeof p[k as keyof Pattern]==="string")&&Array.isArray(p.materials)&&p.materials.every(m=>m&&typeof m.item==="string"&&typeof m.role==="string"&&typeof m.variant==="string")&&Array.isArray(p.steps)&&p.steps.every(x=>typeof x==="string")&&Array.isArray(p.colors));
+ return (s.stock===undefined||validStock(s.stock))&&[s.favorites,s.tied,s.owned,s.hidden].every(x=>Array.isArray(x)&&x.every(y=>typeof y==="string"))&&!!s.notes&&typeof s.notes==="object"&&!Array.isArray(s.notes)&&Object.values(s.notes).every(x=>typeof x==="string")&&Array.isArray(s.custom)&&s.custom.every(p=>p&&["id","name","collection","category","summary","source","size"].every(k=>typeof p[k as keyof Pattern]==="string")&&Array.isArray(p.materials)&&p.materials.every(m=>m&&typeof m.item==="string"&&typeof m.role==="string"&&typeof m.variant==="string")&&Array.isArray(p.steps)&&p.steps.every(x=>typeof x==="string")&&Array.isArray(p.colors));
 }
 function Swatches({p}:{p:Pattern}){return <div className="swatches" aria-label="Pattern palette">{p.colors.slice(0,3).map((c,i)=><span key={i} style={{backgroundColor:c}}/>)}</div>}
 function PatternPhoto({p,detail=false}:{p:Pattern;detail?:boolean}){
@@ -97,6 +98,8 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const [onlyMissing,setOnlyMissing]=useState(false);
  const [materialFilter,setMaterialFilter]=useState("");
  const [notice,setNotice]=useState("");
+ const [stockForm,setStockForm]=useState<string|null>(null);
+ const [stockError,setStockError]=useState("");
  const queue=useRef(Promise.resolve());
  const lastSaved=useRef("");
  const saveSerial=useRef(0);
@@ -147,15 +150,24 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const currentReadiness=current?materialReadiness(current,ownedKeys):{total:0,covered:0};
  const readiness=useMemo(()=>new Map(patterns.map(p=>[p.id,bestRecipe(p,ownedKeys)])),[patterns,ownedKeys]);
  const inventory=useMemo(()=>{
-  const map=new Map<string,{m:Material;aliases:Set<string>;patterns:Pattern[];uses:Record<string,{id:string;label:string}>}>();
+  const map=new Map<string,{m:Material;aliases:Set<string>;stock:StockEntry[];patterns:Pattern[];uses:Record<string,{id:string;label:string}>}>();
   for(const p of scoped){
    const options=colorRecipes(p), recipes=options.length?options:[{id:"tutorial",label:"",materials:p.materials}];
    for(const recipe of recipes)for(const m of recipe.materials){
     const key=materialKey(m);let row=map.get(key);
-    if(!row){row={m:canonicalMaterial(m),aliases:new Set(),patterns:[],uses:{}};map.set(key,row)}
+    if(!row){row={m:canonicalMaterial(m),aliases:new Set(),stock:[],patterns:[],uses:{}};map.set(key,row)}
     row.aliases.add(m.item+" "+m.variant);
     if(!row.patterns.some(x=>x.id===p.id)){row.patterns.push(p);row.uses[p.id]={id:recipe.id,label:recipe.id==="tutorial"?"":recipe.label}}
    }
+  }
+  // Stock belongs to the user and may exist before any recipe calls for it.
+  for(const entry of state.stock||[]){
+   const key=stockKey(entry);let row=map.get(key);
+   if(!row){
+    if(collection!=="All collections")continue;
+    row={m:canonicalMaterial(stockMaterial(entry)),aliases:new Set(),stock:[],patterns:[],uses:{}};map.set(key,row);
+   }
+   row.stock.push(entry);
   }
   // Determine the category at the product level, so role differences cannot
   // split different variants of one material across categories.
@@ -170,7 +182,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    const type=specified!=="Other materials"?specified:[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))[0][0];
    return [key,{...row,type}] as const;
   }).sort((a,b)=>b[1].patterns.length-a[1].patterns.length||a[1].m.item.localeCompare(b[1].m.item));
- },[scoped]);
+ },[scoped,state.stock,collection]);
  const visible=useMemo(()=>{const q=query.trim().toLowerCase();return scoped.filter(p=>(view!=="favorites"||state.favorites.includes(p.id))&&(view!=="tied"||state.tied.includes(p.id))&&(category==="All patterns"||p.category===category)&&(!readyOnly||(readiness.get(p.id)?.total??0)>0&&readiness.get(p.id)?.covered===readiness.get(p.id)?.total)&&(!q||[p.name,p.collection,p.summary,p.category,patternMedia(p).commercial?.brand,...p.materials.map(m=>m.item+" "+m.variant),...colorRecipes(p).flatMap(v=>[v.label,...v.materials.map(m=>m.item+" "+m.variant)])].join(" ").toLowerCase().includes(q)))},[scoped,state.favorites,state.tied,view,category,query,readyOnly,readiness]);
  const filteredScope=scoped.filter(p=>(category==="All patterns"||p.category===category)&&(view!=="favorites"||state.favorites.includes(p.id))&&(view!=="tied"||state.tied.includes(p.id)));
  const readyPatterns=patterns.filter(p=>(readiness.get(p.id)?.total??0)>0&&readiness.get(p.id)?.covered===readiness.get(p.id)?.total);
@@ -185,7 +197,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
   const names=new Map<string,string>();
   for(const row of inventory){
    const [key,v]=row;if(onlyMissing&&!neededKeys.has(key))continue;
-   if(materialFilter&&!([v.m.item,v.m.variant,...v.aliases,...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
+   if(materialFilter&&!([v.m.item,v.m.variant,...v.aliases,...v.stock.flatMap(s=>[s.item,s.variant,s.supplier,s.note]),...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
    const type=v.type;if(typeFilter!=="All types"&&type!==typeFilter)continue;
    const map=groups.get(type)||new Map<string,typeof inventory>();const itemKey=materialItemKey(v.m.item);if(!names.has(itemKey))names.set(itemKey,v.m.item);const rows=map.get(itemKey)||[];rows.push(row);map.set(itemKey,rows);groups.set(type,map);
   }
@@ -195,17 +207,18 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
   <div className="mat-row" key={key}>
    <div className="material-stock">
     <label><input type="checkbox" checked={state.owned.includes(key)} aria-label={v.m.variant||"Not specified"} onChange={()=>toggle("owned",key)}/><span>{section?slottedBeadLabel(v.m.variant,section):v.m.variant||"Not specified"}</span></label>
-    {v.m.item===SLOTTED_BEADS&&<details className="bead-sources"><summary>Recipe sources ({v.aliases.size})</summary><ul>{[...v.aliases].sort((a,b)=>a.localeCompare(b)).map(a=><li key={a}>{a}</li>)}</ul></details>}
+    {[SLOTTED_BEADS,ROUND_TUNGSTEN_BEADS,CYCLOPS_BEADS].includes(v.m.item)&&v.aliases.size>0&&<details className="bead-sources"><summary>Recipe sources ({v.aliases.size})</summary><ul>{[...v.aliases].sort((a,b)=>a.localeCompare(b)).map(a=><li key={a}>{a}</li>)}</ul></details>}
+    {v.stock.length>0&&<div className="stock-notes">{v.stock.map((s,i)=><small key={i}>{[s.supplier,s.note].filter(Boolean).join(" · ")||"Added to inventory"}</small>)}</div>}
    </div>
-   <div className="mat-uses">{v.patterns.slice(0,3).map(p=><button key={p.id} onClick={()=>openRecipe(p.id,v.uses[p.id]?.id)}>{p.name}{v.uses[p.id]?.label&&" · "+v.uses[p.id].label}</button>)}{v.patterns.length>3&&<span title={v.patterns.slice(3).map(p=>p.name).join(", ")}>+{v.patterns.length-3} more</span>}</div>
+   <div className="mat-uses">{!v.patterns.length&&<span>No matching recipes yet</span>}{v.patterns.slice(0,3).map(p=><button key={p.id} onClick={()=>openRecipe(p.id,v.uses[p.id]?.id)}>{p.name}{v.uses[p.id]?.label&&" · "+v.uses[p.id].label}</button>)}{v.patterns.length>3&&<span title={v.patterns.slice(3).map(p=>p.name).join(", ")}>+{v.patterns.length-3} more</span>}</div>
   </div>
  );
  const renderMaterialGroup=(name:string,rows:typeof inventory)=>{
-  if(name!==SLOTTED_BEADS)return rows.map(row=>renderMaterialRow(row));
+  if(![SLOTTED_BEADS,ROUND_TUNGSTEN_BEADS,CYCLOPS_BEADS].includes(name))return rows.map(row=>renderMaterialRow(row));
   const bySize=new Map<string,typeof inventory>();
   for(const row of rows){const section=slottedBeadSection(row[1].m.variant);const bucket=bySize.get(section)||[];bucket.push(row);bySize.set(section,bucket);}
   return <>
-   <p className="bead-group-note">Grouped by diameter and tying color; original product names are retained. Check hook fit and weight when substituting brands.</p>
+   {name===SLOTTED_BEADS&&<p className="bead-group-note">Grouped by diameter and tying color; original product names are retained. Check hook fit and weight when substituting brands.</p>}
    {[...bySize].sort(([a],[b])=>compareBeadSections(a,b)).map(([size,bucket])=><details key={size} className="bead-size" open={Boolean(materialFilter.trim())}><summary><strong>{size}</strong><span>{bucket.filter(([key])=>ownedKeys.has(key)).length} / {bucket.length} owned</span></summary><div className="bead-size-rows">{bucket.sort((a,b)=>a[1].m.variant.localeCompare(b[1].m.variant)).map(row=>renderMaterialRow(row,size))}</div></details>)}
   </>;
  };
@@ -228,6 +241,15 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const exportData=()=>{
   const blob=new Blob([JSON.stringify({version:1,state:stateRef.current},null,2)],{type:"application/json"});
   const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="flybrary-backup.json";a.click();URL.revokeObjectURL(url);
+ };
+ const saveStock=(e:React.FormEvent)=>{
+  e.preventDefault();if(stockForm===null||!ready)return;
+  try{
+   const added=parseStock(stockForm);
+   const distinct=new Set(added.map(stockKey));
+   update(s=>({...s,stock:mergeStock(s.stock||[],added),owned:[...new Set([...s.owned,...distinct])]}));
+   setStockForm(null);setStockError("");setOnlyMissing(false);setTypeFilter("All types");setCollection("All collections");setMaterialFilter("");setOpenMaterialTypes(["Beads & weights"]);setNotice(distinct.size+" materials added or marked owned.");
+  }catch(err){setStockError(err instanceof Error?err.message:"Could not import materials.")}
  };
  const importData=async(e:React.ChangeEvent<HTMLInputElement>)=>{try{const f=e.target.files?.[0];if(!f)return;const j=JSON.parse(await f.text());if(!validState(j.state))throw Error();if(!confirm("Replace your saved recipes, favorites, notes and material inventory with this backup?"))return;update(()=>j.state);setNotice("Backup imported.");}catch{setNotice("That file is not a valid Flybrary backup.")}finally{e.target.value=""}};
  useEffect(()=>{const close=(e:KeyboardEvent)=>{if(e.key==="Escape"){if(form){setForm(null)}else if(selected){setSelected(null)}else setNav(false)}};window.addEventListener("keydown",close);return()=>window.removeEventListener("keydown",close)},[selected,form]);
@@ -267,7 +289,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    {sync==="load-error"&&<div className="warning">You can browse the collection, but your saved library could not be loaded. <button onClick={load}>Retry</button></div>}
    {sync==="error"&&<div className="warning">Changes are in memory but were not saved. {sessionUser?<button onClick={()=>scheduleSave(stateRef.current)}>Retry saving</button>:<span>Sign in again after exporting a backup.</span>} · <button onClick={exportData}>Export backup</button></div>}
    <div className="workspace">
-    {view!=="home"&&<div className="heading-row"><div><div className="eyebrow">{view==="recipes"&&collection==="Devin Olsen"?"TACTICAL FLY FISHER COLLECTION":view==="materials"?"TYING BENCH":"PERSONAL LIBRARY"}</div><h1>{title}<span className="heading-period">.</span></h1><p>{view==="materials"?"Track materials you own and find what you still need.":view==="favorites"?"Your saved patterns, ready for the bench.":view==="tied"?"Keep track of the patterns you've tied.":collection==="Devin Olsen"?"All fly patterns from the Tactical Fly Fisher tutorial index, including nymphs, perdigons, dries, streamers and attractors.":"Your collected recipes and tying references."}</p></div>{view==="recipes"&&collectionHubs[collection]&&<a className="source-link" href={collectionHubs[collection].url} target="_blank" rel="noreferrer">{collectionHubs[collection].label} <ExternalLink size={15}/></a>}</div>}
+    {view!=="home"&&<div className="heading-row"><div><div className="eyebrow">{view==="recipes"&&collection==="Devin Olsen"?"TACTICAL FLY FISHER COLLECTION":view==="materials"?"TYING BENCH":"PERSONAL LIBRARY"}</div><h1>{title}<span className="heading-period">.</span></h1><p>{view==="materials"?"Track materials you own and find what you still need.":view==="favorites"?"Your saved patterns, ready for the bench.":view==="tied"?"Keep track of the patterns you've tied.":collection==="Devin Olsen"?"All fly patterns from the Tactical Fly Fisher tutorial index, including nymphs, perdigons, dries, streamers and attractors.":"Your collected recipes and tying references."}</p></div>{view==="materials"&&<button className="primary" disabled={!ready} onClick={()=>{setStockForm("");setStockError("")}}><Plus size={17}/> Add materials</button>}{view==="recipes"&&collectionHubs[collection]&&<a className="source-link" href={collectionHubs[collection].url} target="_blank" rel="noreferrer">{collectionHubs[collection].label} <ExternalLink size={15}/></a>}</div>}
     {notice&&<div className="notice" role="status">{notice}<button onClick={()=>setNotice("")} aria-label="Dismiss"><X size={16}/></button></div>}
     {view==="home"?<div className="home">
      <section className="home-hero">
@@ -318,6 +340,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    <div className="detail-section"><h2>My notes</h2><textarea placeholder="Bead sizes, favorite colors, tying tweaks, or where it worked..." value={state.notes[current.id]||""} onChange={e=>update(s=>({...s,notes:{...s.notes,[current.id]:e.target.value}}))} disabled={!ready}/></div>
    {current.custom&&<div className="custom-actions"><button className="secondary" onClick={()=>edit(current)}><Pencil size={16}/> Edit recipe</button><button className="danger" onClick={()=>{if(confirm("Delete this custom recipe?")){update(s=>({...s,custom:s.custom.filter(p=>p.id!==current.id)}));setSelected(null)}}}><Trash2 size={16}/> Delete recipe</button></div>}
   </section></div>}
+  {stockForm!==null&&<div className="modal-backdrop form-overlay" onClick={()=>setStockForm(null)}><section className="form-modal" role="dialog" aria-modal="true" aria-label="Add materials" onClick={e=>e.stopPropagation()}><div className="detail-top"><h2>Add materials</h2><button className="iconbtn" aria-label="Close material form" onClick={()=>setStockForm(null)}><X size={22}/></button></div><form onSubmit={saveStock}><label>Materials <small>One per line: material | color and size | brand (optional) | notes (optional)</small><textarea rows={12} required value={stockForm} onChange={e=>setStockForm(e.target.value)} placeholder={"Slotted Tungsten Beads | Gold · 2.8 mm | Hareline | 20 pack\nUNI-Thread | Olive · 8/0 | UNI"}/></label>{stockError&&<p className="warning" role="alert">{stockError}</p>}<div className="form-actions"><button type="button" className="secondary" onClick={()=>setStockForm(null)}>Cancel</button><button type="submit" className="primary" disabled={!ready}><Check size={17}/> Save materials</button></div></form></section></div>}
   {form&&<div className="modal-backdrop form-overlay" onClick={()=>setForm(null)}><section className="form-modal" role="dialog" aria-modal="true" aria-label="Add recipe" onClick={e=>e.stopPropagation()}><div className="detail-top"><h2>{editing?"Edit recipe":"Add a recipe"}</h2><button className="iconbtn" aria-label="Close form" onClick={()=>setForm(null)}><X size={22}/></button></div><form onSubmit={saveForm}><label>Pattern name<input required value={form.name} onChange={e=>setForm({...form,name:e.target.value})} placeholder="e.g. Olive Zebra Midge"/></label><div className="form-grid"><label>Collection<input required list="collection-options" value={form.collection} onChange={e=>setForm({...form,collection:e.target.value})}/><datalist id="collection-options">{collections.map(c=><option key={c} value={c}/>)}</datalist></label><label>Category<select value={form.category} onChange={e=>setForm({...form,category:e.target.value})}>{cats.slice(1).map(c=><option key={c}>{c}</option>)}</select></label></div><div className="form-grid"><label>Hook sizes<input value={form.size} onChange={e=>setForm({...form,size:e.target.value})} placeholder="#16–20"/></label><label>Source URL<input type="url" value={form.source} onChange={e=>setForm({...form,source:e.target.value})} placeholder="https://..."/></label></div><label>Description<input value={form.summary} onChange={e=>setForm({...form,summary:e.target.value})} placeholder="Short pattern description"/></label><label>Materials <small>One per line: role | material | color or size</small><textarea rows={5} value={form.materials} onChange={e=>setForm({...form,materials:e.target.value})} placeholder={"Hook | Fulling Mill 5125 | #18\nBead | TFF slotted tungsten bead | Copper"}/></label><label>Tying steps <small>One step per line.</small><textarea rows={5} value={form.steps} onChange={e=>setForm({...form,steps:e.target.value})} placeholder="Start the thread behind the bead..."/></label><div className="form-actions"><button type="button" className="secondary" onClick={()=>setForm(null)}>Cancel</button><button type="submit" className="primary" disabled={!ready}><Check size={17}/> Save recipe</button></div></form></section></div>}
  </div>
 }

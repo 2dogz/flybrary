@@ -175,3 +175,5 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .bead-sources>summary{cursor:pointer}
 .bead-sources ul{margin:6px 0 0;padding-left:17px;list-style:disc;line-height:1.45}
 @media(max-width:760px){.material-stock{min-width:0;width:100%}.bead-size-rows{padding-left:4px}.bead-size>summary{padding:12px 0}}
+.stock-notes{margin:5px 0 0 27px;display:flex;flex-direction:column;gap:3px;color:var(--muted)}
+.stock-notes small{font-size:12px;line-height:1.5}

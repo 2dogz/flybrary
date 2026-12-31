@@ -2,6 +2,7 @@ import { eq } from "drizzle-orm";
 import { getDb } from "../../../db";
 import { libraryState } from "../../../db/schema";
 import { getChatGPTUser } from "../../chatgpt-auth";
+import {validStock} from "../../inventory-stock";
 export const dynamic = "force-dynamic";
 const response = (data: unknown, status = 200) => Response.json(data, {status, headers: {"Cache-Control":"no-store"}});
 export async function GET() {
@@ -19,7 +20,7 @@ export async function PUT(request: Request) {
     const raw = await request.text();
     if (raw.length > 750000) return response({error:"Library data is too large"},413);
     const data = JSON.parse(raw);
-    if (!data || !Array.isArray(data.custom) || !Array.isArray(data.favorites) || !Array.isArray(data.tied) || !Array.isArray(data.owned) || typeof data.notes !== "object" || !data.notes || Array.isArray(data.notes) || !Array.isArray(data.hidden)) return response({error:"Invalid library"},400);
+    if (!data || !Array.isArray(data.custom) || !Array.isArray(data.favorites) || !Array.isArray(data.tied) || !Array.isArray(data.owned) || typeof data.notes !== "object" || !data.notes || Array.isArray(data.notes) || !Array.isArray(data.hidden) || (data.stock!==undefined&&!validStock(data.stock))) return response({error:"Invalid library"},400);
     const value = JSON.stringify(data);
     await getDb().insert(libraryState).values({userId:user.userId,data:value,updatedAt:new Date().toISOString()}).onConflictDoUpdate({target:libraryState.userId,set:{data:value,updatedAt:new Date().toISOString()}});
     return response({ok:true});

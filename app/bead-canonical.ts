@@ -1,7 +1,9 @@
 // Inventory identities are tying specs, not retail SKUs. Keep the source
 // manufacturer/product wording in each recipe, and keep special shapes separate.
 export const SLOTTED_BEADS = "Slotted Tungsten Beads";
-const catalogNames = /^(?:(?:feather craft|firehole stones(?: (?:matte|plated|speckled))?|fulling mill|hanak(?: (?:round|metallic)\+)?|hareline(?: mottled tactical)?|mottled tactical|tff|tactical fly fisher) )?slotted tungsten(?: beads?)?$/i;
+export const ROUND_TUNGSTEN_BEADS = "Non-Slotted Tungsten Beads";
+export const CYCLOPS_BEADS = "Cyclops Brass Beads";
+const catalogNames = /^(?:(?:feather craft|firehole stones(?: (?:matte|plated|speckled))?|fulling mill|hanak(?: (?:round|metallic)\+)?|hareline(?: mottled tactical)?|mottled tactical|tff|tactical fly fisher|mfc|montana fly company) )?slotted tungsten(?: beads?)?$/i;
 const title = (s:string) => s.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase()).replace(/'S\b/g,"'s");
 const diameterPattern = /^(\d+(?:\.\d+)?)\s*mm$/i;
 const sizesByBrand: Record<string,Record<string,string>> = {
@@ -15,6 +17,7 @@ const shade = (color: string) => {
   // retail SKU, the exact plating remains recorded in the source recipe.
   if(/^(?:silver|silver nickel|sterling silver|nickel)$/.test(c))return "Silver";
   if(/^(?:matte black|black matte)$/.test(c))return "Matte Black";
+  if(/^blk nickel$/.test(c))return "Black Nickel";
   return title(c);
 };
 export function normalizeSlottedBead(name: string, variant: string): {item:string;variant:string}|undefined {
@@ -74,6 +77,20 @@ export function normalizeSlottedBead(name: string, variant: string): {item:strin
   // Alternatives/ranges or recipe-specific sizing are retained instead of
   // granting ownership of a specific diameter or shade.
   return {item:SLOTTED_BEADS,variant:v};
+}
+export function normalizeRoundBead(name:string, variant:string):{item:string;variant:string}|undefined {
+  const lower=name.toLowerCase();
+  if(/^(?:(?:hareline )?(?:countersunk|plummeting)|non[ -]slotted) tungsten beads?$/.test(lower)){
+    const product=/^(?:hareline |plummeting)/.test(lower)?"Hareline Slotted Tungsten Beads":"Slotted Tungsten Beads";
+    const result=normalizeSlottedBead(product,variant);
+    if(result)return {...result,item:ROUND_TUNGSTEN_BEADS};
+  }
+  if(/^(?:hareline )?cyclops(?: brass)?(?: bead eyes| beads?| bead heads?)$/.test(lower)){
+    // The polished brass finish is sold as gold; keep the original product and finish in the source.
+    const value=variant.replace(/^brass\b/i,"Gold").replace(/\bbrass$/i,"Gold");
+    const result=normalizeSlottedBead("Hareline Slotted Tungsten Beads",value);
+    if(result)return {...result,item:CYCLOPS_BEADS};
+  }
 }
 export function slottedBeadSection(variant: string): string {
   const last=variant.split(" · ").at(-1)||"";
