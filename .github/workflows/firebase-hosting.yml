@@ -30,10 +30,30 @@ jobs:
       - name: Install Firebase CLI
         run: npm install --prefix "$RUNNER_TEMP/firebase-cli" --no-audit --no-fund firebase-tools@16.0.1
       - name: Authenticate to Google Cloud
+        id: google-auth
         uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3
         with:
           project_id: flybrary-2dogz
           workload_identity_provider: projects/979326672780/locations/global/workloadIdentityPools/github-actions/providers/flybrary
           service_account: flybrary-hosting-ci@flybrary-2dogz.iam.gserviceaccount.com
+          token_format: access_token
+      - name: Verify Firebase CLI credentials
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ steps.google-auth.outputs.credentials_file_path }}
+        run: |
+          node <<'NODE'
+          const { GoogleAuth } = require(`${process.env.RUNNER_TEMP}/firebase-cli/node_modules/google-auth-library`);
+          const auth = new GoogleAuth({ scopes: ['https://www.googleapis.com/auth/cloud-platform'] });
+          auth.getAccessToken().then(token => {
+            if (!token) throw new Error('Google returned no access token');
+            console.log('Firebase CLI credentials verified.');
+          }).catch(error => {
+            const detail = error.response?.data?.error;
+            console.error('Google credentials failed:', detail?.status ?? detail ?? error.code ?? 'no error code');
+            process.exitCode = 1;
+          });
+          NODE
       - name: Deploy live Hosting site
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ steps.google-auth.outputs.credentials_file_path }}
         run: '"$RUNNER_TEMP/firebase-cli/node_modules/.bin/firebase" deploy --only hosting --project flybrary-2dogz --non-interactive --message "$GITHUB_SHA"'
