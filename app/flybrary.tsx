@@ -2,6 +2,7 @@
 import {useEffect,useMemo,useRef,useState} from "react";
 import { BookOpen, Bookmark, Check, ChevronRight, CircleCheck, Cloud, Download, ExternalLink, Filter, Fish, Folder, Grid, Menu, Plus, Search, ShoppingBag, X, Pencil, Trash2, ListChecks, Package, Sparkles, AlertCircle, Home, ChevronDown, ImageIcon, Play, Feather, LogIn, LogOut } from "lucide-react";
 import { seed, materialKey, type Pattern, type Material } from "./patterns";
+import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./material-canonical";
 import { patternMedia, photoSearch, safeHttp, videoId } from "./pattern-media";
 import { materialReadiness, missingPrimaryKeys } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, type ColorRecipe } from "./streamer-colorways";
@@ -106,7 +107,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    const r=await fetch("/api/library",{cache:"no-store"}); if(r.status===401){setSessionUser(null);setReady(false);setSync("signed-out");return;} if(!r.ok)throw Error();
    const j=await r.json() as {state: unknown}; const data=j.state===null?blank:j.state;
    if(!validState(data))throw Error();
-   lastSaved.current=JSON.stringify(data); setState(data);setReady(true);setSync("saved");
+   lastSaved.current=JSON.stringify(data); setState({...data,owned:normalizeOwnedKeys(data.owned)});setReady(true);setSync("saved");
   }catch{setSync("load-error");setReady(false)}
  };
  useEffect(()=>{active.current=true; if(initialUser)void load(); return()=>{active.current=false}},[]);
@@ -126,7 +127,8 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  useEffect(()=>{stateRef.current=state},[state]);
  const update=(fn:(s:State)=>State)=>{
   if(!ready){setNotice("Library sync is unavailable. Try loading again before making changes.");return;}
-  const next=fn(stateRef.current);
+  const changed=fn(stateRef.current);
+  const next={...changed,owned:normalizeOwnedKeys(changed.owned)};
   stateRef.current=next; setState(next);scheduleSave(next);
  };
  const toggle=(kind:"favorites"|"tied"|"owned",id:string)=>update(s=>({...s,[kind]:s[kind].includes(id)?s[kind].filter(x=>x!==id):[...s[kind],id]}));
@@ -144,16 +146,29 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const currentReadiness=current?materialReadiness(current,ownedKeys):{total:0,covered:0};
  const readiness=useMemo(()=>new Map(patterns.map(p=>[p.id,bestRecipe(p,ownedKeys)])),[patterns,ownedKeys]);
  const inventory=useMemo(()=>{
-  const map=new Map<string,{m:Material;patterns:Pattern[];uses:Record<string,{id:string;label:string}>}>();
+  const map=new Map<string,{m:Material;aliases:Set<string>;patterns:Pattern[];uses:Record<string,{id:string;label:string}>}>();
   for(const p of scoped){
    const options=colorRecipes(p), recipes=options.length?options:[{id:"tutorial",label:"",materials:p.materials}];
    for(const recipe of recipes)for(const m of recipe.materials){
     const key=materialKey(m);let row=map.get(key);
-    if(!row){row={m,patterns:[],uses:{}};map.set(key,row)}
+    if(!row){row={m:canonicalMaterial(m),aliases:new Set(),patterns:[],uses:{}};map.set(key,row)}
+    row.aliases.add(m.item+" "+m.variant);
     if(!row.patterns.some(x=>x.id===p.id)){row.patterns.push(p);row.uses[p.id]={id:recipe.id,label:recipe.id==="tutorial"?"":recipe.label}}
    }
   }
-  return [...map.entries()].sort((a,b)=>b[1].patterns.length-a[1].patterns.length||a[1].m.item.localeCompare(b[1].m.item));
+  // Determine the category at the product level, so role differences cannot
+  // split different variants of one material across categories.
+  const productTypes=new Map<string,Map<MaterialType,number>>();
+  for(const row of map.values()){
+   const key=materialItemKey(row.m.item);const types=productTypes.get(key)||new Map<MaterialType,number>();
+   const type=materialType(row.m);types.set(type,(types.get(type)||0)+1);productTypes.set(key,types);
+  }
+  return [...map.entries()].map(([key,row])=>{
+   const specified=materialType({...row.m,role:""});
+   const counts=productTypes.get(materialItemKey(row.m.item))!;
+   const type=specified!=="Other materials"?specified:[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))[0][0];
+   return [key,{...row,type}] as const;
+  }).sort((a,b)=>b[1].patterns.length-a[1].patterns.length||a[1].m.item.localeCompare(b[1].m.item));
  },[scoped]);
  const visible=useMemo(()=>{const q=query.trim().toLowerCase();return scoped.filter(p=>(view!=="favorites"||state.favorites.includes(p.id))&&(view!=="tied"||state.tied.includes(p.id))&&(category==="All patterns"||p.category===category)&&(!readyOnly||(readiness.get(p.id)?.total??0)>0&&readiness.get(p.id)?.covered===readiness.get(p.id)?.total)&&(!q||[p.name,p.collection,p.summary,p.category,patternMedia(p).commercial?.brand,...p.materials.map(m=>m.item+" "+m.variant),...colorRecipes(p).flatMap(v=>[v.label,...v.materials.map(m=>m.item+" "+m.variant)])].join(" ").toLowerCase().includes(q)))},[scoped,state.favorites,state.tied,view,category,query,readyOnly,readiness]);
  const filteredScope=scoped.filter(p=>(category==="All patterns"||p.category===category)&&(view!=="favorites"||state.favorites.includes(p.id))&&(view!=="tied"||state.tied.includes(p.id)));
@@ -166,15 +181,16 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const neededKeys=useMemo(()=>missingPrimaryKeys(scoped.map(p=>readiness.get(p.id)?.pattern||p),ownedKeys),[scoped,readiness,ownedKeys]);
  const inventoryGroups=useMemo(()=>{
   const groups=new Map<MaterialType,Map<string,typeof inventory>>();
+  const names=new Map<string,string>();
   for(const row of inventory){
    const [key,v]=row;if(onlyMissing&&!neededKeys.has(key))continue;
-   if(materialFilter&&!([v.m.item,v.m.variant,...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
-   const type=materialType(v.m);if(typeFilter!=="All types"&&type!==typeFilter)continue;
-   const map=groups.get(type)||new Map<string,typeof inventory>();const rows=map.get(v.m.item)||[];rows.push(row);map.set(v.m.item,rows);groups.set(type,map);
+   if(materialFilter&&!([v.m.item,v.m.variant,...v.aliases,...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
+   const type=v.type;if(typeFilter!=="All types"&&type!==typeFilter)continue;
+   const map=groups.get(type)||new Map<string,typeof inventory>();const itemKey=materialItemKey(v.m.item);if(!names.has(itemKey))names.set(itemKey,v.m.item);const rows=map.get(itemKey)||[];rows.push(row);map.set(itemKey,rows);groups.set(type,map);
   }
-  return materialTypes.filter(type=>groups.has(type)).map(type=>({type,groups:[...groups.get(type)!.entries()].sort((a,b)=>a[0].localeCompare(b[0]))}));
+  return materialTypes.filter(type=>groups.has(type)).map(type=>({type,groups:[...groups.get(type)!.entries()].map(([key,rows])=>[names.get(key)!,rows] as [string,typeof inventory]).sort((a,b)=>a[0].localeCompare(b[0]))}));
  },[inventory,onlyMissing,materialFilter,neededKeys,typeFilter]);
- const typeStats=useMemo(()=>{const counts=new Map<MaterialType,{total:number;owned:number}>();for(const [key,value] of inventory){const type=materialType(value.m),stats=counts.get(type)||{total:0,owned:0};stats.total++;if(ownedKeys.has(key))stats.owned++;counts.set(type,stats)}return counts},[inventory,ownedKeys]);
+ const typeStats=useMemo(()=>{const counts=new Map<MaterialType,{total:number;owned:number}>();for(const [key,value] of inventory){const type=value.type,stats=counts.get(type)||{total:0,owned:0};stats.total++;if(ownedKeys.has(key))stats.owned++;counts.set(type,stats)}return counts},[inventory,ownedKeys]);
  const ownedCount=(p:Pattern)=>readiness.get(p.id)?.covered??0;
  const requiredCount=(p:Pattern)=>readiness.get(p.id)?.total??0;
  const navigate=(next:typeof view,c="All collections",type="All patterns")=>{setView(next);setCollection(c);setCategory(type);if(next==="materials"){setTypeFilter("All types");setMaterialFilter("");setOpenMaterialTypes([]);}setQuery("");setReadyOnly(false);setNav(false);setSelected(null);setNotice("");if(type!=="All patterns"&&c!=="All collections")setExpanded(prev=>prev.includes(type)?prev:[...prev,type]);window.scrollTo(0,0)};
@@ -198,7 +214,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  useEffect(()=>{const close=(e:KeyboardEvent)=>{if(e.key==="Escape"){if(form){setForm(null)}else if(selected){setSelected(null)}else setNav(false)}};window.addEventListener("keydown",close);return()=>window.removeEventListener("keydown",close)},[selected,form]);
  const title=view==="home"?"Home":view==="materials"?"Materials":view==="favorites"?"Favorites":view==="tied"?"Tied patterns":category!=="All patterns"?(collection==="All collections"?plural(category):collection+" / "+plural(category)):collection==="All collections"?"All recipes":collection;
  const [copied,setCopied]=useState(false);
- const copyShopping=async()=>{const list=inventory.filter(([k,v])=>neededKeys.has(k)&&(typeFilter==="All types"||materialType(v.m)===typeFilter)).map(([,v])=>v.m.item+(v.m.variant?" — "+v.m.variant:"")).join("\n");try{await navigator.clipboard.writeText(list);setCopied(true);setTimeout(()=>setCopied(false),1800)}catch{const blob=new Blob([list],{type:"text/plain"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="flybrary-shopping-list.txt";a.click();URL.revokeObjectURL(url)}};
+ const copyShopping=async()=>{const list=inventory.filter(([k,v])=>neededKeys.has(k)&&(typeFilter==="All types"||v.type===typeFilter)).map(([,v])=>v.m.item+(v.m.variant?" — "+v.m.variant:"")).join("\n");try{await navigator.clipboard.writeText(list);setCopied(true);setTimeout(()=>setCopied(false),1800)}catch{const blob=new Blob([list],{type:"text/plain"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="flybrary-shopping-list.txt";a.click();URL.revokeObjectURL(url)}};
  const [colorShoppingCopied,setColorShoppingCopied]=useState(false);
  const copyColorShopping=async()=>{
   if(!current)return;
@@ -261,7 +277,7 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
      <div className="toolbar"><div className="searchbox"><Search size={19}/><input value={materialFilter} onChange={e=>{setMaterialFilter(e.target.value);setOpenMaterialTypes(e.target.value.trim()?[...materialTypes]:typeFilter==="All types"?[]:[typeFilter])}} placeholder="Search materials or pattern names"/></div><select className="collection-select" value={collection} onChange={e=>{setCollection(e.target.value);setTypeFilter("All types");setOpenMaterialTypes(materialFilter.trim()?[...materialTypes]:[])}}><option>All collections</option>{collections.map(c=><option key={c}>{c}</option>)}</select><label className="checklabel"><input type="checkbox" checked={onlyMissing} onChange={e=>setOnlyMissing(e.target.checked)}/> Missing only</label></div>
      <div className="material-type-filters" aria-label="Filter by material type"><button className={typeFilter==="All types"?"selected":""} aria-pressed={typeFilter==="All types"} onClick={()=>{setTypeFilter("All types");setOpenMaterialTypes(materialFilter.trim()?[...materialTypes]:[])}}>All types <span>{inventory.length}</span></button>{materialTypes.filter(type=>typeStats.has(type)).map(type=><button key={type} className={typeFilter===type?"selected":""} aria-pressed={typeFilter===type} onClick={()=>{setTypeFilter(type);setOpenMaterialTypes([type])}}>{type} <span>{typeStats.get(type)?.total}</span></button>)}</div>
      <p className="inventory-hint">Expand a material type or use the filters. Missing materials use one documented recipe per pattern; open a pattern for its color-specific checklist.</p>
-     <div className="material-groups">{inventoryGroups.map(({type,groups})=>{const isOpen=openMaterialTypes.includes(type);return <section key={type} className="material-type-section"><h2 className="material-type-heading"><button className="material-type-toggle" aria-expanded={isOpen} onClick={()=>setOpenMaterialTypes(prev=>prev.includes(type)?prev.filter(t=>t!==type):[...prev,type])}><span className="material-type-name">{type}</span><span className="material-type-count"><strong>{typeStats.get(type)?.owned||0}</strong> / {typeStats.get(type)?.total||0} owned</span><ChevronDown size={19} className={isOpen?"expanded":""}/></button></h2>{isOpen&&<div className="material-type-items">{groups.map(([name,rows])=><section className="mat-group" key={name}><h3>{name}<span>{rows.length} {rows.length===1?"variant":"variants"}</span></h3>{rows.map(([key,v])=><div className="mat-row" key={key}><label><input type="checkbox" checked={state.owned.includes(key)} onChange={()=>toggle("owned",key)}/><span>{v.m.variant||"Any"}</span></label><div className="mat-uses">{v.patterns.slice(0,3).map(p=><button key={p.id} onClick={()=>openRecipe(p.id,v.uses[p.id]?.id)}>{p.name}{v.uses[p.id]?.label&&" · "+v.uses[p.id].label}</button>)}{v.patterns.length>3&&<span title={v.patterns.slice(3).map(p=>p.name).join(", ")}>+{v.patterns.length-3} more</span>}</div></div>)}</section>)}</div>}</section>})}</div>
+     <div className="material-groups">{inventoryGroups.map(({type,groups})=>{const isOpen=openMaterialTypes.includes(type);return <section key={type} className="material-type-section"><h2 className="material-type-heading"><button className="material-type-toggle" aria-expanded={isOpen} onClick={()=>setOpenMaterialTypes(prev=>prev.includes(type)?prev.filter(t=>t!==type):[...prev,type])}><span className="material-type-name">{type}</span><span className="material-type-count"><strong>{typeStats.get(type)?.owned||0}</strong> / {typeStats.get(type)?.total||0} owned</span><ChevronDown size={19} className={isOpen?"expanded":""}/></button></h2>{isOpen&&<div className="material-type-items">{groups.map(([name,rows])=><section className="mat-group" key={name}><h3>{name}<span>{rows.length} {rows.length===1?"variant":"variants"}</span></h3>{rows.map(([key,v])=><div className="mat-row" key={key}><label><input type="checkbox" checked={state.owned.includes(key)} onChange={()=>toggle("owned",key)}/><span>{v.m.variant||"Not specified"}</span></label><div className="mat-uses">{v.patterns.slice(0,3).map(p=><button key={p.id} onClick={()=>openRecipe(p.id,v.uses[p.id]?.id)}>{p.name}{v.uses[p.id]?.label&&" · "+v.uses[p.id].label}</button>)}{v.patterns.length>3&&<span title={v.patterns.slice(3).map(p=>p.name).join(", ")}>+{v.patterns.length-3} more</span>}</div></div>)}</section>)}</div>}</section>})}</div>
      {!inventoryGroups.length&&<div className="empty"><Package size={32}/><h2>No matching materials</h2></div>}
     </>}
     <footer>Original sources are linked with each pattern. New creator collections retain published materials; some Devin Olsen recipes use Fulling Mill-focused equivalents.</footer>

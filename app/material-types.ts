@@ -5,6 +5,7 @@ export function materialType(m:Material):MaterialType{
  const item=m.item.toLowerCase(),role=m.role.toLowerCase();
  const has=(re:RegExp)=>re.test(item);
  // Product-family exceptions before generic role words.
+ if(has(/\b(?:slotted tungsten|tungsten|glass|brass) beads?\b|\b(?:brass|tungsten) cone heads?\b/))return "Beads & weights";
  if(has(/peacock eye sticks|peacock sword|peacock sticks|hen cape|\bemu\b/))return "Feathers";
  if(has(/adhesive eyes|stick.on eyes|eye sticks(?!.*peacock)|holographic dome/))return "Eyes";
  if(has(/\bthin skin\b|anti.static bag|swiss straw|midge stretch rib|eggstasy|squishenille|perdigones pearl body/))return "Chenille & body materials";
