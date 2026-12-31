@@ -1,4 +1,5 @@
 import { canonicalMaterialKey } from "./material-canonical";
+import { flysAndGuidesPatterns } from "./flys-and-guides";
 import roza from "./collections/roza_research.json";
 import miller from "./collections/miller_research.json";
 import croston from "./collections/croston_research.json";
@@ -81,5 +82,6 @@ export const seed:Pattern[]=[
 
  ...george, ...lance, ...charlie, ...kelly,
  ...roza, ...miller, ...croston, ...dorsey, ...cheech, ...curtis, ...wotton,
+ ...flysAndGuidesPatterns,
 ];
 export const materialKey=canonicalMaterialKey;

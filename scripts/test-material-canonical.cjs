@@ -7,6 +7,23 @@ const {seed,materialKey} = require('../app/patterns.ts');
 const {colorRecipes} = require('../app/streamer-colorways.ts');
 const {canonicalMaterial,normalizeOwnedKeys} = require('../app/material-canonical.ts');
 const {materialReadiness} = require('../app/material-requirements.ts');
+const guideRows = [
+  ...require('../app/collections/fg-dry-flies.json'),
+  ...require('../app/collections/fg-nymph-patterns.json'),
+  ...require('../app/collections/fg-streamers.json'),
+  ...require('../app/collections/fg-warmwater-flies.json'),
+];
+const guides = seed.filter(p => p.collection === 'Flys and Guides');
+assert.deepEqual(guides.map(p => p.id), guideRows.map(row => row.id));
+assert.equal(new Set(seed.map(p => p.id)).size, seed.length);
+for (const [index, row] of guideRows.entries()) {
+  const pattern = guides[index];
+  const verified = row.recipe?.status === 'verified' ? row.recipe : null;
+  assert.equal(pattern.source, row.patternUrl ?? row.galleryUrl, row.id);
+  assert.deepEqual(pattern.materials, verified?.materials ?? [], row.id);
+  assert.deepEqual(pattern.steps, verified?.steps ?? [], row.id);
+  if (!verified) assert.equal(materialReadiness(pattern, new Set()).total, 0, row.id);
+}
 const raw = m=>m.item.trim().toLowerCase()+'|'+m.variant.trim().toLowerCase();
 const m = (item,variant)=>({role:'Material',item,variant});
 const key = (item,variant)=>materialKey(m(item,variant));
