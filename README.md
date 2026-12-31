@@ -1,4 +1,20 @@
-# vinext-starter
+# Flybrary
+
+## Firebase deployment
+
+Use Node.js 24.12 or newer for the Firebase build. Run `npm ci` and `npm run build:firebase` to build the static app into `dist/firebase`.
+
+In the Firebase console, create or select a project, register a web app, enable Google under Authentication → Sign-in method, and create the default Cloud Firestore database in Native mode. Use the project’s default Hosting site. The app reads its client configuration from Firebase Hosting at `/__/firebase/init.json`.
+
+With the Firebase CLI signed in, deploy to that project:
+
+```sh
+firebase deploy --only firestore:rules,firestore:indexes,hosting --project YOUR_FIREBASE_PROJECT_ID
+```
+
+To migrate a library, choose **Export backup** in the original Flybrary site. On the Firebase site, sign in with Google and choose **Import backup**. The import replaces the library for the signed-in account. Test by refreshing and checking your saved patterns, notes, and inventory.
+
+## ChatGPT Sites build
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
 

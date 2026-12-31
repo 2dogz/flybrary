@@ -12,8 +12,8 @@ import { materialType, materialTypes, type MaterialType } from "./material-types
 
 import {guideIndex} from "./guide-index";
 const needsRecipe=(p:Pattern)=>p.materials.length===0;
-type State={custom:Pattern[];favorites:string[];tied:string[];owned:string[];notes:Record<string,string>;hidden:string[];stock?:StockEntry[]};
-const blank:State={custom:[],favorites:[],tied:[],owned:[],notes:{},hidden:[],stock:[]};
+export type State={custom:Pattern[];favorites:string[];tied:string[];owned:string[];notes:Record<string,string>;hidden:string[];stock?:StockEntry[]};
+export const blank:State={custom:[],favorites:[],tied:[],owned:[],notes:{},hidden:[],stock:[]};
 const cats=["All patterns","Perdigon","Nymph","Midge","Dry fly","Streamer","Attractor","Other"];
 const plural=(c:string)=>({"Perdigon":"Perdigons","Nymph":"Nymphs","Midge":"Midges","Dry fly":"Dry flies","Streamer":"Streamers","Attractor":"Attractors"}[c]||c);
 const collectionHubs:Record<string,{url:string;label:string}>={
@@ -33,7 +33,7 @@ const collectionHubs:Record<string,{url:string;label:string}>={
 const emptyForm={name:"",collection:"My patterns",category:"Nymph",summary:"",source:"",size:"",materials:"",steps:""};
 const fmtMaterials=(p:Pattern)=>p.materials.map(m=>[m.role,m.item,m.variant].join(" | ")).join("\n");
 const safeUrl=(s:string)=>{try{const u=new URL(s);return ["https:","http:"].includes(u.protocol)?u.href:""}catch{return ""}};
-function validState(v:unknown):v is State{
+export function validState(v:unknown):v is State{
  if(!v||typeof v!=="object")return false;
  const s=v as State;
  return (s.stock===undefined||validStock(s.stock))&&[s.favorites,s.tied,s.owned,s.hidden].every(x=>Array.isArray(x)&&x.every(y=>typeof y==="string"))&&!!s.notes&&typeof s.notes==="object"&&!Array.isArray(s.notes)&&Object.values(s.notes).every(x=>typeof x==="string")&&Array.isArray(s.custom)&&s.custom.every(p=>p&&["id","name","collection","category","summary","source","size"].every(k=>typeof p[k as keyof Pattern]==="string")&&Array.isArray(p.materials)&&p.materials.every(m=>m&&typeof m.item==="string"&&typeof m.role==="string"&&typeof m.variant==="string")&&Array.isArray(p.steps)&&p.steps.every(x=>typeof x==="string")&&Array.isArray(p.colors));
@@ -53,8 +53,10 @@ function VideoLink({p,detail=false}:{p:Pattern;detail?:boolean}){
  return <>{videos.map((url,i)=><a key={url} className={detail?"secondary youtube-link":"card-youtube"} href={safeHttp(url)} target="_blank" rel="noreferrer" title={`Watch ${p.name} on YouTube`} aria-label={`Watch ${p.name} on YouTube${i? " "+(i+1):""}`}><span className="youtube-icon" aria-hidden="true"><Play size={11} fill="currentColor" strokeWidth={0}/></span>{detail&&"YouTube tutorial"+(videos.length>1?" "+(i+1):"")}</a>)}</>
 }
 type AccountUser={displayName:string;email:string};
-type AppProps={initialUser:AccountUser|null;signInPath:string;signOutPath:string};
-function AccountControl({user,signInPath,signOutPath,saving,unsaved}:{user:AccountUser|null;signInPath:string;signOutPath:string;saving:boolean;unsaved:boolean}){
+export type LibraryStorage={load:()=>Promise<unknown>; save:(serialized:string,replace:boolean)=>Promise<unknown>; addStock:(stock:StockEntry[])=>Promise<unknown>};
+type AccountActions={signInPath:string;signOutPath:string;provider?:string;signIn?:()=>void;signOut?:()=>void};
+type AppProps=AccountActions&{initialUser:AccountUser|null;storage?:LibraryStorage};
+function AccountControl({user,signInPath,signOutPath,provider="ChatGPT",signIn,signOut,saving,unsaved}:AccountActions&{user:AccountUser|null;saving:boolean;unsaved:boolean}){
  const [open,setOpen]=useState(false);
  const menuRef=useRef<HTMLDivElement>(null);
  const triggerRef=useRef<HTMLButtonElement>(null);
@@ -66,17 +68,18 @@ function AccountControl({user,signInPath,signOutPath,saving,unsaved}:{user:Accou
   document.addEventListener("keydown",closeOnEscape);
   return()=>{document.removeEventListener("pointerdown",closeOutside);document.removeEventListener("keydown",closeOnEscape)};
  },[open]);
- const confirmLeave=(event:React.MouseEvent<HTMLAnchorElement>)=>{
-  if(unsaved&&!window.confirm("Some library changes have not been saved. Export a backup before leaving if you want to keep them. Continue anyway?"))event.preventDefault();
+ const accountClick=(event:React.MouseEvent<HTMLAnchorElement>,action?:()=>void)=>{
+  if(unsaved&&!window.confirm("Some library changes have not been saved. Export a backup before leaving if you want to keep them. Continue anyway?")){event.preventDefault();return;}
+  if(action){event.preventDefault();action();}
  };
- if(!user)return <a className="secondary account-sign-in" href={signInPath} target="_top" aria-label="Sign in with ChatGPT" onClick={confirmLeave}><LogIn size={17}/><span className="signin-full">Sign in with ChatGPT</span><span className="signin-short">Sign in</span></a>;
+ if(!user)return <a className="secondary account-sign-in" href={signInPath} target="_top" aria-label={`Sign in with ${provider}`} onClick={event=>accountClick(event,signIn)}><LogIn size={17}/><span className="signin-full">Sign in with {provider}</span><span className="signin-short">Sign in</span></a>;
  const initials=user.displayName===user.email?user.email.slice(0,2).toUpperCase():user.displayName.trim().split(/\s+/).slice(0,2).map(part=>Array.from(part)[0]||"").join("").toUpperCase();
  return <div className="account-menu" ref={menuRef}>
   <button className="account-trigger" ref={triggerRef} onClick={()=>setOpen(!open)} aria-expanded={open} aria-controls="account-popover" aria-label={`Account: ${user.displayName}, signed in`}><span className="account-avatar" aria-hidden="true">{initials||"?"}</span><span className="account-text"><strong className="account-name">{user.displayName}</strong><small className="account-status"><span className="account-dot"/> Signed in</small></span><ChevronDown size={14} className="account-chevron"/></button>
-  {open&&<div className="account-popover" id="account-popover"><div className="account-info"><strong>{user.displayName}</strong>{user.email!==user.displayName&&<span>{user.email}</span>}<small className="account-status"><span className="account-dot"/> Signed in with ChatGPT</small></div>{saving?<button className="account-logout" disabled><LogOut size={17}/> Finish saving before sign-out</button>:<a className="account-logout" href={signOutPath} target="_top" onClick={confirmLeave}><LogOut size={17}/> Sign out</a>}</div>}
+  {open&&<div className="account-popover" id="account-popover"><div className="account-info"><strong>{user.displayName}</strong>{user.email!==user.displayName&&<span>{user.email}</span>}<small className="account-status"><span className="account-dot"/> Signed in with {provider}</small></div>{saving?<button className="account-logout" disabled><LogOut size={17}/> Finish saving before sign-out</button>:<a className="account-logout" href={signOutPath} target="_top" onClick={event=>accountClick(event,signOut)}><LogOut size={17}/> Sign out</a>}</div>}
  </div>;
 }
-function App({initialUser,signInPath,signOutPath}:AppProps){
+function App({initialUser,storage,...account}:AppProps){
  const [sessionUser,setSessionUser]=useState(initialUser);
  const [state,setState]=useState<State>(blank);
  const [ready,setReady]=useState(false);
@@ -112,8 +115,15 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
  const load=async()=>{
   setSync("loading");
   try{
-   const r=await fetch("/api/library",{cache:"no-store"}); if(r.status===401){setSessionUser(null);setReady(false);setSync("signed-out");return;} if(!r.ok)throw Error();
-   const j=await r.json() as {state: unknown}; const data=j.state===null?blank:j.state;
+   let stored:unknown;
+   if(storage)stored=await storage.load();
+   else{
+    const r=await fetch("/api/library",{cache:"no-store"});
+    if(r.status===401){setSessionUser(null);setReady(false);setSync("signed-out");return;}
+    if(!r.ok)throw Error();
+    stored=(await r.json() as {state:unknown}).state;
+   }
+   const data=stored===null?blank:stored;
    if(!validState(data))throw Error();
    lastSaved.current=JSON.stringify(data); setState({...data,owned:normalizeOwnedKeys(data.owned)});setReady(true);setSync("saved");
   }catch{setSync("load-error");setReady(false)}
@@ -125,11 +135,13 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
   setSync("saving");
   queue.current=queue.current.catch(()=>{}).then(async()=>{
    try{
-    const r=await fetch("/api/library",{method:"PUT",headers:{"Content-Type":"application/json",...(replace?{"X-Flybrary-Replace":"backup"}:{})},body:serialized}); if(r.status===401){if(active.current){setSessionUser(null);setReady(false);}throw Error();} if(!r.ok)throw Error();
-    const j=await r.json() as {state?:unknown};
+    const savedState=storage?await storage.save(serialized,replace):await (async()=>{
+     const r=await fetch("/api/library",{method:"PUT",headers:{"Content-Type":"application/json",...(replace?{"X-Flybrary-Replace":"backup"}:{})},body:serialized}); if(r.status===401){if(active.current){setSessionUser(null);setReady(false);}throw Error();} if(!r.ok)throw Error();
+     return (await r.json() as {state?:unknown}).state;
+    })();
     lastSaved.current=serialized;
     if(active.current&&version===saveSerial.current){
-     if(validState(j.state)){const saved={...j.state,owned:normalizeOwnedKeys(j.state.owned)};stateRef.current=saved;setState(saved);lastSaved.current=JSON.stringify(saved);}
+     if(validState(savedState)){const saved={...savedState,owned:normalizeOwnedKeys(savedState.owned)};stateRef.current=saved;setState(saved);lastSaved.current=JSON.stringify(saved);}
      setSync("saved");
     }
    }catch{if(active.current&&version===saveSerial.current)setSync("error")}
@@ -258,10 +270,14 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    setStockSaving(true);setStockError("");
    await queue.current.catch(()=>{});
    setSync("saving");
-   const response=await fetch("/api/library",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({stock:added})});
-   const data=await response.json() as {state?:unknown;error?:string};
-   if(!response.ok||!validState(data.state))throw new Error(data.error||"Could not save materials.");
-   const saved={...data.state,owned:normalizeOwnedKeys(data.state.owned)};
+   const savedState=storage?await storage.addStock(added):await (async()=>{
+    const response=await fetch("/api/library",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({stock:added})});
+    const data=await response.json() as {state?:unknown;error?:string};
+    if(!response.ok)throw new Error(data.error||"Could not save materials.");
+    return data.state;
+   })();
+   if(!validState(savedState))throw new Error("Could not save materials.");
+   const saved={...savedState,owned:normalizeOwnedKeys(savedState.owned)};
    // Confirm the server returned every added entry before closing the form.
    if([...distinct].some(key=>!saved.owned.includes(key)))throw new Error("Some materials were not saved. Please retry.");
    stateRef.current=saved;setState(saved);lastSaved.current=JSON.stringify(saved);setSync("saved");
@@ -301,8 +317,8 @@ function App({initialUser,signInPath,signOutPath}:AppProps){
    <div className="sidebottom"><button onClick={exportData}><Download size={16}/> Export backup</button><button onClick={()=>importRef.current?.click()} disabled={!ready}><Folder size={16}/> Import backup</button><input ref={importRef} type="file" accept=".json,application/json" hidden onChange={importData}/></div>
   </aside>
   <main>
-   <header className="topbar"><div className="breadcrumbs"><button className="mobile-only iconbtn" aria-label="Open navigation" onClick={()=>setNav(true)}><Menu size={22}/></button><span>Flybrary</span><ChevronRight size={15}/><strong>{title}</strong></div><div className="topactions">{(sessionUser||sync==="error")&&<span className={`sync ${sync.includes("error")?"sync-error":""}`} role="status" title={sync==="saved"?"Library synced":sync==="saving"?"Saving library changes":sync==="loading"?"Loading your library":"Library not synced"}>{sync==="saved"?<Cloud size={16}/>:sync==="error"||sync==="load-error"?<AlertCircle size={16}/>:<Cloud size={16}/>} {sync==="saved"?"Synced":sync==="saving"?"Saving…":sync==="loading"?"Loading…":"Not synced"}</span>}<button className="primary add-recipe" onClick={beginAdd} disabled={!ready} aria-label="Add pattern"><Plus size={18}/><span>Add pattern</span></button><AccountControl user={sessionUser} signInPath={signInPath} signOutPath={signOutPath} saving={sync==="saving"} unsaved={sync==="error"}/></div></header>
-   {sync==="signed-out"&&<div className="warning">You’re not signed in. <a href={signInPath} target="_top">Sign in with ChatGPT</a> to save your library and material inventory.</div>}
+   <header className="topbar"><div className="breadcrumbs"><button className="mobile-only iconbtn" aria-label="Open navigation" onClick={()=>setNav(true)}><Menu size={22}/></button><span>Flybrary</span><ChevronRight size={15}/><strong>{title}</strong></div><div className="topactions">{(sessionUser||sync==="error")&&<span className={`sync ${sync.includes("error")?"sync-error":""}`} role="status" title={sync==="saved"?"Library synced":sync==="saving"?"Saving library changes":sync==="loading"?"Loading your library":"Library not synced"}>{sync==="saved"?<Cloud size={16}/>:sync==="error"||sync==="load-error"?<AlertCircle size={16}/>:<Cloud size={16}/>} {sync==="saved"?"Synced":sync==="saving"?"Saving…":sync==="loading"?"Loading…":"Not synced"}</span>}<button className="primary add-recipe" onClick={beginAdd} disabled={!ready} aria-label="Add pattern"><Plus size={18}/><span>Add pattern</span></button><AccountControl user={sessionUser} {...account} saving={sync==="saving"} unsaved={sync==="error"}/></div></header>
+   {sync==="signed-out"&&<div className="warning">You’re not signed in. <a href={account.signInPath} target="_top" onClick={event=>{if(account.signIn){event.preventDefault();account.signIn();}}}>Sign in with {account.provider||"ChatGPT"}</a> to save your library and material inventory.</div>}
    {sync==="load-error"&&<div className="warning">You can browse the collection, but your saved library could not be loaded. <button onClick={load}>Retry</button></div>}
    {sync==="error"&&<div className="warning">Changes are in memory but were not saved. {sessionUser?<button onClick={()=>scheduleSave(stateRef.current)}>Retry saving</button>:<span>Sign in again after exporting a backup.</span>} · <button onClick={exportData}>Export backup</button></div>}
    <div className="workspace">
