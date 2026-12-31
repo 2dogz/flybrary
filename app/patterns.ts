@@ -12,7 +12,7 @@ import lance from "./collections/lance_egan_research.json";
 import charlie from "./collections/charlie_craven_research.json";
 import kelly from "./collections/kelly_galloup_research.json";
 export type Material = {role:string; item:string; variant:string};
-export type Pattern = {id:string; name:string; collection:string; category:string; summary:string; source:string; size:string; colors:string[]; materials:Material[]; steps:string[]; credit?:string; custom?:boolean};
+export type Pattern = {id:string; name:string; collection:string; category:string; summary:string; source:string; size:string; colors:string[]; materials:Material[]; steps:string[]; tyer?:string; credit?:string; custom?:boolean};
 const m=(role:string,item:string,variant=""):Material=>({role,item,variant});
 const hook=(short=true,size="14–20")=>m("Hook",short?"Fulling Mill 5125 Jig Force Short":"Fulling Mill 5045 Jig Force",size);
 const bead=(color="Copper")=>m("Bead","TFF slotted tungsten bead",color);

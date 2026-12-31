@@ -4,6 +4,8 @@ import streamers from "./collections/fg-streamers.json";
 import warmwaterFlies from "./collections/fg-warmwater-flies.json";
 import type { Material, Pattern } from "./patterns";
 
+export const flysAndGuidesTyer = "Jeremy Hunt";
+
 type CatalogEntry = {
   id: string;
   name: string;
@@ -27,6 +29,7 @@ function toPattern(entry: CatalogEntry): Pattern {
     id: entry.id,
     name: entry.name,
     collection: entry.collection,
+    tyer: flysAndGuidesTyer,
     category: entry.category,
     source: entry.patternUrl ?? entry.galleryUrl,
     summary: entry.summary ?? "",

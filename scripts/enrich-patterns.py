@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from collections import Counter
 BASE='https://tacticalflyfisher.com/blogs/news/'
 INDEX='app/pattern-media.json'
-pats=[p for f in glob.glob('app/collections/*.json') for p in json.load(open(f))]
+pats=[p for f in glob.glob('app/collections/*.json') for p in json.load(open(f)) if 'source' in p]
 for i,n,c,s in re.findall(r'def\(\{id:"([^"]+)",name:"([^"]+)",category:"([^"]+)",slug:"([^"]+)"',open('app/patterns.ts').read()):
  pats.append(dict(id=i,name=n,category=c,collection='Devin Olsen',source=s if s.startswith('http') else BASE+s))
 shared=Counter(p['source'] for p in pats)
