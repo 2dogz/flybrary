@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "kelly-sex-dungeon",
+    "name": "Sex Dungeon",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=mnbRj0Ed3Ws",
+    "size": "#2 rear / #1/0 front",
+    "colors": [
+      "#f2f0e5",
+      "#bec6ce",
+      "#b83135"
+    ],
+    "summary": "Articulated, deer-hair-headed baitfish with a weighted front.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Daiichi 2460",
+        "variant": "#2"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Daiichi 2460",
+        "variant": "#1/0"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail / skirt / optional wings",
+        "item": "Marabou",
+        "variant": "White"
+      },
+      {
+        "role": "Flash",
+        "item": "Flashabou",
+        "variant": "Silver"
+      },
+      {
+        "role": "Body",
+        "item": "Ice Dub",
+        "variant": "Pearl or UV Minnow Belly"
+      },
+      {
+        "role": "Hackle",
+        "item": "Schlappen",
+        "variant": "White"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, silver"
+      },
+      {
+        "role": "Legs",
+        "item": "Barred Crazy Legs",
+        "variant": "White/pearl flake"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "Red, 1"
+      },
+      {
+        "role": "Eyes",
+        "item": "Double pupil lead eyes",
+        "variant": "Large, red/white/black"
+      },
+      {
+        "role": "Head / collar",
+        "item": "Deer belly hair",
+        "variant": "White"
+      }
+    ],
+    "steps": [
+      "Dress the rear hook with marabou, flash, dubbing, palmered hackle, rib and legs.",
+      "Link it to the front hook with wire and bead.",
+      "Repeat the body and add the eyes; stack and trim the deer hair head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-mini-dungeon",
+    "name": "Mini Dungeon",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=EvL-gJ4vWFI",
+    "size": "#6 rear / #4 front",
+    "colors": [
+      "#e7d7b4",
+      "#b9a17b",
+      "#76513b"
+    ],
+    "summary": "Smaller, mottled version of the Sex Dungeon; natural colorway.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Daiichi 2460",
+        "variant": "#6"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Daiichi 2460",
+        "variant": "#4"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail",
+        "item": "Marabou",
+        "variant": "Cream below natural grizzly"
+      },
+      {
+        "role": "Wing / front tail",
+        "item": "Marabou",
+        "variant": "Natural grizzly"
+      },
+      {
+        "role": "Body",
+        "item": "Ice Dub",
+        "variant": "UV tan"
+      },
+      {
+        "role": "Hackle",
+        "item": "Grizzly variant saddle",
+        "variant": "Or barred dark ginger"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Small, gold"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand, 17 lb"
+      },
+      {
+        "role": "Legs",
+        "item": "Hot Tipped Crazy Legs",
+        "variant": "Root beer/orange"
+      },
+      {
+        "role": "Eyes",
+        "item": "Double pupil lead eyes",
+        "variant": "Small, yellow"
+      },
+      {
+        "role": "Head",
+        "item": "Deer hair",
+        "variant": "Natural"
+      }
+    ],
+    "steps": [
+      "Tie the rear hook with a layered tail, ribbed hackle and marabou wing.",
+      "Connect the hooks and repeat the body on the front.",
+      "Add legs, eyes and a compact deer hair head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-zoo-cougar",
+    "name": "Zoo Cougar",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=iaaENRowa8s",
+    "size": "#2",
+    "colors": [
+      "#e0b83e",
+      "#ebdfd1",
+      "#76513b"
+    ],
+    "summary": "Unweighted-profile sculpin with a prominent deer hair head and mallard wing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Dai-Riki 710",
+        "variant": "#2"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail",
+        "item": "Marabou",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Body",
+        "item": "Sparkle Braid",
+        "variant": "Pearl"
+      },
+      {
+        "role": "Underwing",
+        "item": "Calf tail",
+        "variant": "White"
+      },
+      {
+        "role": "Wing",
+        "item": "Mallard flank",
+        "variant": "Wood duck gold"
+      },
+      {
+        "role": "Head / collar",
+        "item": "Deer hair",
+        "variant": "Yellow"
+      }
+    ],
+    "steps": [
+      "Tie the tail, wrap the braid, and layer calf tail below the mallard wing.",
+      "Spin and trim the deer hair at the head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-peanut-envy",
+    "name": "Peanut Envy",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=-p4VwgQfO5k",
+    "size": "#4 rear / #1 front",
+    "colors": [
+      "#687343",
+      "#ac7044",
+      "#d3a74c"
+    ],
+    "summary": "Galloup's adaptation of the Circus Peanut, with a cone and dubbed body.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Daiichi 2460 or MFC articulated streamer hook",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Daiichi 2460 or MFC articulated streamer hook",
+        "variant": "#1"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail / wing",
+        "item": "Marabou",
+        "variant": "Olive"
+      },
+      {
+        "role": "Flash",
+        "item": "Flashabou",
+        "variant": "Copper"
+      },
+      {
+        "role": "Body / rear head",
+        "item": "Ice Dub",
+        "variant": "Olive"
+      },
+      {
+        "role": "Hackle",
+        "item": "Schlappen or saddle",
+        "variant": "Olive grizzly variant"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, copper"
+      },
+      {
+        "role": "Legs",
+        "item": "Barred Crazy Legs",
+        "variant": "Golden yellow/pearl flake"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "1"
+      },
+      {
+        "role": "Skirt",
+        "item": "Schlappen aftershaft or marabou",
+        "variant": "Olive grizzly variant / olive"
+      },
+      {
+        "role": "Head",
+        "item": "Brass conehead",
+        "variant": "Large, black nickel"
+      }
+    ],
+    "steps": [
+      "Build the rear hook with marabou, dubbing, ribbed hackle and legs.",
+      "Connect to the cone-equipped front hook and repeat the body.",
+      "Finish with olive dubbing behind the cone."
+    ],
+    "credit": "Adapted by Kelly Galloup from Russ Maddin's Circus Peanut."
+  },
+  {
+    "id": "kelly-barely-legal",
+    "name": "Conehead Barely Legal",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=TWUvkUEG3YI",
+    "size": "#4 rear / #2 front",
+    "colors": [
+      "#687343",
+      "#f2f0e5",
+      "#ebdfd1"
+    ],
+    "summary": "Compact marabou baitfish with a stacked two-tone profile and conehead.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7050",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7050",
+        "variant": "#2"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier"
+      },
+      {
+        "role": "Tail / wings",
+        "item": "Marabou",
+        "variant": "White below olive"
+      },
+      {
+        "role": "Body",
+        "item": "Cactus Chenille",
+        "variant": "Medium, pearl"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand, 17 lb"
+      },
+      {
+        "role": "Collar",
+        "item": "Ice Dub",
+        "variant": "Minnow Belly or Pearl"
+      },
+      {
+        "role": "Head",
+        "item": "Brass conehead",
+        "variant": "Large, black nickel"
+      }
+    ],
+    "steps": [
+      "Use chenille to anchor successive white and olive marabou stacks.",
+      "Connect the hooks and repeat the layered body on the front.",
+      "Dub the collar behind the cone."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-laser-legal",
+    "name": "Laser Legal",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=XEKusnx-wbY",
+    "size": "#4 rear / #4 front",
+    "colors": [
+      "#f2f0e5",
+      "#687343",
+      "#b49ac7"
+    ],
+    "summary": "Slimmer, jigging-style baitfish derived from the Barely Legal.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Daiichi 2460",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Gamakatsu B10S",
+        "variant": "#4"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail / bottom wing",
+        "item": "Marabou",
+        "variant": "White"
+      },
+      {
+        "role": "Top wing",
+        "item": "Senyo's Laser Dub",
+        "variant": "Sculpin olive, olive and black blend"
+      },
+      {
+        "role": "Body",
+        "item": "Ice Dub",
+        "variant": "Pearl"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Final lower wing",
+        "item": "Senyo's Laser Dub",
+        "variant": "White"
+      },
+      {
+        "role": "Cheek",
+        "item": "Senyo's Laser Dub",
+        "variant": "Lavender"
+      },
+      {
+        "role": "Bead",
+        "item": "Countersunk tungsten bead",
+        "variant": "3/16 inch, black"
+      }
+    ],
+    "steps": [
+      "Stack white marabou below the olive blend on both sections, filling the gaps with pearl dubbing.",
+      "Articulate the hooks, then add the white lower tying hair and lavender cheek behind the bead."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-wooly-sculpin",
+    "name": "Wooly Sculpin",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=30lgdN2vQRQ",
+    "size": "#2",
+    "colors": [
+      "#b9a17b",
+      "#e7d7b4",
+      "#76513b"
+    ],
+    "summary": "Single-hook sculpin with a palmered body and clipped deer hair head.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Dai-Riki 710",
+        "variant": "#2"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail",
+        "item": "Marabou",
+        "variant": "Cream and tan/brown barred"
+      },
+      {
+        "role": "Body",
+        "item": "Chenille",
+        "variant": "Tan or ginger/white variegated"
+      },
+      {
+        "role": "Hackle",
+        "item": "Neck hackle or strung rooster saddle",
+        "variant": "Light brown or ginger"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, gold"
+      },
+      {
+        "role": "Head / collar",
+        "item": "Deer hair",
+        "variant": "Natural"
+      }
+    ],
+    "steps": [
+      "Build the marabou tail, wrap the chenille and hackle, secure with the wire rib.",
+      "Add and trim the natural deer hair collar and head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-boogie-man",
+    "name": "Boogie Man",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=cJ8Brl7W62o",
+    "size": "#4 rear / #1 front",
+    "colors": [
+      "#687343",
+      "#ac7044",
+      "#d3a74c"
+    ],
+    "summary": "Articulated sculpin with flank feathers, lead eyes and wool head.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7050 or Daiichi 2460",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7050 or Daiichi 2460",
+        "variant": "#1"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail / skirt",
+        "item": "Marabou",
+        "variant": "Olive"
+      },
+      {
+        "role": "Flash",
+        "item": "Flashabou",
+        "variant": "Copper"
+      },
+      {
+        "role": "Body",
+        "item": "Cactus Chenille",
+        "variant": "Medium, olive"
+      },
+      {
+        "role": "Hackle",
+        "item": "Strung saddle or American hackle",
+        "variant": "Sculpin olive / olive"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, copper"
+      },
+      {
+        "role": "Wing",
+        "item": "Mallard flank",
+        "variant": "Wood duck gold"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "Ruby or red, 1–2"
+      },
+      {
+        "role": "Eyes",
+        "item": "Double pupil lead eyes",
+        "variant": "Large, yellow"
+      },
+      {
+        "role": "Head",
+        "item": "Spirit River UV2 Sculpin Wool",
+        "variant": "Medium olive"
+      }
+    ],
+    "steps": [
+      "Dress the rear with marabou, chenille, ribbed hackle and a flank wing.",
+      "Articulate to the front hook, repeat the body and flank wing, then add lead eyes and sculpt the wool head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-nancy-p",
+    "name": "Nancy P",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=oxUd00v3cMc",
+    "size": "#4 rear / #2 front",
+    "colors": [
+      "#687343",
+      "#76513b",
+      "#e77929"
+    ],
+    "summary": "Articulated crayfish with mobile rabbit claws and a clipped head.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7050",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7050",
+        "variant": "#2"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Legs",
+        "item": "Hot Tipped Crazy Legs",
+        "variant": "Root beer/orange"
+      },
+      {
+        "role": "Body",
+        "item": "Spirit River Estaz",
+        "variant": "Medium, pearl olive"
+      },
+      {
+        "role": "Claws / skirt",
+        "item": "Rabbit strip",
+        "variant": "1/8 inch, gold or sand variant"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass beads",
+        "variant": "2 × 6/0, red or root beer"
+      },
+      {
+        "role": "Hackle",
+        "item": "MFC barred saddle",
+        "variant": "Brown"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, gold"
+      },
+      {
+        "role": "Head / collar",
+        "item": "Deer hair",
+        "variant": "Natural"
+      },
+      {
+        "role": "Eyes",
+        "item": "Double pupil lead eyes",
+        "variant": "Medium, yellow/white/black"
+      }
+    ],
+    "steps": [
+      "Dress rear with legs, Estaz and paired rabbit claws.",
+      "Articulate to the front hook, add rabbit skirt, body, ribbed hackle and legs.",
+      "Finish with eyes and trimmed deer hair."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-flatliner",
+    "name": "Flatliner",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=VLyQQQPEYik",
+    "size": "#1 rear / #1/0 front",
+    "colors": [
+      "#687343",
+      "#e0b83e",
+      "#d3a74c"
+    ],
+    "summary": "Side-oriented articulated wounded-baitfish imitation, olive/yellow recipe.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Partridge Universal Predator",
+        "variant": "#1"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Partridge Universal Predator",
+        "variant": "#1/0"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier"
+      },
+      {
+        "role": "Tail",
+        "item": "Whiting American rooster saddle",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Flash",
+        "item": "MFC Holosheen Spectrum or Flashabou",
+        "variant": "1/69 inch, or holographic firetiger"
+      },
+      {
+        "role": "Body",
+        "item": "UV Polar Chenille",
+        "variant": "UV gold"
+      },
+      {
+        "role": "Collar / wings",
+        "item": "Marabou",
+        "variant": "Yellow under olive"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand, 17 lb"
+      },
+      {
+        "role": "Head",
+        "item": "Senyo's Laser Dub",
+        "variant": "Olive top, yellow bottom"
+      },
+      {
+        "role": "Eyes",
+        "item": "MFC Jurassic Eyes",
+        "variant": "8 mm, gold/red"
+      }
+    ],
+    "steps": [
+      "Build the rear with saddle feathers, flash, chenille and marabou.",
+      "Join to the front hook and stack opposing marabou colors in the side-oriented profile.",
+      "Form the two-tone dub head and attach the eyes."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-mini-bangtail",
+    "name": "Mini Bangtail T&A",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=-hic37LtIVo",
+    "size": "#4 rear / #2 front",
+    "colors": [
+      "#e0b83e",
+      "#687343",
+      "#76513b"
+    ],
+    "summary": "Compact version of the T&A baitfish family, olive/yellow recipe.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7052",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7050",
+        "variant": "#2"
+      },
+      {
+        "role": "Flash",
+        "item": "Holographic Flashabou",
+        "variant": "Fire tiger"
+      },
+      {
+        "role": "Tail",
+        "item": "Schlappen or Whiting American rooster saddle",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Underwing",
+        "item": "Marabou",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Wing",
+        "item": "MFC Buggerbou Mini Barred",
+        "variant": "Olive/brown"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "1, red"
+      },
+      {
+        "role": "Body",
+        "item": "UV Polar Chenille",
+        "variant": "UV gold"
+      },
+      {
+        "role": "Head",
+        "item": "Senyo's Laser Dub",
+        "variant": "Yellow below; sculpin olive/olive blend above"
+      },
+      {
+        "role": "Eyes",
+        "item": "Stick-on eyes",
+        "variant": "6 mm"
+      }
+    ],
+    "steps": [
+      "Build the rear with flash, saddle and contrasting feather wings.",
+      "Join the front, dress with chenille and marabou, and shape contrasting Laser Dub before adding eyes."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-slick-willy",
+    "name": "Slick Willy",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=vK7YxnPd_kQ",
+    "size": "#2 rear / #1/0 front",
+    "colors": [
+      "#bec6ce",
+      "#597b9a",
+      "#d3a74c"
+    ],
+    "summary": "Articulated flashy baitfish with layered synthetic wings.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7052",
+        "variant": "#2"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7052",
+        "variant": "#1/0"
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "6/0, white"
+      },
+      {
+        "role": "Tail",
+        "item": "Saddle or schlappen",
+        "variant": "White"
+      },
+      {
+        "role": "Underbody",
+        "item": "Holographic tinsel",
+        "variant": "Large, silver"
+      },
+      {
+        "role": "Rear body",
+        "item": "UV Polar Chenille",
+        "variant": "UV silver"
+      },
+      {
+        "role": "Top wing",
+        "item": "Ice Dub Shimmer Fringe",
+        "variant": "Yellow, UV Steelie Blue, black pearl (front only)"
+      },
+      {
+        "role": "Top wing",
+        "item": "Ghost Flash",
+        "variant": "Golden olive"
+      },
+      {
+        "role": "Bottom wing",
+        "item": "Ghost Flash",
+        "variant": "Pearl white"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon Micro Ultra Wire",
+        "variant": "19-strand, 26 lb"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "1, pearl"
+      },
+      {
+        "role": "Front body",
+        "item": "Predator Wrap",
+        "variant": "UV silver"
+      },
+      {
+        "role": "Eyes",
+        "item": "Fish Skull Living Eyes",
+        "variant": "8.5 mm, Earth"
+      }
+    ],
+    "steps": [
+      "Dress the rear with feathers, metallic underbody and layered flash wings.",
+      "Articulate, repeat the layered profile with Predator Wrap forward, and attach the eyes."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-tips-up",
+    "name": "Tips Up",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=PfiOXUxNWCk",
+    "size": "#2 rear / #1/0 front",
+    "colors": [
+      "#f2f0e5",
+      "#bec6ce",
+      "#b83135"
+    ],
+    "summary": "Articulated buoyant-rear baitfish with a weighted head.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "MFC 7052",
+        "variant": "#2"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "MFC 7050",
+        "variant": "#1/0"
+      },
+      {
+        "role": "Tail / skirt",
+        "item": "Marabou",
+        "variant": "White"
+      },
+      {
+        "role": "Flash",
+        "item": "Holographic Flashabou",
+        "variant": "Silver and rainbow"
+      },
+      {
+        "role": "Rear body",
+        "item": "Popper heads",
+        "variant": "2, white"
+      },
+      {
+        "role": "Hackle",
+        "item": "Schlappen",
+        "variant": "White"
+      },
+      {
+        "role": "Connection",
+        "item": "AFW Surflon wire",
+        "variant": "19-strand"
+      },
+      {
+        "role": "Spacer",
+        "item": "Glass bead",
+        "variant": "1, large"
+      },
+      {
+        "role": "Front body / standard head",
+        "item": "Cactus Chenille",
+        "variant": "Medium, pearl"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Medium, red"
+      },
+      {
+        "role": "Eyes",
+        "item": "Double pupil lead eyes",
+        "variant": "Large, red"
+      },
+      {
+        "role": "Legs",
+        "item": "Crazy Legs",
+        "variant": "White silver flash"
+      },
+      {
+        "role": "Optional wool head",
+        "item": "Ram's wool",
+        "variant": "White"
+      }
+    ],
+    "steps": [
+      "Dress the buoyant rear section with popper heads, tail and hackle.",
+      "Link the weighted front section; add palmered hackle, chenille, legs and eyes.",
+      "Finish with chenille or the wool-head variation."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-angler-fish",
+    "name": "Angler Fish",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=5edJuD_tm0o",
+    "size": "#4 rear / #1/0 front",
+    "colors": [
+      "#e77929",
+      "#e0b83e",
+      "#687343"
+    ],
+    "summary": "Bright-tailed articulated streamer with a heavily dressed front.",
+    "materials": [
+      {
+        "role": "Hook (rear)",
+        "item": "Daiichi 1640",
+        "variant": "#4"
+      },
+      {
+        "role": "Hook (front)",
+        "item": "Daiichi 2460",
+        "variant": "#1/0"
+      },
+      {
+        "role": "Thread",
+        "item": "GSP",
+        "variant": "100 denier, white"
+      },
+      {
+        "role": "Tail",
+        "item": "Marabou",
+        "variant": "1 orange and 2 sunburst yellow plumes"
+      },
+      {
+        "role": "Connection",
+        "item": "Beadalon or AFW wire",
+        "variant": ".38 mm"
+      },
+      {
+        "role": "Weight",
+        "item": "Weighting wire",
+        "variant": ".025 inch, 15 wraps"
+      },
+      {
+        "role": "Skirt",
+        "item": "Holographic Flashabou",
+        "variant": "Firetiger"
+      },
+      {
+        "role": "Skirt",
+        "item": "Marabou",
+        "variant": "Olive"
+      },
+      {
+        "role": "Wing",
+        "item": "Rooster hackle",
+        "variant": "Dark olive grizzly"
+      },
+      {
+        "role": "Body / head",
+        "item": "UV Polar Chenille",
+        "variant": "Olive brown"
+      },
+      {
+        "role": "Hackle",
+        "item": "Schlappen",
+        "variant": "Olive grizzly"
+      },
+      {
+        "role": "Legs",
+        "item": "Barred Crazy Legs",
+        "variant": "Orange/gold flake"
+      },
+      {
+        "role": "Legs",
+        "item": "Chrome Sili Legs",
+        "variant": "Gold/pumpkin"
+      },
+      {
+        "role": "Eyes",
+        "item": "MFC Sparkle dumbbell eyes",
+        "variant": "Large, yellow"
+      }
+    ],
+    "steps": [
+      "Stack the orange and yellow rear tail.",
+      "Articulate, weight the forward third, and add the skirt, body feathers and chenille.",
+      "Finish with the legs, dumbbell eyes and chenille head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-stacked-blonde",
+    "name": "Stacked Blonde",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=exFdB6jqNTU",
+    "size": "#2",
+    "colors": [
+      "#e0b83e",
+      "#e7d7b4"
+    ],
+    "summary": "Simple bucktail baitfish with stacked hair and marabou.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "MFC 7055 Belly Bumper",
+        "variant": "#2"
+      },
+      {
+        "role": "Thread",
+        "item": "Nylon 3/0 or GSP 100",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Tail / body",
+        "item": "Bucktail",
+        "variant": "Yellow"
+      },
+      {
+        "role": "Wing",
+        "item": "Marabou",
+        "variant": "Yellow"
+      }
+    ],
+    "steps": [
+      "Stack bucktail along the hook to form the baitfish profile, finish with a marabou wing, and secure the head."
+    ],
+    "credit": "Adaptation of Joe Brooks' Platinum Blonde."
+  },
+  {
+    "id": "kelly-belly-bumper",
+    "name": "Belly Bumper Craw",
+    "category": "Streamer",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=UOWFCkFAsNE",
+    "size": "Not specified",
+    "colors": [
+      "#687343",
+      "#d3a74c",
+      "#ac7044"
+    ],
+    "summary": "Compact bead-weighted crayfish designed for bottom presentations.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Umpqua U106",
+        "variant": ""
+      },
+      {
+        "role": "Legs / antennae",
+        "item": "MFC Barred Sexi-Floss",
+        "variant": "Small, golden yellow"
+      },
+      {
+        "role": "Body",
+        "item": "Whitlock SLF Dubbing",
+        "variant": "Scud & Shrimp Olive"
+      },
+      {
+        "role": "Claws / wing",
+        "item": "Pine squirrel strips",
+        "variant": "Olive"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Brassie, copper"
+      },
+      {
+        "role": "Bead",
+        "item": "Countersunk tungsten bead",
+        "variant": "3/16 inch (4.6 mm), copper"
+      }
+    ],
+    "steps": [
+      "Seat the bead, attach the legs and squirrel claws.",
+      "Dub the olive body, lay the squirrel wing over it and secure with the wire rib."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-corona-caddis",
+    "name": "Corona Caddis",
+    "category": "Nymph",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=0MQIT7zkU0E",
+    "size": "Not specified",
+    "colors": [
+      "#7e9b48",
+      "#888e8d",
+      "#76513b",
+      "#252626"
+    ],
+    "summary": "Subsurface caddis imitation with ostrich rib and head.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Firehole 317",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "12/0"
+      },
+      {
+        "role": "Body",
+        "item": "EP Trigger Point Fibers or Z-Lon",
+        "variant": "UV green"
+      },
+      {
+        "role": "Rib",
+        "item": "Ostrich herl",
+        "variant": "Natural gray"
+      },
+      {
+        "role": "Legs",
+        "item": "Emu",
+        "variant": "Brown"
+      },
+      {
+        "role": "Head",
+        "item": "Ostrich herl",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Form the green fiber body, segment with gray ostrich herl and add emu legs.",
+      "Finish with a black ostrich head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-sunk-spinner",
+    "name": "Sunk Spinner",
+    "category": "Nymph",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=JlYD9P_0fa8",
+    "size": "Not specified",
+    "colors": [
+      "#9a4f35",
+      "#888e8d",
+      "#76513b"
+    ],
+    "summary": "Submerged rusty spinner with a turkey biot body and partridge.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Daiichi 1180",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Danville",
+        "variant": "6/0"
+      },
+      {
+        "role": "Tail / hackle",
+        "item": "Hungarian partridge",
+        "variant": "Brown or natural"
+      },
+      {
+        "role": "Body",
+        "item": "Turkey biot",
+        "variant": "Rusty Spinner"
+      },
+      {
+        "role": "Wing",
+        "item": "MFC Z-Yarn",
+        "variant": "Adams gray or dun"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Adams gray"
+      }
+    ],
+    "steps": [
+      "Tie in partridge tail, wrap the biot abdomen, attach the wing and dub thorax, then add the partridge hackle."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-sunk-ant-jig",
+    "name": "Sunk Ant Jig",
+    "category": "Nymph",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=yJw5-CoImd0",
+    "size": "Not specified",
+    "colors": [
+      "#e77929",
+      "#252626",
+      "#76513b"
+    ],
+    "summary": "Weighted, smooth-bodied ant; uses the Fulling Mill Jig Force hook.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5045 Jig Force",
+        "variant": ""
+      },
+      {
+        "role": "Bead",
+        "item": "Hanak slotted tungsten bead",
+        "variant": "3.0 mm, matte black"
+      },
+      {
+        "role": "Abdomen / thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "6/0, orange"
+      },
+      {
+        "role": "Legs",
+        "item": "Grizzly hen hackle",
+        "variant": "Coachman brown"
+      },
+      {
+        "role": "Thorax / thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "6/0, black"
+      },
+      {
+        "role": "Finish",
+        "item": "Solarez Bone Dry UV resin",
+        "variant": "Clear"
+      }
+    ],
+    "steps": [
+      "Mount the bead, create the orange abdomen and coat with resin.",
+      "Add brown hen hackle legs and build a black thorax; cure the finish."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-sunk-trico",
+    "name": "Sunk Trico Spinner",
+    "category": "Nymph",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=YrSaMzarUA4",
+    "size": "Not specified",
+    "colors": [
+      "#687343",
+      "#888e8d",
+      "#252626"
+    ],
+    "summary": "Sparse submerged trico spinner for fish feeding just below the surface.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "TMC 101",
+        "variant": ""
+      },
+      {
+        "role": "Tail / wing",
+        "item": "EP Trigger Point Fibers",
+        "variant": "Pale Morning Dun"
+      },
+      {
+        "role": "Body / thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "18/0, olive"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Secure the fiber tail, form a slender olive thread abdomen and attach the fiber wing.",
+      "Add a small black dubbed thorax and finish."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-downed-caddis",
+    "name": "Downed Caddis",
+    "category": "Nymph",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=ZgJYx3PkqV8",
+    "size": "Not specified",
+    "colors": [
+      "#687343",
+      "#a4c63a",
+      "#f2f0e5"
+    ],
+    "summary": "Diving female caddis imitation with a chartreuse egg sac.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Daiichi 1130 or scud hook",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Danville",
+        "variant": "6/0"
+      },
+      {
+        "role": "Egg sac",
+        "item": "Super Fine Dubbing",
+        "variant": "Chartreuse"
+      },
+      {
+        "role": "Body",
+        "item": "Super Fine Dubbing",
+        "variant": "Brown olive"
+      },
+      {
+        "role": "Wing",
+        "item": "Emergent Sparkle Yarn",
+        "variant": "White"
+      },
+      {
+        "role": "Hackle",
+        "item": "Hungarian partridge",
+        "variant": "Natural"
+      }
+    ],
+    "steps": [
+      "Dub the chartreuse egg sac followed by the olive body.",
+      "Attach a white wing and add the partridge hackle."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-found-link",
+    "name": "Found Link Hackle Stacker",
+    "category": "Dry fly",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=_CIRpjPuOB0",
+    "size": "Not specified",
+    "colors": [
+      "#76513b",
+      "#888e8d",
+      "#687343"
+    ],
+    "summary": "Low-profile hackle-stacker dry fly with a deer hair body.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "TMC 100",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "12/0"
+      },
+      {
+        "role": "Tail",
+        "item": "Coq de Leon rooster saddle",
+        "variant": "Fiery ginger"
+      },
+      {
+        "role": "Body",
+        "item": "Short fine deer hair",
+        "variant": ""
+      },
+      {
+        "role": "Wing",
+        "item": "EP Trigger Point Fibers",
+        "variant": "Western Caddis Gray"
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Cree or dark barred ginger"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Brown olive"
+      }
+    ],
+    "steps": [
+      "Secure the tail, build the deer hair body and fiber wing, form the hackle stack and dub the thorax.",
+      "Follow the original demonstration for the stacker technique."
+    ],
+    "credit": "Galloup's interpretation of Mike Mercer's Missing Link."
+  },
+  {
+    "id": "kelly-cripple",
+    "name": "Galloup Cripple",
+    "category": "Dry fly",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=ff5iHuyNmD0",
+    "size": "Not specified",
+    "colors": [
+      "#687343",
+      "#888e8d",
+      "#76513b"
+    ],
+    "summary": "Mayfly cripple with a flattened wing profile.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Daiichi 1100",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Danville 6/0 or Roman Moser Powersilk 10/0",
+        "variant": ""
+      },
+      {
+        "role": "Tail",
+        "item": "MFC Micro Barred Fibbetts",
+        "variant": "Dun/barred black"
+      },
+      {
+        "role": "Body",
+        "item": "Super Fine Dubbing",
+        "variant": ""
+      },
+      {
+        "role": "Wing",
+        "item": "Sparkle Emerger Yarn or Z-Yarn",
+        "variant": "Gray or dun"
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Olive grizzly"
+      }
+    ],
+    "steps": [
+      "Follow the tutorial for the shank bend, then tie the tails, dub the body, secure the wing and hackle, and draw the wing flat."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-double-wing-caddis",
+    "name": "Double Wing Caddis",
+    "category": "Dry fly",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=qFmxhwX5Ptw",
+    "size": "Not specified",
+    "colors": [
+      "#b9a17b",
+      "#76513b",
+      "#e7d7b4"
+    ],
+    "summary": "X-Caddis-style dry with a second deer hair stack.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "TMC 100",
+        "variant": ""
+      },
+      {
+        "role": "Shuck",
+        "item": "MFC Z-Yarn",
+        "variant": ""
+      },
+      {
+        "role": "Body",
+        "item": "Super Fine Dubbing",
+        "variant": ""
+      },
+      {
+        "role": "Wing",
+        "item": "Short fine deer hair",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Secure the yarn shuck and dub a slim body.",
+      "Tie two stacks of deer hair to create the tapered wing."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-skunk-ant",
+    "name": "Skunk Ant",
+    "category": "Dry fly",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=2e91MprKHNs",
+    "size": "Not specified",
+    "colors": [
+      "#76513b",
+      "#ac6e3d",
+      "#252626"
+    ],
+    "summary": "Segmented terrestrial with a deer hair wing and rubber legs.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "TMC 101",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli Nano Silk",
+        "variant": "18/0, olive"
+      },
+      {
+        "role": "Abdomen / head",
+        "item": "Super Fine Dubbing",
+        "variant": "Mahogany brown"
+      },
+      {
+        "role": "Underwing",
+        "item": "EP Trigger Point Fibers",
+        "variant": "Pale Morning Dun"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Cinnamon caddis"
+      },
+      {
+        "role": "Wing",
+        "item": "Short fine deer hair",
+        "variant": ""
+      },
+      {
+        "role": "Legs",
+        "item": "MFC Centipede Legs",
+        "variant": "Small, speckled tan"
+      },
+      {
+        "role": "Head",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Dub the mahogany abdomen and cinnamon thorax, add the wing layers and rubber legs, then shape the two-tone head."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-ant-acid",
+    "name": "Ant Acid",
+    "category": "Dry fly",
+    "collection": "Kelly Galloup",
+    "source": "https://www.youtube.com/watch?v=Ubjsn8rgKYo",
+    "size": "Not specified",
+    "colors": [
+      "#ac6e3d",
+      "#d3a74c",
+      "#76513b"
+    ],
+    "summary": "Three-segment terrestrial with flash under a deer hair wing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "TMC 900BL",
+        "variant": ""
+      },
+      {
+        "role": "Body segments",
+        "item": "Super Fine Dubbing",
+        "variant": "Cinnamon caddis, mahogany brown, cinnamon caddis"
+      },
+      {
+        "role": "Underwing",
+        "item": "SSS Holo Braid",
+        "variant": "Alta gold"
+      },
+      {
+        "role": "Wing",
+        "item": "Deer hair",
+        "variant": "Natural"
+      },
+      {
+        "role": "Legs",
+        "item": "MFC Centipede Legs",
+        "variant": "Small, speckled"
+      }
+    ],
+    "steps": [
+      "Arrange the three dubbed body segments, add the gold braid underwing and deer hair wing, and tie in the centipede legs."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-goober-midge",
+    "name": "Goober Midge",
+    "category": "Midge",
+    "collection": "Kelly Galloup",
+    "source": "https://www.slideinn.com/product/galloups-goober-midge/",
+    "size": "Not specified",
+    "colors": [
+      "#252626",
+      "#bec6ce",
+      "#888e8d"
+    ],
+    "summary": "Small surface midge with a reflective underwing and deer hair.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Daiichi 1180",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "Danville 6/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Body",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      },
+      {
+        "role": "Underwing",
+        "item": "Lateral Scale",
+        "variant": "1/69 inch"
+      },
+      {
+        "role": "Wing",
+        "item": "Short fine deer hair",
+        "variant": ""
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Grizzly"
+      }
+    ],
+    "steps": [
+      "Dub the slender dark body, add a lateral scale underwing and deer hair wing, then wrap the grizzly hackle."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial or recipe."
+  },
+  {
+    "id": "kelly-callibaetis-nymph",
+    "name": "Callibaetis Nymph",
+    "collection": "Kelly Galloup",
+    "category": "Nymph",
+    "summary": "Hare's mask nymph with a soft ostrich tail and gold segmentation for lake mayflies.",
+    "source": "https://www.youtube.com/watch?v=TZXQz1YNt_g",
+    "size": "#14",
+    "colors": [
+      "#b49a78",
+      "#85613e",
+      "#d1a34c"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Umpqua U205",
+        "variant": "#14"
+      },
+      {
+        "role": "Thread",
+        "item": "Danville 6/0",
+        "variant": "Wine"
+      },
+      {
+        "role": "Tail",
+        "item": "Ostrich herl",
+        "variant": "Tan"
+      },
+      {
+        "role": "Wingcase",
+        "item": "Pheasant tail fibers",
+        "variant": "Natural"
+      },
+      {
+        "role": "Body",
+        "item": "Hare's mask dubbing",
+        "variant": ""
+      },
+      {
+        "role": "Rib",
+        "item": "Wire",
+        "variant": "Gold"
+      }
+    ],
+    "steps": [
+      "Tie a tan ostrich tail and secure the gold rib and pheasant tail fibers.",
+      "Dub the hare's mask body, wrap the rib and draw the fibers over the thorax for the wingcase."
+    ],
+    "credit": "Kelly Galloup's Slide Inn tying tutorial."
+  },
+  {
+    "id": "kelly-caddis-pupa",
+    "name": "Galloup Caddis Pupa",
+    "collection": "Kelly Galloup",
+    "category": "Nymph",
+    "summary": "Green dubbed caddis pupa with an olive squirrel collar and pearly flash.",
+    "source": "https://flylordsmag.com/how-to-tie-galloup-caddis-pupa/",
+    "size": "#14",
+    "colors": [
+      "#7c9a51",
+      "#4d6233",
+      "#ded8cd"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Dai-Riki 135",
+        "variant": "#14"
+      },
+      {
+        "role": "Body",
+        "item": "Life Cycle Caddis Dubbing",
+        "variant": "Pale green / dark green (2:1)"
+      },
+      {
+        "role": "Wing",
+        "item": "Ice Dub",
+        "variant": "UV pearl"
+      },
+      {
+        "role": "Collar",
+        "item": "Pine squirrel",
+        "variant": "Olive"
+      }
+    ],
+    "steps": [
+      "Blend two parts pale green dubbing with one part dark green and form a dubbing loop for the body.",
+      "Add UV pearl wing material and finish with an olive pine squirrel collar."
+    ],
+    "credit": "Slide Inn tutorial and recipe as published by Flylords."
+  },
+  {
+    "id": "kelly-improved-bwo",
+    "name": "Improved Blue-Winged Olive Nymph",
+    "collection": "Kelly Galloup",
+    "category": "Nymph",
+    "summary": "Pheasant-tail-style Baetis with sparse synthetic gills along the abdomen.",
+    "source": "https://caddischronicles.com/2017/04/galloups-improved-blue-winged-olive.html",
+    "size": "#16–20",
+    "colors": [
+      "#73563b",
+      "#687448",
+      "#b3a98f"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Nymph hook",
+        "variant": "#16–20"
+      },
+      {
+        "role": "Thread",
+        "item": "Danville 6/0",
+        "variant": "Olive"
+      },
+      {
+        "role": "Tail / abdomen",
+        "item": "Pheasant tail fibers",
+        "variant": "Natural"
+      },
+      {
+        "role": "Thorax",
+        "item": "Ice Dub",
+        "variant": "Peacock"
+      },
+      {
+        "role": "Gills",
+        "item": "Senyo's Laser Dub",
+        "variant": "Sparse; EP Trigger Fibers used in published variation"
+      },
+      {
+        "role": "Wingcase",
+        "item": "Peacock herl",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Create the pheasant tail tail and abdomen.",
+      "Dub a peacock thorax and tie sparse gill fibers to sweep backward along the body.",
+      "Finish with a peacock herl wingcase."
+    ],
+    "credit": "Kelly Galloup's pattern, documented by Matt Grobert in Caddis Chronicles."
+  }
+]

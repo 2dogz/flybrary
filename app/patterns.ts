@@ -1,3 +1,7 @@
+import george from "./collections/george_daniel_research.json";
+import lance from "./collections/lance_egan_research.json";
+import charlie from "./collections/charlie_craven_research.json";
+import kelly from "./collections/kelly_galloup_research.json";
 export type Material = {role:string; item:string; variant:string};
 export type Pattern = {id:string; name:string; collection:string; category:string; summary:string; source:string; size:string; colors:string[]; materials:Material[]; steps:string[]; credit?:string; custom?:boolean};
 const m=(role:string,item:string,variant=""):Material=>({role,item,variant});
@@ -67,5 +71,6 @@ export const seed:Pattern[]=[
  def({id:"dna-worm",name:"DNA Worm",category:"Attractor",slug:"blogtying-the-gasolina-perdigon-and-the-dna-worm",summary:"Twisted flexible strands give a more durable alternative to soft squirmy material.",size:"#12–16 (suggested)",colors:["#da424e","#ef8ab0","#ac754d"],materials:[m("Hook","Dohiku 303","#12–16"),bead(),thread("Red"),m("Body","Hareline Life Flex","Red"),m("Body","Hareline Life Flex","Fluorescent pink")],steps:["Seat a copper or metallic-light-pink bead and start red thread.","Take one red and one fluorescent pink Life Flex strand and twist them together for a rope-like body.","Secure the twisted material to form the worm profile, maintaining tension as you tie.","Finish behind the bead and trim as shown in the original tutorial."]}),
  def({id:"mop",name:"Mop Fly",category:"Attractor",slug:"blogthe-mop-fly-tying-tutorial",summary:"Short mop-fiber attractor with a tungsten bead and natural dubbing collar.",size:"#10–12",colors:["#b7b397","#718264","#4a4f46"],materials:[hook(false,"10–12"),bead("Black nickel"),uni("Camel"),m("Body","Mop fly bodies","Natural"),hair()],steps:["Mount a tungsten bead and build a secure thread base.","Tie in a mop segment extending no more than roughly the hook-shank length.","Add a small natural hare's ear collar behind the bead.","Whip finish and check that the tail clears the hook bend to reduce fouling."]}),
 
+ ...george, ...lance, ...charlie, ...kelly,
 ];
 export const materialKey=(m:Material)=>m.item.trim().toLowerCase()+"|"+m.variant.trim().toLowerCase();

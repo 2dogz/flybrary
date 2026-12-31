@@ -1,0 +1,779 @@
+[
+  {
+    "id": "george-czech-catnip",
+    "name": "GD’s Czech Catnip",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "Bulky caddis-style Czech nymph with UV chenille and a segmented shellback.",
+    "source": "https://www.flytyer.com/designing-deceptive-nymphs/",
+    "size": "#6–10",
+    "colors": [
+      "#62713b",
+      "#222222"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco TMC2499 SP-BL",
+        "variant": "#6–10"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Black"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 (140 denier) tying thread",
+        "variant": "Black"
+      },
+      {
+        "role": "Body",
+        "item": "UV Micro Polar Chenille",
+        "variant": "Olive"
+      },
+      {
+        "role": "Thorax",
+        "item": "UV Micro Polar Chenille",
+        "variant": "Black"
+      },
+      {
+        "role": "Wing case",
+        "item": "Thin Skin",
+        "variant": "Mottled oak olive"
+      },
+      {
+        "role": "Rib",
+        "item": "Monofilament",
+        "variant": "3X"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel; author's published recipe."
+  },
+  {
+    "id": "george-cdc-caddis-pupa",
+    "name": "CDC Caddis Pupa",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "A chartreuse and peacock caddis pupa with a dark CDC collar.",
+    "source": "https://www.flytyer.com/designing-deceptive-nymphs/2/",
+    "size": "#12–18",
+    "colors": [
+      "#9bcd39",
+      "#405534",
+      "#694535",
+      "#222222"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco TMC2499 SP-BL",
+        "variant": "#12–18"
+      },
+      {
+        "role": "Bead",
+        "item": "Bead",
+        "variant": "Black tungsten or brass"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 (140 denier) tying thread",
+        "variant": "Brown"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Ice Dub",
+        "variant": "Chartreuse"
+      },
+      {
+        "role": "Thorax",
+        "item": "Ice Dub",
+        "variant": "Peacock"
+      },
+      {
+        "role": "Overwing",
+        "item": "Pheasant tail fibers",
+        "variant": ""
+      },
+      {
+        "role": "Collar",
+        "item": "CDC",
+        "variant": "Dark brown"
+      },
+      {
+        "role": "Rib",
+        "item": "Monofilament",
+        "variant": "5X"
+      }
+    ],
+    "steps": [],
+    "credit": "Published by George Daniel; originator not specified."
+  },
+  {
+    "id": "george-williams-biot-nymph",
+    "name": "William’s Biot Nymph",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "Dark turkey-quill nymph with a short partridge tail and squirrel dubbing.",
+    "source": "https://www.flytyer.com/designing-deceptive-nymphs/2/",
+    "size": "#14",
+    "colors": [
+      "#6f342a",
+      "#4d3328",
+      "#222222"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Knapek Nymph Hook",
+        "variant": "#14"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Black"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 (140 denier) tying thread",
+        "variant": "Dark brown"
+      },
+      {
+        "role": "Tail",
+        "item": "Partridge",
+        "variant": "Brown"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Turkey quill",
+        "variant": "Mahogany brown"
+      },
+      {
+        "role": "Thorax",
+        "item": "SLF Squirrel Dubbing",
+        "variant": "Dark brown"
+      }
+    ],
+    "steps": [],
+    "credit": "William's pattern as published by George Daniel."
+  },
+  {
+    "id": "george-pt-cruncher",
+    "name": "PT Cruncher",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "A pheasant-tail cruncher with a bright chenille thorax and soft-hackle collar.",
+    "source": "https://www.flytyer.com/designing-deceptive-nymphs/2/",
+    "size": "#10–16",
+    "colors": [
+      "#74513c",
+      "#93c137",
+      "#b87540"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Knapek Nymph Hook",
+        "variant": "#10–16"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 (140 denier) tying thread",
+        "variant": "Black"
+      },
+      {
+        "role": "Tail",
+        "item": "Pheasant tail fibers",
+        "variant": ""
+      },
+      {
+        "role": "Abdomen",
+        "item": "Pheasant tail fibers",
+        "variant": ""
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Small copper"
+      },
+      {
+        "role": "Thorax",
+        "item": "UV Micro Polar Chenille",
+        "variant": "Chartreuse"
+      },
+      {
+        "role": "Collar",
+        "item": "Hen hackle",
+        "variant": "Brown"
+      }
+    ],
+    "steps": [],
+    "credit": "Published in George Daniel's fly-box article; originator not specified."
+  },
+  {
+    "id": "george-piscos-caddis-pupa",
+    "name": "Pisco’s Caddis Pupa",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "Olive squirrel-dubbed soft caddis pupa with CDC and deer hair wings.",
+    "source": "https://www.flytyer.com/designing-deceptive-nymphs/2/",
+    "size": "#12",
+    "colors": [
+      "#52582d",
+      "#5d3a28",
+      "#877d68"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco TMC2499 SP-BL",
+        "variant": "#12"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 (140 denier) tying thread",
+        "variant": "Dark brown"
+      },
+      {
+        "role": "Body",
+        "item": "SLF Squirrel Dubbing",
+        "variant": "Dark olive"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra small copper"
+      },
+      {
+        "role": "Underwing",
+        "item": "CDC",
+        "variant": "Medium dun"
+      },
+      {
+        "role": "Overwing",
+        "item": "Deer hair",
+        "variant": "Natural"
+      },
+      {
+        "role": "Collar",
+        "item": "SLF Squirrel Dubbing",
+        "variant": "Dark brown"
+      },
+      {
+        "role": "Eyes",
+        "item": "Melted monofilament",
+        "variant": ""
+      }
+    ],
+    "steps": [],
+    "credit": "Jorge Pisco's pattern, published by George Daniel."
+  },
+  {
+    "id": "george-grannom-pupa",
+    "name": "Grannom Pupa",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "Beaded grannom caddis pupa with peacock herl, copper rib, and partridge.",
+    "source": "https://thenorthernangler.com/blogs/fly-tying-tutorials/george-daniels-grannom-tutorial",
+    "size": "#10–18",
+    "colors": [
+      "#394d32",
+      "#b87540"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Hanak Czech Nymph or TMC 2457",
+        "variant": "#10–18"
+      },
+      {
+        "role": "Bead",
+        "item": "Firehole Stones",
+        "variant": "Color and size not specified"
+      },
+      {
+        "role": "Thread",
+        "item": "Veevus 8/0 or 10/0",
+        "variant": "Color not specified"
+      },
+      {
+        "role": "Butt",
+        "item": "Veevus Body Quill",
+        "variant": "Color not specified"
+      },
+      {
+        "role": "Body",
+        "item": "Peacock herl",
+        "variant": ""
+      },
+      {
+        "role": "Rib",
+        "item": "Ultra Wire",
+        "variant": "Small copper"
+      },
+      {
+        "role": "Collar",
+        "item": "Hungarian partridge",
+        "variant": "Skin or loose feathers"
+      },
+      {
+        "role": "Dubbing",
+        "item": "Spikey Squirrel Dub or Hare’s Ear Plus",
+        "variant": "Color not specified"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel's pattern, as demonstrated by The Northern Angler."
+  },
+  {
+    "id": "george-sowbug",
+    "name": "UV Sowbug",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "A simple scud-hook sowbug imitation using UV chenille fibers for legs and clear resin for a shell.",
+    "source": "https://flyfishsd.com/blogs/blog/george-daniels-sowbug",
+    "size": "#14–16",
+    "colors": [],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Umpqua C200BL",
+        "variant": "#14–16; current tutorial also links U202 Scud"
+      },
+      {
+        "role": "Weight",
+        "item": "Lead wire",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "UTC Ultra Thread",
+        "variant": "140 denier"
+      },
+      {
+        "role": "Body / legs",
+        "item": "UV Micro Polar Chenille",
+        "variant": "Color not specified"
+      },
+      {
+        "role": "Back",
+        "item": "Clear Cure Goo / clear UV resin",
+        "variant": "Clear"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel's Dynamic Nymphing pattern, tutorial by Dakota Angler."
+  },
+  {
+    "id": "george-sculp-snack",
+    "name": "Sculp Snack",
+    "collection": "George Daniel",
+    "category": "Streamer",
+    "summary": "A heavy, mobile streamer with marabou, flash and a bulky chenille profile.",
+    "source": "https://news.orvis.com/fly-fishing/video-tie-sculp-snack",
+    "size": "#4",
+    "colors": [
+      "#67774a",
+      "#a99670",
+      "#be974e",
+      "#222222"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Gamakatsu B10S Stinger Hook",
+        "variant": "#4"
+      },
+      {
+        "role": "Head",
+        "item": "Tungsten cone",
+        "variant": "Medium black"
+      },
+      {
+        "role": "Weight",
+        "item": "Lead-free wire",
+        "variant": "10 wraps; source lists 0.20"
+      },
+      {
+        "role": "Adhesive",
+        "item": "Superglue",
+        "variant": ""
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 or 70-denier tying thread",
+        "variant": "Light olive"
+      },
+      {
+        "role": "Tail",
+        "item": "Marabou",
+        "variant": "Light olive over tan"
+      },
+      {
+        "role": "Flash",
+        "item": "Krinkle Mirror Flash",
+        "variant": "Small gold"
+      },
+      {
+        "role": "Body",
+        "item": "UV Polar Chenille",
+        "variant": "Olive"
+      },
+      {
+        "role": "Collar",
+        "item": "Laser Dub",
+        "variant": "Light olive over tan"
+      },
+      {
+        "role": "Legs",
+        "item": "Sili Legs",
+        "variant": "Barred pumpkin"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel tutorial and recipe for Orvis."
+  },
+  {
+    "id": "george-frenchie",
+    "name": "Frenchie (George Daniel’s tie)",
+    "collection": "George Daniel",
+    "category": "Nymph",
+    "summary": "Slim, weighted pheasant-tail nymph with a conspicuous pink hot spot, tied in competition style.",
+    "source": "https://diyflyfishing.com/frenchie-george-daniel/",
+    "size": "#12",
+    "colors": [
+      "#6e543a",
+      "#f1a5bc",
+      "#ff7c32",
+      "#bc9248"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Umpqua C200BL",
+        "variant": "#12"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Brass finish, 7/64 in"
+      },
+      {
+        "role": "Thread",
+        "item": "UTC 70",
+        "variant": "Fluorescent orange"
+      },
+      {
+        "role": "Underbody",
+        "item": "Lead wire",
+        "variant": ".015 in, 8–10 wraps"
+      },
+      {
+        "role": "Tail",
+        "item": "Coq de Leon",
+        "variant": ""
+      },
+      {
+        "role": "Abdomen",
+        "item": "Pheasant tail fibers",
+        "variant": ""
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Small; color not specified"
+      },
+      {
+        "role": "Thorax",
+        "item": "Ice Dub",
+        "variant": "UV shrimp pink"
+      }
+    ],
+    "steps": [
+      "Seat the bead and add the wire underbody.",
+      "Tie in sparse Coq de Leon tail fibers and anchor the rib directly behind the wire.",
+      "Wrap the pheasant tail at an angle and counter-wrap the rib wire.",
+      "Make a compact shrimp-pink Ice Dub thorax and finish."
+    ],
+    "credit": "French competition-style pattern; tying demonstration by George Daniel, not credited as originator."
+  },
+  {
+    "id": "george-green-weenie",
+    "name": "Green Weenie (George Daniel’s tie)",
+    "collection": "George Daniel",
+    "category": "Attractor",
+    "summary": "Simple chartreuse attractor, a beginning fly that can suggest a caddis larva or inchworm.",
+    "source": "https://www.youtube.com/watch?v=ot4Gz3DjDxs",
+    "size": "#12–14",
+    "colors": [
+      "#a1df2e"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Nymph hook",
+        "variant": "#12–14"
+      },
+      {
+        "role": "Bead",
+        "item": "Brass bead",
+        "variant": "7/64 in, any color"
+      },
+      {
+        "role": "Thread",
+        "item": "6/0 tying thread",
+        "variant": "Chartreuse"
+      },
+      {
+        "role": "Body",
+        "item": "Chenille",
+        "variant": "Small chartreuse"
+      }
+    ],
+    "steps": [
+      "Install the bead and tie on the thread.",
+      "Tie in the chenille, wrap the body to the bead, and secure.",
+      "Whip-finish."
+    ],
+    "credit": "Traditional Green Weenie, demonstrated by George Daniel for the Pennsylvania Fish and Boat Commission."
+  },
+  {
+    "id": "george-jiggy-fry",
+    "name": "Jiggy Fry",
+    "collection": "George Daniel",
+    "category": "Streamer",
+    "summary": "Compact jig fry, tied with barred marabou and a gold dubbing accent.",
+    "source": "https://bodkinflies.com/pattern/daniel-s-jiggy-fry/",
+    "size": "#12",
+    "colors": [
+      "#d5b942",
+      "#262626",
+      "#b79b48"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Hanak 450",
+        "variant": "#12"
+      },
+      {
+        "role": "Thread",
+        "item": "Veevus GSP",
+        "variant": "30D white"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Black nickel, 3.8 mm; 3.3–4.6 mm range"
+      },
+      {
+        "role": "Dubbing",
+        "item": "Hareline Ice Dub",
+        "variant": "Gold"
+      },
+      {
+        "role": "Marabou",
+        "item": "Grizzly marabou",
+        "variant": "Yellow; MFC Mini Barred substitute"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel's Jiggy Fry, as tied by Old Dominion Trout Bum and indexed by Bodkin."
+  },
+  {
+    "id": "george-spark-plug",
+    "name": "GD Spark Plug",
+    "collection": "George Daniel",
+    "category": "Streamer",
+    "summary": "A fast-dropping minnow jig with a flashy body and a contrasting swept-back head. Documented colorways are olive/yellow, olive/white, and chartreuse.",
+    "source": "https://flyfishingthesierra.com/gd-spark-plug/",
+    "size": "#4–6",
+    "colors": [
+      "#6d7c41",
+      "#dcc942",
+      "#f4f3e9",
+      "#a6d52e"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Firehole Stick 523",
+        "variant": "#4–6"
+      },
+      {
+        "role": "Thread",
+        "item": "Veevus 6/0",
+        "variant": "White"
+      },
+      {
+        "role": "Head",
+        "item": "Tungsten bead",
+        "variant": "Gold, 3/16 in"
+      },
+      {
+        "role": "Tail",
+        "item": "Extra Select Craft Fur",
+        "variant": "White (olive/yellow, olive/white); chartreuse (chartreuse)"
+      },
+      {
+        "role": "Body",
+        "item": "Polar Chenille",
+        "variant": "UV yellow (olive/yellow); pearl (olive/white); chartreuse (chartreuse)"
+      },
+      {
+        "role": "Back",
+        "item": "Ripple Ice Fiber",
+        "variant": "Olive (olive/yellow); peacock (olive/white); chartreuse (chartreuse)"
+      },
+      {
+        "role": "Belly",
+        "item": "Senyo’s Laser Dub",
+        "variant": "White"
+      }
+    ],
+    "steps": [
+      "Seat the bead and lay a thread foundation to the bend.",
+      "Prepare the craft fur and tie it in as the tail; bind its ends forward.",
+      "Wind chenille up the shank, directing the flash fibers backward as you work.",
+      "Tie Laser Dub behind the bead and fold the material toward the tail.",
+      "Attach Ripple Ice Fiber on the other side, sweep it rearward, and finish. Brush and shape the fibers."
+    ],
+    "credit": "George Daniel’s design (variation on the Sparkle Minnow and Kreelex); recipe and colorways documented by Fly Fishing the Sierra."
+  },
+  {
+    "id": "george-uv-polar-jig",
+    "name": "UV Polar Jig (black)",
+    "collection": "George Daniel",
+    "category": "Streamer",
+    "summary": "Simple heavy jig streamer with an undulating marabou tail and mobile UV chenille. Black is documented in the linked adapted recipe; olive and white are official commercial colorways.",
+    "source": "https://feather-craft.com/pages/fly-pattern-daniels-uv-polar-jig",
+    "size": "#10",
+    "colors": [
+      "#222222"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill FM5045 Jig Force",
+        "variant": "#10, black nickel barbless"
+      },
+      {
+        "role": "Bead",
+        "item": "Slotted tungsten",
+        "variant": "Black, 3/16 in"
+      },
+      {
+        "role": "Thread",
+        "item": "UTC Ultra Thread",
+        "variant": "140 denier black"
+      },
+      {
+        "role": "Tail",
+        "item": "Hareline Premium Marabou Blood Quills",
+        "variant": "Black"
+      },
+      {
+        "role": "Body",
+        "item": "Hareline Polar Chenille",
+        "variant": "UV black; substitutes for Streamer Straggle in linked version"
+      }
+    ],
+    "steps": [
+      "Fit the bead onto the jig hook and secure it with thread.",
+      "Anchor a sparse marabou tail at the bend and smooth the underbody.",
+      "Anchor and wind the chenille forward with the fibers brushed toward the tail.",
+      "Secure it behind the bead, whip-finish, and free trapped fibers."
+    ],
+    "credit": "George Daniel’s design; Feather Craft's adapted black recipe; the original Fulling Mill video adds rubber legs."
+  },
+  {
+    "id": "george-cicada",
+    "name": "George Daniel’s Cicada",
+    "collection": "George Daniel",
+    "category": "Dry fly",
+    "summary": "Simplified cicada imitation with orange wraps over black foam and flash wings.",
+    "source": "https://www.cjtu.org/flymonth.html",
+    "size": "#6",
+    "colors": [
+      "#212121",
+      "#fa7022"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2302",
+        "variant": "#6; Dai-Riki 280 or Saber 7017 equivalent"
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli 6/0",
+        "variant": "Fluorescent orange"
+      },
+      {
+        "role": "Body",
+        "item": "Craft foam",
+        "variant": "Black, 3 mm; 3/8 x 2 in piece"
+      },
+      {
+        "role": "Wings",
+        "item": "Krystal Flash",
+        "variant": "Fluorescent orange, about 20 strands"
+      },
+      {
+        "role": "Legs",
+        "item": "Sili Legs",
+        "variant": "Orange barred or orange black fleck"
+      },
+      {
+        "role": "Eyes (optional)",
+        "item": "Nail polish",
+        "variant": "Red; added by CJTU tier, not in original design"
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel's simplification of Greg Hoover’s cicada; material details identified by Bill Ninke. Source links to George’s own tutorial."
+  },
+  {
+    "id": "george-eggstasy-egg",
+    "name": "Eggstasy Egg (winter recommendation)",
+    "collection": "George Daniel",
+    "category": "Attractor",
+    "summary": "Simple weighted egg pattern George recommends during the colder months; the linked recipe is Tim Flagler’s published version.",
+    "source": "https://midcurrent.com/videos/video-george-daniel-describes-his-favorite-winter-fly/",
+    "size": "#14",
+    "colors": [
+      "#ff8b4d",
+      "#ffa477"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5115 heavy grub hook",
+        "variant": "#14"
+      },
+      {
+        "role": "Bead",
+        "item": "Brass bead",
+        "variant": "Fluorescent orange, 3/32 in"
+      },
+      {
+        "role": "Thread",
+        "item": "8/0 or 70-denier thread",
+        "variant": "Fluorescent orange"
+      },
+      {
+        "role": "Body",
+        "item": "Eggstasy",
+        "variant": "Fluorescent peach"
+      },
+      {
+        "role": "Adhesive",
+        "item": "Head cement / Sally Hansen Hard as Nails",
+        "variant": ""
+      }
+    ],
+    "steps": [],
+    "credit": "George Daniel recommends the pattern; recipe is explicitly Tim Flagler’s, not George's design."
+  }
+]
