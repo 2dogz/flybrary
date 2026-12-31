@@ -93,6 +93,38 @@ def photo_in_row(row, source):
     return photos[-1] if photos else None
 
 
+def image_loads(url, opener):
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
+    for method in ("HEAD", "GET"):
+        request = Request(url, headers=headers, method=method)
+        if method == "GET":
+            request.add_header("Range", "bytes=0-0")
+        try:
+            with opener.open(request, timeout=15) as response:
+                return response.headers.get_content_type().startswith("image/")
+        except HTTPError as error:
+            if method == "HEAD" and error.code in (403, 405):
+                continue
+            return error.code not in (404, 410)
+        except (URLError, TimeoutError):
+            # A temporary network failure should not remove an otherwise valid catalog photo.
+            return True
+    return True
+
+
+def last_step_photo(page, source, opener):
+    steps = [(int(step[1]), index) for index, row in enumerate(page.rows)
+             for heading in row["headings"] if (step := STEP.match(heading))]
+    if not steps:
+        return None, None, "no numbered steps identified"
+    for number, index in sorted(steps, reverse=True):
+        photo = photo_in_row(page.rows[index], source)
+        if photo and image_loads(photo, opener):
+            label = "final tying step" if number == max(step for step, _ in steps) else "last photographed tying step"
+            return photo, label, None
+    return None, None, "no numbered step has a working photo in its row"
+
+
 def get_photo(entry):
     ident = entry["id"]
     if ident == "fg-dry-flies-brooks-midge":
@@ -113,17 +145,9 @@ def get_photo(entry):
     except (HTTPError, URLError, TimeoutError, ValueError) as error:
         return ident, None, str(error)
 
-    steps = [(int(step[1]), index) for index, row in enumerate(page.rows)
-             for heading in row["headings"] if (step := STEP.match(heading))]
-    if not steps:
-        return ident, None, "no numbered steps identified"
-    photographed = [(number, index, photo_in_row(page.rows[index], final))
-                   for number, index in steps]
-    photographed = [(number, index, photo) for number, index, photo in photographed if photo]
-    if not photographed:
-        return ident, None, "no numbered step has a photo in its row"
-    number, _, photo = max(photographed)
-    label = "final tying step" if number == max(step for step, _ in steps) else "last photographed tying step"
+    photo, label, error = last_step_photo(page, final, opener)
+    if error:
+        return ident, None, error
     return ident, {"image": photo, "imageSource": final, "imageLabel": f"Flys and Guides · {label}"}, None
 
 

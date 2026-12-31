@@ -4,6 +4,7 @@
 import importlib.util
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 SCRIPT = Path(__file__).with_name("collect-flys-and-guides-photos.py")
 spec = importlib.util.spec_from_file_location("collector", SCRIPT)
@@ -29,6 +30,23 @@ class TutorialRowsTest(unittest.TestCase):
             collector.photo_in_row(step_rows[-1], "https://flysandguides.com/tutorial/"),
             "https://flysandguides.com/wp-content/uploads/step-7.jpg",
         )
+
+    def test_broken_final_image_falls_back_to_last_working_step(self):
+        page = collector.TutorialRows()
+        page.feed('''
+            <div class="et_pb_row">
+              <div class="et_pb_row"><img src="/wp-content/uploads/step-13.jpg"><h3>Step 13</h3></div>
+              <div class="et_pb_row"><img src="/wp-content/uploads/step-14.jpg"><h3>Step 14</h3></div>
+              <div class="et_pb_row"><h3>Step 15</h3></div>
+            </div>
+        ''')
+        with patch.object(collector, "image_loads", side_effect=lambda url, _: "step-14" not in url):
+            photo, label, error = collector.last_step_photo(
+                page, "https://flysandguides.com/tutorial/", None
+            )
+        self.assertEqual(photo, "https://flysandguides.com/wp-content/uploads/step-13.jpg")
+        self.assertEqual(label, "last photographed tying step")
+        self.assertIsNone(error)
 
 
 if __name__ == "__main__":
