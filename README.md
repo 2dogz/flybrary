@@ -131,3 +131,9 @@ The portable build runs Vinext directly without a host `timeout` command. The ma
 
 - [vinext Documentation](https://github.com/cloudflare/vinext)
 - [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+
+### Fly pattern media index
+
+The UI reads `app/pattern-media.json` (tutorial-page and retail-search extraction) and `app/pattern-media-reviewed.json` (curated search results and manually verified original source images). Each media entry is keyed by the existing pattern ID. Photos include a source URL and credit; if the only visual is a video thumbnail, it is labeled accordingly. The commercial maker is displayed only with a product listing that identifies the manufacturer/vendor, not inferred from the materials.
+
+Refresh the generated index from the repository root with `python3 scripts/enrich-patterns.py`. The script restricts requests/redirects to reviewed fishing sites, searches public retailer product listings, and preserves prior successful enrichment. Manually verified overrides take priority and are not overwritten by the script. Unverified patterns retain a photo-search link.
