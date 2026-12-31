@@ -1,6 +1,11 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    match /catalogShards/{shardId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
     match /libraries/{userId} {
       function isOwner() {
         return request.auth != null && request.auth.uid == userId;

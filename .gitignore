@@ -44,6 +44,7 @@ yarn-error.log*
 firebase-debug*.log
 /.firebase/
 /gha-creds-*.json
+/catalog-backups/
 
 # OS metadata
 .DS_Store

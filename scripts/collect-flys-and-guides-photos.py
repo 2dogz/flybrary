@@ -153,11 +153,12 @@ def get_photo(entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--catalog", type=Path, required=True, help="Catalog backup exported from Firestore")
     parser.add_argument("--output", type=Path, help="Write the generated JSON to this file")
     args = parser.parse_args()
-    collections = Path(__file__).resolve().parents[1] / "app" / "collections"
-    entries = [entry for file in sorted(collections.glob("fg-*.json"))
-               for entry in json.loads(file.read_text(encoding="utf-8"))]
+    catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
+    entries = [item["research"] for item in catalog["items"]
+               if item["pattern"]["collection"] == "Flys and Guides" and "research" in item]
     result = {}
     with ThreadPoolExecutor(max_workers=4) as executor:
         for ident, media, error in executor.map(get_photo, entries):

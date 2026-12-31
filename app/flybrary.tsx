@@ -1,18 +1,19 @@
 "use client";
 import {useEffect,useMemo,useRef,useState} from "react";
 import { BookOpen, Bookmark, Check, ChevronRight, CircleCheck, Cloud, Download, ExternalLink, Filter, Fish, Folder, Grid, Menu, Plus, Search, ShoppingBag, X, Pencil, Trash2, ListChecks, Package, Sparkles, AlertCircle, Home, ChevronDown, ImageIcon, Play, Feather, LogIn, LogOut } from "lucide-react";
-import { seed, materialKey, type Pattern, type Material } from "./patterns";
+import { materialKey, type Pattern, type Material } from "./patterns";
 import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./material-canonical";
 import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
 import {type StockEntry,stockMaterial,stockKey,validStock,parseStock} from "./inventory-stock";
-import { patternMedia, photoSearch, safeHttp, videoId } from "./pattern-media";
+import { patternMedia, photoSearch, safeHttp, setPatternMedia, videoId } from "./pattern-media";
 import { materialReadiness, missingPrimaryKeys } from "./material-requirements";
-import { colorRecipes, applyColor, bestRecipe, colorEvidence, type ColorRecipe } from "./streamer-colorways";
+import { colorRecipes, applyColor, bestRecipe, colorEvidence, setColorways, type ColorRecipe } from "./streamer-colorways";
+import type { CatalogStorage } from "./catalog";
+import { publicCatalogStorage } from "./public-catalog";
 import { materialType, materialTypes, type MaterialType } from "./material-types";
-import { flysAndGuidesTyer } from "./flys-and-guides";
-
-import {guideIndex} from "./guide-index";
 const needsRecipe=(p:Pattern)=>p.materials.length===0;
+const flysAndGuidesTyer="Jeremy Hunt";
+const guideGallery=(url:string)=>/^https:\/\/flysandguides\.com\/fly-tying\/how-to-steps-(?:dry-flies|nymph-patterns|streamers|warmwater-flies)\/$/.test(url);
 const collectionLabel=(collection:string)=>collection==="Flys and Guides"?`${flysAndGuidesTyer} · ${collection}`:collection;
 export type State={custom:Pattern[];favorites:string[];tied:string[];owned:string[];notes:Record<string,string>;hidden:string[];stock?:StockEntry[]};
 export const blank:State={custom:[],favorites:[],tied:[],owned:[],notes:{},hidden:[],stock:[]};
@@ -57,7 +58,7 @@ function VideoLink({p,detail=false}:{p:Pattern;detail?:boolean}){
 type AccountUser={displayName:string;email:string};
 export type LibraryStorage={load:()=>Promise<unknown>; save:(serialized:string,replace:boolean)=>Promise<unknown>; addStock:(stock:StockEntry[])=>Promise<unknown>};
 type AccountActions={signInPath:string;signOutPath:string;provider?:string;signIn?:()=>void;signOut?:()=>void};
-type AppProps=AccountActions&{initialUser:AccountUser|null;storage?:LibraryStorage};
+type AppProps=AccountActions&{initialUser:AccountUser|null;storage?:LibraryStorage;catalogStorage?:CatalogStorage};
 function AccountControl({user,signInPath,signOutPath,provider="ChatGPT",signIn,signOut,saving,unsaved}:AccountActions&{user:AccountUser|null;saving:boolean;unsaved:boolean}){
  const [open,setOpen]=useState(false);
  const menuRef=useRef<HTMLDivElement>(null);
@@ -81,9 +82,13 @@ function AccountControl({user,signInPath,signOutPath,provider="ChatGPT",signIn,s
   {open&&<div className="account-popover" id="account-popover"><div className="account-info"><strong>{user.displayName}</strong>{user.email!==user.displayName&&<span>{user.email}</span>}<small className="account-status"><span className="account-dot"/> Signed in with {provider}</small></div>{saving?<button className="account-logout" disabled><LogOut size={17}/> Finish saving before sign-out</button>:<a className="account-logout" href={signOutPath} target="_top" onClick={event=>accountClick(event,signOut)}><LogOut size={17}/> Sign out</a>}</div>}
  </div>;
 }
-function App({initialUser,storage,...account}:AppProps){
+function App({initialUser,storage,catalogStorage,...account}:AppProps){
+ const sharedCatalog=catalogStorage??publicCatalogStorage;
  const [sessionUser,setSessionUser]=useState(initialUser);
  const [state,setState]=useState<State>(blank);
+ const [sharedPatterns,setSharedPatterns]=useState<Pattern[]>([]);
+ const [catalogLoading,setCatalogLoading]=useState(true);
+ const [catalogError,setCatalogError]=useState(false);
  const [ready,setReady]=useState(false);
  const [sync,setSync]=useState<"loading"|"saved"|"saving"|"error"|"load-error"|"signed-out">(initialUser?"loading":"signed-out");
  const [collection,setCollection]=useState("All collections");
@@ -131,6 +136,12 @@ function App({initialUser,storage,...account}:AppProps){
   }catch{setSync("load-error");setReady(false)}
  };
  useEffect(()=>{active.current=true; if(initialUser)void load(); return()=>{active.current=false}},[]);
+ useEffect(()=>{
+  return sharedCatalog.subscribe(snapshot=>{
+   setPatternMedia(snapshot.media);setColorways(snapshot.colorways);
+   setSharedPatterns(snapshot.patterns);setCatalogLoading(false);setCatalogError(false);
+  },()=>{setCatalogLoading(false);setCatalogError(true)});
+ },[sharedCatalog]);
  const scheduleSave=(snapshot:State,replace=false)=>{
   const serialized=JSON.stringify(snapshot);
   const version=++saveSerial.current;
@@ -158,7 +169,7 @@ function App({initialUser,storage,...account}:AppProps){
   stateRef.current=next; setState(next);scheduleSave(next,replace);
  };
  const toggle=(kind:"favorites"|"tied"|"owned",id:string)=>update(s=>({...s,[kind]:s[kind].includes(id)?s[kind].filter(x=>x!==id):[...s[kind],id]}));
- const patterns=useMemo(()=>[...seed,...state.custom].filter(p=>!state.hidden.includes(p.id)),[state.custom,state.hidden]);
+ const patterns=useMemo(()=>[...sharedPatterns,...state.custom].filter(p=>!state.hidden.includes(p.id)),[sharedPatterns,state.custom,state.hidden]);
  const collections=useMemo(()=>Array.from(new Set(["Devin Olsen",...patterns.map(p=>p.collection)])),[patterns]);
  const count=(c:string)=>patterns.filter(p=>c==="All collections"||p.collection===c).length;
  const typeCounts=useMemo(()=>cats.slice(1).map(category=>({category,patterns:patterns.filter(p=>p.category===category)})).filter(x=>x.patterns.length>0),[patterns]);
@@ -323,6 +334,8 @@ function App({initialUser,storage,...account}:AppProps){
    {sync==="signed-out"&&<div className="warning">You’re not signed in. <a href={account.signInPath} target="_top" onClick={event=>{if(account.signIn){event.preventDefault();account.signIn();}}}>Sign in with {account.provider||"ChatGPT"}</a> to save your library and material inventory.</div>}
    {sync==="load-error"&&<div className="warning">You can browse the collection, but your saved library could not be loaded. <button onClick={load}>Retry</button></div>}
    {sync==="error"&&<div className="warning">Changes are in memory but were not saved. {sessionUser?<button onClick={()=>scheduleSave(stateRef.current)}>Retry saving</button>:<span>Sign in again after exporting a backup.</span>} · <button onClick={exportData}>Export backup</button></div>}
+   {catalogLoading&&<div className="warning" role="status">Loading the shared catalog…</div>}
+   {catalogError&&<div className="warning" role="alert">The shared catalog could not be loaded. Check your connection and reload the page.</div>}
    <div className="workspace">
     {view!=="home"&&<div className="heading-row"><div><div className="eyebrow">{view==="recipes"&&collection==="Devin Olsen"?"TACTICAL FLY FISHER COLLECTION":view==="materials"?"TYING BENCH":"PERSONAL LIBRARY"}</div><h1>{title}<span className="heading-period">.</span></h1><p>{view==="materials"?"Track materials you own and find what you still need.":view==="favorites"?"Your saved patterns, ready for the bench.":view==="tied"?"Keep track of the patterns you've tied.":collection==="Devin Olsen"?"All fly patterns from the Tactical Fly Fisher tutorial index, including nymphs, perdigons, dries, streamers and attractors.":"Your collected recipes and tying references."}</p></div>{view==="materials"&&<button className="primary" disabled={!ready} onClick={()=>{setStockForm("");setStockError("")}}><Plus size={17}/> Add materials</button>}{view==="recipes"&&collectionHubs[collection]&&<a className="source-link" href={collectionHubs[collection].url} target="_blank" rel="noreferrer">{collectionHubs[collection].label} <ExternalLink size={15}/></a>}</div>}
     {notice&&<div className="notice" role="status">{notice}<button onClick={()=>setNotice("")} aria-label="Dismiss"><X size={16}/></button></div>}
@@ -368,7 +381,7 @@ function App({initialUser,storage,...account}:AppProps){
      <div className="colorway-options" role="group" aria-label="Select color recipe">{currentOptions.map(v=><button key={v.id} className={`colorway-option ${v.id===currentColor?.id?"selected":""}`} aria-pressed={v.id===currentColor?.id} onClick={()=>{setSelectedColor(v.id);setColorShoppingCopied(false)}}><span className="colorway-swatch" style={{background:v.colors.length>1?`linear-gradient(120deg,${v.colors.join(",")})`:v.colors[0]}}/><span>{v.label}</span>{v.id===currentColor?.id&&<Check size={15}/>}</button>)}</div>
      {currentColor&&<div className="colorway-evidence"><div><span className={`color-evidence-tag ${currentColor.kind==="suggested"?"suggested":""}`}>{colorEvidence(currentColor)}</span><p>{currentColor.note||(currentColor.kind==="guide"?"Color-specific materials follow the published guide; hardware and unspecified details follow the original tutorial.":currentColor.kind==="suggested"?"The color is listed by a supplier or tyer. Material shades are suggested substitutions, not a verified commercial recipe.":currentColor.kind==="tutorial"?"Original material list, retained as published.":"Color details follow the linked source; other materials are retained from the tutorial.")}</p></div><div className="colorway-links">{safeHttp(currentColor.source)&&<a href={safeHttp(currentColor.source)} target="_blank" rel="noreferrer">{currentColor.kind==="guide"||currentColor.kind==="adapted"?"Color guide":"Color source"} <ExternalLink size={13}/></a>}<a href={"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(current.name+" "+current.collection+" "+currentColor.label.replace(" (tutorial)","")+" fly pattern")} target="_blank" rel="noreferrer">Find color photos <ImageIcon size={13}/></a></div></div>}
    </section>}
-   <div className="detail-actions"><button className={`secondary ${state.favorites.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("favorites",current.id)}><Bookmark size={17} fill={state.favorites.includes(current.id)?"currentColor":"none"}/>{state.favorites.includes(current.id)?"Favorited":"Favorite"}</button><button className={`secondary ${state.tied.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("tied",current.id)}><CircleCheck size={17}/>{state.tied.includes(current.id)?"Tied":"Mark tied"}</button>{safeUrl(current.source)&&!videoId(current.source)&&<a className="primary" href={safeUrl(current.source)} target="_blank" rel="noreferrer">{current.source.endsWith("/")&&guideIndex.some(g=>g.source===current.source&&g.name!=="Zebra Midge")?"How-to gallery":current.custom?"View source":"Original tutorial"} <ExternalLink size={16}/></a>}<VideoLink p={current} detail/></div>
+   <div className="detail-actions"><button className={`secondary ${state.favorites.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("favorites",current.id)}><Bookmark size={17} fill={state.favorites.includes(current.id)?"currentColor":"none"}/>{state.favorites.includes(current.id)?"Favorited":"Favorite"}</button><button className={`secondary ${state.tied.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("tied",current.id)}><CircleCheck size={17}/>{state.tied.includes(current.id)?"Tied":"Mark tied"}</button>{safeUrl(current.source)&&!videoId(current.source)&&<a className="primary" href={safeUrl(current.source)} target="_blank" rel="noreferrer">{guideGallery(current.source)?"How-to gallery":current.custom?"View source":"Original tutorial"} <ExternalLink size={16}/></a>}<VideoLink p={current} detail/></div>
    {patternMedia(current).commercial&&<div className="commercial-detail"><ShoppingBag size={22}/><div><small>COMMERCIALLY TIED BY</small><strong>{patternMedia(current).commercial?.brand}</strong><span>{patternMedia(current).commercial?.title}</span></div><a className="secondary" href={safeHttp(patternMedia(current).commercial?.url)} target="_blank" rel="noreferrer">View fly <ExternalLink size={15}/></a></div>}
    {needsRecipe(current)?<div className="detail-section"><strong className="needs-recipe">Needs recipe</strong><p className="detail-info">{current.custom?"Add materials to check what you own and what’s missing.":"A complete materials list hasn’t been added yet."}</p>{current.custom&&<button className="secondary" onClick={()=>edit(current)}><Plus size={16}/> Add recipe</button>}</div>:<div className="detail-section"><div className="section-heading"><h2>Materials</h2><span>{currentReadiness.covered}/{currentReadiness.total} covered</span></div><div className="progress detail-progress"><span style={{width:currentReadiness.total?currentReadiness.covered/currentReadiness.total*100+"%":"0%"}}/></div><div className="recipe-materials">{current.materials.map((m,i)=><label className="recipe-material" key={i}><input type="checkbox" checked={state.owned.includes(materialKey(m))} onChange={()=>toggle("owned",materialKey(m))}/><span className="material-role">{m.role}</span><span><strong>{m.item}</strong>{m.variant&&<small>{m.variant}</small>}</span></label>)}</div>{currentOptions.length>1&&<button className="secondary color-shopping" onClick={copyColorShopping}><ListChecks size={17}/>{colorShoppingCopied?"Copied!":"Copy missing materials for this color"}</button>}{!current.custom&&<p className="detail-info">{currentColor&&currentColor.kind!=="tutorial"?"Material checklist is for the selected color recipe. The original tutorial gives the tying method.":current.collection==="Devin Olsen"?"Selected materials and suggested hook sizes are bench-friendly equivalents; check the original tutorial for the exact variants and bead fit.":"Materials reflect the linked recipe. Explicit alternates satisfy the same requirement, and optional items do not count as missing. Check the original for substitutions and bead fit."}</p>}</div>}
    {(!current.custom||current.steps.length>0)&&<div className="detail-section"><h2>Bench sequence</h2>{current.steps.length? <>{!current.custom&&<p className="detail-info">Concise tying guide based on the recipe; follow the linked original tutorial for exact technique.</p>}<ol className="steps">{current.steps.map((s,i)=><li key={i}><span>{i+1}</span><p>{s}</p></li>)}</ol></>:<p className="detail-info">Follow the original tutorial linked above for the tying sequence. A written guide has not been added for this recipe.</p>}</div>}

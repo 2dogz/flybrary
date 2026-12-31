@@ -1,4 +1,3 @@
-import data from "./streamer-colorways.json";
 import type {Material, Pattern} from "./patterns";
 import {materialReadiness} from "./material-requirements";
 
@@ -11,7 +10,9 @@ export type ColorRecipe = {
  materials:Material[];
  note?:string;
 };
-const catalog:Record<string,{tutorialLabel:string;variants:ColorRecipe[]}> = data as Record<string,{tutorialLabel:string;variants:ColorRecipe[]}>;
+export type ColorwayEntry={tutorialLabel:string;variants:ColorRecipe[]};
+let catalog:Record<string,ColorwayEntry> = {};
+export function setColorways(next:Record<string,ColorwayEntry>){catalog=next;}
 export function colorRecipes(p:Pattern):ColorRecipe[]{
  const entry=p.custom?undefined:catalog[p.id];
  if(!entry)return [];

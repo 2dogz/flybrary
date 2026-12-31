@@ -1,39 +1,33 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const ts = require('typescript');
-// Run against actual built-in pattern data, including all documented colorways.
+// Optionally validate the full Firestore catalog from an exported backup.
 require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileModule(fs.readFileSync(filename,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}}).outputText,filename);
-const {seed,materialKey} = require('../app/patterns.ts');
-const {colorRecipes} = require('../app/streamer-colorways.ts');
+const {materialKey} = require('../app/patterns.ts');
+const {colorRecipes,setColorways} = require('../app/streamer-colorways.ts');
 const {canonicalMaterial,normalizeOwnedKeys} = require('../app/material-canonical.ts');
 const {materialReadiness} = require('../app/material-requirements.ts');
-const guideRows = [
-  ...require('../app/collections/fg-dry-flies.json'),
-  ...require('../app/collections/fg-nymph-patterns.json'),
-  ...require('../app/collections/fg-streamers.json'),
-  ...require('../app/collections/fg-warmwater-flies.json'),
-];
-const guides = seed.filter(p => p.collection === 'Flys and Guides');
-assert.deepEqual(guides.map(p => p.id), guideRows.map(row => row.id));
-assert.equal(new Set(seed.map(p => p.id)).size, seed.length);
-for (const [index, row] of guideRows.entries()) {
-  const pattern = guides[index];
-  const verified = row.recipe?.status === 'verified' ? row.recipe : null;
-  assert.equal(pattern.source, row.patternUrl ?? row.galleryUrl, row.id);
-  assert.deepEqual(pattern.materials, verified?.materials ?? [], row.id);
-  assert.deepEqual(pattern.steps, verified?.steps ?? [], row.id);
-  if (!verified) assert.equal(materialReadiness(pattern, new Set()).total, 0, row.id);
+const backup=process.env.FLYBRARY_CATALOG_FILE?JSON.parse(fs.readFileSync(process.env.FLYBRARY_CATALOG_FILE,'utf8')):null;
+const items=backup?.items??[];
+const patterns=items.map(item=>item.pattern);
+setColorways(Object.fromEntries(items.filter(item=>item.colorways).map(item=>[item.pattern.id,item.colorways])));
+assert.equal(new Set(patterns.map(p=>p.id)).size, patterns.length);
+for (const item of items.filter(item=>item.research?.recipe)) {
+  const verified=item.research.recipe.status==='verified'?item.research.recipe:null;
+  assert.deepEqual(item.pattern.materials,verified?.materials??[],item.pattern.id);
+  assert.deepEqual(item.pattern.steps,verified?.steps??[],item.pattern.id);
+  if(!verified) assert.equal(materialReadiness(item.pattern,new Set()).total,0,item.pattern.id);
 }
 const raw = m=>m.item.trim().toLowerCase()+'|'+m.variant.trim().toLowerCase();
 const m = (item,variant)=>({role:'Material',item,variant});
 const key = (item,variant)=>materialKey(m(item,variant));
-const all = seed.flatMap(p=>[...p.materials,...colorRecipes(p).flatMap(v=>v.materials)]);
+const all = patterns.flatMap(p=>[...p.materials,...colorRecipes(p).flatMap(v=>v.materials)]);
 for(const mat of all) {
   assert.equal(materialKey(canonicalMaterial(mat)),materialKey(mat), JSON.stringify(mat));
   assert.equal(normalizeOwnedKeys([raw(mat)])[0],materialKey(mat), JSON.stringify(mat));
 }
 const mirage=all.filter(m=>m.item.toLowerCase()==='mirage tinsel');
-assert.equal(new Set(mirage.map(materialKey)).size,4);
+if(backup)assert.equal(new Set(mirage.map(materialKey)).size,4);
 assert.equal(key('Mirage tinsel','Medium opal'),key('Mirage Tinsel','Opal · Medium'));
 assert.equal(key('Mirage tinsel','Small'),key('Mirage Tinsel','Opal - Small'));
 assert.notEqual(key('Mirage tinsel','Opal'),key('Mirage Tinsel','Opal · Medium'));
@@ -62,10 +56,10 @@ const migrated=normalizeOwnedKeys(owned);
 assert.equal(migrated.length,owned.length);
 assert.deepEqual(normalizeOwnedKeys(migrated),migrated);
 const catalog=new Set(all.map(materialKey));
-for(const k of migrated) assert(catalog.has(k),'Missing owned material '+k);
+if(backup)for(const k of migrated) assert(catalog.has(k),'Missing owned material '+k);
 assert.deepEqual(materialReadiness({materials:[m('Mirage tinsel','Medium opal')]},new Set(normalizeOwnedKeys(['mirage tinsel|opal · medium']))),{total:1,covered:1});
 const slotted=new Set(all.filter(m=>materialKey(m).startsWith("slotted tungsten beads|")).map(materialKey));
-console.log({slottedVariants:slotted.size,patterns:seed.length,rawVariants:new Set(all.map(raw)).size,canonicalVariants:catalog.size,migratedOwned:migrated.length});
+if(backup)console.log({slottedVariants:slotted.size,patterns:patterns.length,rawVariants:new Set(all.map(raw)).size,canonicalVariants:catalog.size,migratedOwned:migrated.length});
 const {parseStock,mergeStock,stockKey,validStock}=require('../app/inventory-stock.ts');
 assert.equal(key('Lead-Free Wire','0.015 in'),key('Lead Free Round Wire','.015'));
 assert.equal(key('MFC Slotted Tungsten Beads','Copper · 3.3 mm'),key('Slotted Tungsten Beads','3.3mm, Copper'));

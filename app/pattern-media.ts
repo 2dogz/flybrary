@@ -1,6 +1,3 @@
-import data from "./pattern-media.json";
-import reviewed from "./pattern-media-reviewed.json";
-import flysAndGuides from "./flys-and-guides-media.json";
 import type { Pattern } from "./patterns";
 
 export type PatternMedia = {
@@ -10,9 +7,8 @@ export type PatternMedia = {
  youtube?:string[];
  commercial?:{brand:string;url:string;title:string};
 };
-const index:Record<string,PatternMedia> = data;
-const curated:Record<string,PatternMedia> = reviewed;
-const guidePhotos:Record<string,PatternMedia> = flysAndGuides;
+let index:Record<string,PatternMedia> = {};
+export function setPatternMedia(next:Record<string,PatternMedia>){index=next;}
 export function safeHttp(s?:string){try{const u=new URL(s||"");return ["https:","http:"].includes(u.protocol)?u.href:""}catch{return ""}}
 export function videoId(s:string){
  try{
@@ -25,7 +21,7 @@ export function videoId(s:string){
  }catch{}
 }
 export function patternMedia(p:Pattern):PatternMedia {
- const entry={...index[p.id],...curated[p.id],...guidePhotos[p.id]};
+ const entry={...index[p.id]};
  // Extract explicit video references from all existing recipe fields, not just source.
  const links=JSON.stringify(p).match(/https?:\/\/[^\s"'<>\\]+/g)||[];
  const ids=[...(entry.youtube||[]),...links].map(videoId).filter((v):v is string=>Boolean(v));

@@ -5,6 +5,7 @@ import { createRoot } from "react-dom/client";
 import Flybrary from "../app/flybrary";
 import "../app/globals.css";
 import { libraryStorage } from "./library-storage";
+import { catalogStorage } from "./catalog-storage";
 
 const root = createRoot(document.getElementById("root")!);
 
@@ -16,6 +17,7 @@ async function start() {
   const app = initializeApp(options);
   const auth = getAuth(app);
   const db = getFirestore(app);
+  const sharedCatalog = catalogStorage(db);
   const provider = new GoogleAuthProvider();
   const signIn = () => {
     void signInWithPopup(auth, provider).catch(() => {
@@ -29,7 +31,7 @@ async function start() {
     root.render(<Flybrary key={user?.uid ?? "guest"}
       initialUser={user ? { displayName: user.displayName ?? user.email ?? "Flybrary user", email: user.email ?? "" } : null}
       provider="Google" signInPath="#sign-in" signOutPath="#sign-out" signIn={signIn} signOut={signOutUser}
-      storage={user ? libraryStorage(db, user.uid) : undefined} />);
+      storage={user ? libraryStorage(db, user.uid) : undefined} catalogStorage={sharedCatalog} />);
   });
 }
 

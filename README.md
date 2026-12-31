@@ -148,10 +148,30 @@ The portable build runs Vinext directly without a host `timeout` command. The ma
 - [vinext Documentation](https://github.com/cloudflare/vinext)
 - [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
 
-### Fly pattern media index
+### Shared catalog in Firestore
 
-The UI reads `app/pattern-media.json` (tutorial-page and retail-search extraction) and `app/pattern-media-reviewed.json` (curated search results and manually verified original source images). Each media entry is keyed by the existing pattern ID. Photos include a source URL and credit; if the only visual is a video thumbnail, it is labeled accordingly. The commercial maker is displayed only with a product listing that identifies the manufacturer/vendor, not inferred from the materials.
+The 401 shared patterns, their photos, source research and color recipes are stored in 13 documents under `catalogShards`. Each document has a JSON `payload` for one tyer/collection. The Firebase app subscribes to these documents, so catalog changes appear in open sessions without a Hosting deploy. The older Sites app reads the same catalog when the page loads. Firestore rules allow public reads of the shared catalog and block browser writes; per-user libraries remain private. The former catalog source files were removed from the current Git tree after a verified Firestore upload.
 
-Refresh the generated index from the repository root with `python3 scripts/enrich-patterns.py`. The script restricts requests/redirects to reviewed fishing sites, searches public retailer product listings, and preserves prior successful enrichment. Manually verified overrides take priority and are not overwritten by the script. Unverified patterns retain a photo-search link.
+Use the Firebase CLI account with access to project `flybrary-2dogz` to export a backup before changes:
 
-Flys and Guides uses a separate index of photos from each tutorial's final numbered step, or the last numbered step with a working photo. The collector checks that image URLs load. Generate a candidate index with `python3 scripts/collect-flys-and-guides-photos.py --output /tmp/flybrary-guide-media.json`. Review unmatched tutorials before replacing `app/flys-and-guides-media.json`. Flybrary links to the original images and credits the tutorial pages.
+```sh
+mkdir -p catalog-backups
+node scripts/catalog-firestore.mjs --project flybrary-2dogz --export catalog-backups/catalog.json
+```
+
+The `catalog-backups/` directory is ignored by Git. To update or add patterns from a research agent, save its JSON array to a file, then prepare and upload it. Existing media and colorways are preserved when the new items omit them. The upload checks the affected documents before writing and verifies them afterward.
+
+```sh
+node scripts/prepare-catalog-upload.mjs --input catalog-backups/research.json --output catalog-backups/upload.json
+node scripts/catalog-firestore.mjs --project flybrary-2dogz --file catalog-backups/upload.json
+node scripts/catalog-firestore.mjs --project flybrary-2dogz --file catalog-backups/upload.json --apply
+```
+
+For a photo update, export the catalog, make a JSON object keyed by pattern ID with `image`, `imageSource` and `imageLabel`, then merge and upload it:
+
+```sh
+node scripts/merge-catalog-media.mjs --catalog catalog-backups/catalog.json --media catalog-backups/photos.json --output catalog-backups/updated.json
+node scripts/catalog-firestore.mjs --project flybrary-2dogz --file catalog-backups/updated.json --apply
+```
+
+`scripts/enrich-patterns.py` and `scripts/collect-flys-and-guides-photos.py` accept `--catalog catalog-backups/catalog.json --output catalog-backups/photos.json` to generate photo candidates. Review candidates before merging. The Flys and Guides collector chooses the last numbered step with a working photo. Firestore stores photo URLs and credit, not copies of the images.

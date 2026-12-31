@@ -3,14 +3,16 @@
 Only save images/videos from a matching pattern page, and attribute each source.
 Run from the repository root; existing entries are retained when a request fails.
 """
-import json, re, glob, os, html, unicodedata, urllib.request, urllib.parse, concurrent.futures, threading, time
+import argparse, json, re, os, html, unicodedata, urllib.request, urllib.parse, concurrent.futures, threading, time
 from html.parser import HTMLParser
 from collections import Counter
-BASE='https://tacticalflyfisher.com/blogs/news/'
-INDEX='app/pattern-media.json'
-pats=[p for f in glob.glob('app/collections/*.json') for p in json.load(open(f)) if 'source' in p]
-for i,n,c,s in re.findall(r'def\(\{id:"([^"]+)",name:"([^"]+)",category:"([^"]+)",slug:"([^"]+)"',open('app/patterns.ts').read()):
- pats.append(dict(id=i,name=n,category=c,collection='Devin Olsen',source=s if s.startswith('http') else BASE+s))
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--catalog',required=True,help='Catalog backup exported from Firestore')
+parser.add_argument('--output',required=True,help='Candidate media index JSON')
+args=parser.parse_args()
+INDEX=args.output
+items=json.load(open(args.catalog))['items']
+pats=[item['pattern'] for item in items if item['pattern'].get('source')]
 shared=Counter(p['source'] for p in pats)
 lock=threading.Lock()
 # Explicitly reviewed fishing/retail/tutorial domains. Never follow a redirect
@@ -24,8 +26,7 @@ class ReviewedRedirect(urllib.request.HTTPRedirectHandler):
   if not allowed(newurl):raise ValueError('Redirect outside reviewed fishing domains')
   return super().redirect_request(req,fp,code,msg,headers,newurl)
 OPENER=urllib.request.build_opener(ReviewedRedirect())
-try: output=json.load(open(INDEX))
-except FileNotFoundError: output={}
+output={item['pattern']['id']:item.get('media',{}) for item in items}
 def get(url):
  if not allowed(url):raise ValueError('Unreviewed source domain')
  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; FlybraryPatternIndex/1.0)','Accept':'text/html,application/json,*/*'})
