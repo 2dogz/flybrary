@@ -1,3 +1,10 @@
+import roza from "./collections/roza_research.json";
+import miller from "./collections/miller_research.json";
+import croston from "./collections/croston_research.json";
+import dorsey from "./collections/dorsey_research.json";
+import wotton from "./collections/wotton_research.json";
+import cheech from "./collections/cheech_research.json";
+import curtis from "./collections/curtis_research.json";
 import george from "./collections/george_daniel_research.json";
 import lance from "./collections/lance_egan_research.json";
 import charlie from "./collections/charlie_craven_research.json";
@@ -72,5 +79,6 @@ export const seed:Pattern[]=[
  def({id:"mop",name:"Mop Fly",category:"Attractor",slug:"blogthe-mop-fly-tying-tutorial",summary:"Short mop-fiber attractor with a tungsten bead and natural dubbing collar.",size:"#10–12",colors:["#b7b397","#718264","#4a4f46"],materials:[hook(false,"10–12"),bead("Black nickel"),uni("Camel"),m("Body","Mop fly bodies","Natural"),hair()],steps:["Mount a tungsten bead and build a secure thread base.","Tie in a mop segment extending no more than roughly the hook-shank length.","Add a small natural hare's ear collar behind the bead.","Whip finish and check that the tail clears the hook bend to reduce fouling."]}),
 
  ...george, ...lance, ...charlie, ...kelly,
+ ...roza, ...miller, ...croston, ...dorsey, ...cheech, ...curtis, ...wotton,
 ];
 export const materialKey=(m:Material)=>m.item.trim().toLowerCase()+"|"+m.variant.trim().toLowerCase();

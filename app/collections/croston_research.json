@@ -1,0 +1,419 @@
+[
+  {
+    "id": "croston-full-metal-jacket",
+    "name": "Full Metal Jacket Euro Nymph",
+    "collection": "Howard Croston",
+    "category": "Nymph",
+    "summary": "Slender mayfly imitation with an unusually positioned tungsten drop bead, segmented biot body and buggy dubbed thorax.",
+    "source": "https://midcurrent.com/videos/howard-crostons-full-metal-jacket-euro-nymph/",
+    "size": "14 (Fulling Mill suggested); vary to suit",
+    "colors": [
+      "#766a3d",
+      "#5a6541",
+      "#c6ab72"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5045 Jig Force",
+        "variant": "Black nickel barbless"
+      },
+      {
+        "role": "Bead",
+        "item": "Fulling Mill Tactical Tungsten Drop Bead",
+        "variant": "Size/color to suit"
+      },
+      {
+        "role": "Tail",
+        "item": "Coq de Leon",
+        "variant": ""
+      },
+      {
+        "role": "Body",
+        "item": "Fulling Mill Turkey Biots or Stripped Peacock Quills",
+        "variant": "Turkey biot or quill"
+      },
+      {
+        "role": "Thorax",
+        "item": "Fulling Mill Eco Warrior Dub",
+        "variant": "Color of choice"
+      },
+      {
+        "role": "Thorax cover",
+        "item": "Fulling Mill Bug Back or flash material",
+        "variant": ""
+      },
+      {
+        "role": "Finish",
+        "item": "UV Resin",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Fix the drop bead to the hook as demonstrated in Howard's tutorial.",
+      "Tie in a sparse tail, wrap the biot or quill into a tapered abdomen, and dub the thorax.",
+      "Lay flash or Bug Back over the thorax and finish with resin."
+    ],
+    "credit": "Original Howard Croston tutorial produced by Fulling Mill; MidCurrent recipe with Fulling Mill materials and official video https://www.youtube.com/watch?v=QB_tBdD9ncE."
+  },
+  {
+    "id": "croston-micro-rabbit-sculpin",
+    "name": "Micro Rabbit Sculpin",
+    "collection": "Howard Croston",
+    "category": "Streamer",
+    "summary": "Compact jig streamer with a rabbit-strip tail and body and two pearl accents; designed to dead drift like a nymph.",
+    "source": "https://flylordsmag.com/how-to-tie-crostons-micro-rabbit-sculpin/",
+    "size": "8–12",
+    "colors": [
+      "#4c371f",
+      "#867256",
+      "#b0b096"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5045 Jig Force",
+        "variant": "Black nickel barbless, size 8–12"
+      },
+      {
+        "role": "Bead",
+        "item": "Slotted Tungsten Bead",
+        "variant": "Black, 3.8–4.6 mm"
+      },
+      {
+        "role": "Thread",
+        "item": "Tying Thread",
+        "variant": "Brown or match body color"
+      },
+      {
+        "role": "Hot spots",
+        "item": "Pearl Flash Tinsel",
+        "variant": "Pearl"
+      },
+      {
+        "role": "Body and tail",
+        "item": "Fulling Mill Rabbit Zonker Micro",
+        "variant": "Natural brown"
+      },
+      {
+        "role": "Finish",
+        "item": "UV Resin",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Seat the bead and establish a thread base.",
+      "Add a short band of pearl flash near the bend, then bind the prepared micro zonker so the tail trails freely.",
+      "Wrap the strip forward, add a second pearl band near the bead, trim the point side and finish with resin."
+    ],
+    "credit": "Howard Croston's Fulling Mill tutorial https://www.youtube.com/watch?v=CDnWhWWanZY; Flylords material list."
+  },
+  {
+    "id": "croston-micro-rabbit-sculpin-olive",
+    "name": "Micro Rabbit Sculpin — Olive Grizzly",
+    "collection": "Howard Croston",
+    "category": "Streamer",
+    "summary": "Documented olive-grizzly variation of the compact dead-drift jig streamer.",
+    "source": "https://feather-craft.com/pages/fly-pattern-crostons-micro-rabbit-sculpin",
+    "size": "10",
+    "colors": [
+      "#65734a",
+      "#2c3424",
+      "#b8bea2"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5045 Jig Force",
+        "variant": "Black nickel barbless, size 10"
+      },
+      {
+        "role": "Bead",
+        "item": "Slotted Tungsten Bead",
+        "variant": "Black, 5/32 in"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI-Thread 8/0",
+        "variant": "Olive"
+      },
+      {
+        "role": "Hot spots",
+        "item": "Pearl Tinsel",
+        "variant": "Pearl, #10 large"
+      },
+      {
+        "role": "Body and tail",
+        "item": "Rabbit Zonker Strip",
+        "variant": "Olive grizzly"
+      },
+      {
+        "role": "Finish",
+        "item": "UV Resin",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Fit the slotted bead and tie a narrow band of pearl near the bend.",
+      "Bind the rabbit hide and wrap forward, sweeping fibers back to keep the hook gap clear.",
+      "Add a second pearl band near the bead, whip finish, trim and apply UV finish."
+    ],
+    "credit": "Feather-Craft tying guide variation based on Croston's Fulling Mill video."
+  },
+  {
+    "id": "croston-chenille-worm",
+    "name": "Chenille Worm — Hot Pink",
+    "collection": "Howard Croston",
+    "category": "Attractor",
+    "summary": "A simple weighted chenille worm with a tungsten drop bead to present the worm below the surface.",
+    "source": "https://flylordsmag.com/how-to-tie-crostons-chenille-worm/",
+    "size": "Not specified",
+    "colors": [
+      "#e74197",
+      "#d4a52e",
+      "#fa7cb6"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill FM5027",
+        "variant": ""
+      },
+      {
+        "role": "Bead",
+        "item": "Fulling Mill Tungsten Drop Bead",
+        "variant": "Gold, 3.5 mm"
+      },
+      {
+        "role": "Thread",
+        "item": "Tying Thread",
+        "variant": "Fluorescent pink"
+      },
+      {
+        "role": "Body",
+        "item": "Fulling Mill Super Suede Chenille",
+        "variant": "Hot pink, small"
+      }
+    ],
+    "steps": [],
+    "credit": "Howard Croston on Fulling Mill; Flylords published the material list. Original video https://www.youtube.com/watch?v=Qs5g3xN5G18."
+  },
+  {
+    "id": "croston-tungsten-spider",
+    "name": "Tungsten Spider",
+    "collection": "Howard Croston",
+    "category": "Nymph",
+    "summary": "A soft-hackled bead-head pattern with rabbit dubbing and starling, useful as a compact dropper.",
+    "source": "https://flyfishsd.com/en-ca/collections/tying-crostons-tungsten-spider",
+    "size": "Not specified",
+    "colors": [
+      "#69503a",
+      "#6f7946",
+      "#9a7150"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill Grab Gape Heavy",
+        "variant": ""
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten Bead",
+        "variant": "Copper, silver/nickel, or black nickel"
+      },
+      {
+        "role": "Thread",
+        "item": "Semperfli Classic Waxed Thread 8/0",
+        "variant": "Match body"
+      },
+      {
+        "role": "Tail",
+        "item": "Coq de Leon or Hackle Fibres",
+        "variant": "Dyed to match dubbing"
+      },
+      {
+        "role": "Abdomen and thorax",
+        "item": "Rabbit Dubbing",
+        "variant": "Brown or olive; color of choice"
+      },
+      {
+        "role": "Soft hackle",
+        "item": "Starling Hackle",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Mount the bead; secure sparse tail fibers.",
+      "Dub a slim rabbit abdomen and fuller thorax.",
+      "Wrap a sparse starling collar and finish."
+    ],
+    "credit": "Hans Stephenson's Dakota Angler & Outfitter tutorial based on Croston's Fly Fishing & Fly Tying magazine pattern; brown/olive variation."
+  },
+  {
+    "id": "croston-mini-cocktail-worm",
+    "name": "Mini Cocktail Worm",
+    "collection": "Howard Croston",
+    "category": "Attractor",
+    "summary": "Small stillwater worm designed for indicator fishing, with a centrally mounted tungsten drop bead and a UV egg-yarn body.",
+    "source": "https://www.youtube.com/watch?v=Uuk1tfrogQQ",
+    "size": "14 (commercial version)",
+    "colors": [
+      "#ff7876",
+      "#db528e",
+      "#bfc2bb"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill Grub Boss",
+        "variant": "Barbless"
+      },
+      {
+        "role": "Bead",
+        "item": "Fulling Mill Tactical Tungsten Drop Bead",
+        "variant": "Silver or metallic pink; size to suit"
+      },
+      {
+        "role": "Thread",
+        "item": "Tying Thread",
+        "variant": "Not specified in companion listing"
+      },
+      {
+        "role": "Body",
+        "item": "Fulling Mill UV EZ Egg Yarn Mini",
+        "variant": "Color of choice"
+      }
+    ],
+    "steps": [
+      "Start the fly on the Grub Boss hook.",
+      "Fix the drop bead in the middle of the shank rather than at the eye.",
+      "Wrap the UV EZ Egg Yarn as demonstrated in the tutorial."
+    ],
+    "credit": "Official Croston tutorial; materials companion https://www.fullingmill.co.uk/Products-UK/Croston-Mini-Cocktail-Worm."
+  },
+  {
+    "id": "croston-mass-attack",
+    "name": "Mass Attack Caddis",
+    "collection": "Howard Croston",
+    "category": "Dry fly",
+    "summary": "High-floating caddis dry with foam butt, doubled wing and parachute hackle; useful for dry-dropper rigs.",
+    "source": "https://www.youtube.com/watch?v=1MAjf6ps-PU",
+    "size": "12–16 (Fulling Mill companion hook selections)",
+    "colors": [
+      "#573c27",
+      "#bfa88c",
+      "#da6b39"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill 5050 Ultimate Dry",
+        "variant": "Black nickel barbless"
+      },
+      {
+        "role": "Thread",
+        "item": "Tying Thread",
+        "variant": "Not specified in companion listing"
+      },
+      {
+        "role": "Butt",
+        "item": "Fulling Mill Bug Foam",
+        "variant": ""
+      },
+      {
+        "role": "Body and thorax",
+        "item": "Fulling Mill Euro Nymph Flash Dub",
+        "variant": "Dark brown in the tutorial; vary for local caddis"
+      },
+      {
+        "role": "Wing",
+        "item": "Fulling Mill Ultra Dry Yarn",
+        "variant": ""
+      },
+      {
+        "role": "Wing",
+        "item": "Deer Hair",
+        "variant": ""
+      },
+      {
+        "role": "Indicator post",
+        "item": "Fulling Mill Ultra Dry Yarn",
+        "variant": "Fluorescent orange or chartreuse options"
+      },
+      {
+        "role": "Hackle",
+        "item": "Dry Fly Hackle",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Lay a foam butt and dub the body.",
+      "Tie the yarn wing and deer hair wing; add an indicator post.",
+      "Wrap the hackle around the post and dub the front, then finish."
+    ],
+    "credit": "Howard Croston design, tied by Fulling Mill technical manager Steve Carew; official companion https://www.fullingmill.co.uk/Products-UK/Croston-Mass-Attack-Dry."
+  },
+  {
+    "id": "croston-dark-knight",
+    "name": "Dark Knight Euro Nymph",
+    "collection": "Howard Croston",
+    "category": "Nymph",
+    "summary": "Dark pheasant tail jig with a red rib, bright chartreuse trigger and a natural CDC collar.",
+    "source": "https://www.youtube.com/watch?v=MHNiO67kJiM",
+    "size": "14–18 (third-party dressing)",
+    "colors": [
+      "#272727",
+      "#a7bf20",
+      "#9e251f",
+      "#a6a391"
+    ],
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Fulling Mill Jig Force",
+        "variant": "Barbless jig"
+      },
+      {
+        "role": "Bead",
+        "item": "Slotted Tungsten Bead",
+        "variant": "2.5–3.0 mm, third-party dressing"
+      },
+      {
+        "role": "Thread",
+        "item": "Tying Thread 10/0",
+        "variant": "Black (third-party dressing)"
+      },
+      {
+        "role": "Tail",
+        "item": "Cock Hackle Fibres",
+        "variant": "Black (third-party dressing)"
+      },
+      {
+        "role": "Body",
+        "item": "Pheasant Tail Fibres",
+        "variant": "Black"
+      },
+      {
+        "role": "Rib",
+        "item": "Wire",
+        "variant": "Red"
+      },
+      {
+        "role": "Hot spot",
+        "item": "Holographic Tinsel",
+        "variant": "Chartreuse (third-party dressing)"
+      },
+      {
+        "role": "Collar",
+        "item": "CDC Feather",
+        "variant": "Natural"
+      }
+    ],
+    "steps": [
+      "Tie in the tail, pheasant-tail abdomen and red wire rib.",
+      "Make the bright green hotspot, then add a sparse CDC collar and finish."
+    ],
+    "credit": "Official Croston tutorial verifies the Jig Force hook, black pheasant tail, red wire rib, chartreuse hotspot and natural CDC. Remaining materials from third-party published dressing https://bodkinflies.com/pattern/croston-s-dark-knight/."
+  }
+]

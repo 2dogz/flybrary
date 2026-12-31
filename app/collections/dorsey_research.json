@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "dorsey-top-secret-midge",
+    "name": "Top Secret Midge",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://www.patdorseyflyfishing.com/2015/11/14/its-time-to-break-out-the-small-stuff/",
+    "size": "#22–26",
+    "colors": [
+      "#79553e",
+      "#f1efe7",
+      "#b06240"
+    ],
+    "summary": "Sparse emerging midge with a bright shuck/wing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2488",
+        "variant": "#22–26"
+      },
+      {
+        "role": "Abdomen / thread",
+        "item": "UNI 8/0",
+        "variant": "Dark brown"
+      },
+      {
+        "role": "Rib",
+        "item": "UNI 6/0",
+        "variant": "White"
+      },
+      {
+        "role": "Wing",
+        "item": "Glamour Madeira",
+        "variant": ""
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Rust brown"
+      }
+    ],
+    "steps": [
+      "Build a slim brown abdomen, spiral white thread forward for segmentation, add a small wing and dubbed thorax."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-mercury-midge",
+    "name": "Mercury Midge",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://www.patdorseyflyfishing.com/2015/01/09/the-mercury-midge-simple-yet-effective/",
+    "size": "#18–22",
+    "colors": [
+      "#f1efe7",
+      "#c4cbd0",
+      "#ad714b"
+    ],
+    "summary": "Thread-bodied midge with a glass bead representing trapped gas.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2487",
+        "variant": "#18–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Silver-lined glass bead",
+        "variant": "Extra small, clear"
+      },
+      {
+        "role": "Thread / body",
+        "item": "Danville 6/0",
+        "variant": "White"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Small, copper"
+      }
+    ],
+    "steps": [
+      "Mount the glass bead, form a slim thread body and reverse-wrap the copper rib."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-manhattan-midge",
+    "name": "Manhattan Midge",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://www.patdorseyflyfishing.com/2017/03/14/the-manhattan-midge-is-a-real-winner/",
+    "size": "#18–22",
+    "colors": [
+      "#252525",
+      "#ad714b",
+      "#c4cbd0",
+      "#697944"
+    ],
+    "summary": "Glass-bead midge with a small sparkling wing and peacock thorax.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2488",
+        "variant": "#18–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Silver-lined glass bead",
+        "variant": "Extra small"
+      },
+      {
+        "role": "Thread / body",
+        "item": "UNI 8/0",
+        "variant": "Black or red"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra small, copper"
+      },
+      {
+        "role": "Wing",
+        "item": "Glamour Madeira",
+        "variant": ""
+      },
+      {
+        "role": "Thorax",
+        "item": "Peacock herl",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Build the thread body and copper segmentation, add the wing and peacock herl behind the bead."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-black-beauty",
+    "name": "Black Beauty",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://news.orvis.com/fly-fishing/video-how-to-tie-the-black-beauty-midge",
+    "size": "#22",
+    "colors": [
+      "#252525",
+      "#ad714b"
+    ],
+    "summary": "Simple unweighted dark midge pupa.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Lightning Strike SE5",
+        "variant": "#22"
+      },
+      {
+        "role": "Thread / abdomen",
+        "item": "Thread",
+        "variant": "Black, 8/0 or 70 denier"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra small, copper"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Form a tapered black thread body, spiral copper rib forward and add a tiny dark thorax."
+    ],
+    "credit": "Pat Dorsey design; demonstrated by Tim Flagler."
+  },
+  {
+    "id": "dorsey-mercury-black-beauty",
+    "name": "Mercury Black Beauty",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://www.santacruzflyfishing.org/2025/12/mercury-black-beauty/",
+    "size": "#16–24",
+    "colors": [
+      "#252525",
+      "#c4cbd0"
+    ],
+    "summary": "Glass-bead variation of the Black Beauty.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2457 or 2488 / Dai-Riki 135 or 125",
+        "variant": "#16–24"
+      },
+      {
+        "role": "Bead",
+        "item": "Mercury silver-lined glass bead",
+        "variant": "Clear"
+      },
+      {
+        "role": "Thread / body",
+        "item": "8/0 or 70 denier thread",
+        "variant": "Black"
+      },
+      {
+        "role": "Rib",
+        "item": "Fine wire",
+        "variant": "Silver, small or fine"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Slide the bead on, taper the thread body and rib with silver wire.",
+      "Dub the thorax behind the bead."
+    ],
+    "credit": "Dorsey pattern, Santa Cruz Fly Fishing Club dressing."
+  },
+  {
+    "id": "dorsey-mercury-blood-midge",
+    "name": "Mercury Blood Midge",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://bluequillangler.com/blogs/home-page/tying-the-mercury-blood-midge-with-pat-dorsey",
+    "size": "#18–22",
+    "colors": [
+      "#b73838",
+      "#d1ac4c",
+      "#697944"
+    ],
+    "summary": "Red larval pattern with gold rib and peacock collar.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 200R",
+        "variant": "#18–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Mercury silver-lined glass bead",
+        "variant": "Extra small, clear"
+      },
+      {
+        "role": "Thread / body",
+        "item": "UNI 8/0",
+        "variant": "Red"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Gold"
+      },
+      {
+        "role": "Collar",
+        "item": "Peacock herl",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Mount bead, build red body, rib with gold wire and add the peacock collar."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-mercury-zebra",
+    "name": "Mercury Zebra Midge",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://fortworthflyfishers.org/wp-content/uploads/2026/01/FWFF-Newsletter-February-2026.pdf#page=9",
+    "size": "#18–22",
+    "colors": [
+      "#252525",
+      "#c4cbd0"
+    ],
+    "summary": "Silver-ribbed black midge with a silver-lined glass bead.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2487",
+        "variant": "#18–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Silver-lined glass bead",
+        "variant": "Clear"
+      },
+      {
+        "role": "Thread / abdomen",
+        "item": "6/0 tying thread",
+        "variant": "Black"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra fine, silver"
+      },
+      {
+        "role": "Collar",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Seat the clear glass bead, build a fine black thread abdomen and segment it with silver wire.",
+      "Finish with a small black dubbed collar."
+    ],
+    "credit": "Pat Dorsey design, Brett Morehead’s documented dressing in Fort Worth Fly Fishers newsletter, February 2026."
+  },
+  {
+    "id": "dorsey-pats-midge",
+    "name": "Pat's Midge",
+    "category": "Dry fly",
+    "collection": "Pat Dorsey",
+    "source": "https://bluequillangler.com/blogs/blue-quill-fly-of-the-week/pats-midge",
+    "size": "#16–24",
+    "colors": [
+      "#252525",
+      "#f1efe7",
+      "#b06240",
+      "#697944"
+    ],
+    "summary": "Emerging adult midge with trailing shuck and visible loop wing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 101",
+        "variant": "#16–24"
+      },
+      {
+        "role": "Thread / abdomen",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Shuck",
+        "item": "Z-Lon",
+        "variant": "Rust"
+      },
+      {
+        "role": "Wing / antennae",
+        "item": "Z-Lon",
+        "variant": "White"
+      },
+      {
+        "role": "Thorax",
+        "item": "Peacock herl",
+        "variant": ""
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster dry fly hackle",
+        "variant": "Grizzly"
+      }
+    ],
+    "steps": [
+      "Tie a sparse rust shuck, form a fine thread abdomen and secure the white loop wing.",
+      "Add peacock, grizzly hackle and white antennae."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-pale-olive-larva",
+    "name": "Pale Olive Midge Larva",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#16–20",
+    "colors": [
+      "#778b50",
+      "#ded4b1"
+    ],
+    "summary": "Translucent tubing over a pale thread underbody.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2487",
+        "variant": "#16–20"
+      },
+      {
+        "role": "Thread / underbody / head",
+        "item": "UNI 8/0",
+        "variant": "Light Cahill"
+      },
+      {
+        "role": "Body",
+        "item": "Micro Tubing",
+        "variant": "Clear"
+      }
+    ],
+    "steps": [
+      "Make a smooth pale thread base and wrap the transparent tubing to form the larval body."
+    ],
+    "credit": "Dorsey's documented dressing, Sporting Road recipe reference."
+  },
+  {
+    "id": "dorsey-red-larva",
+    "name": "Bead Head Red Larva",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#18–22",
+    "colors": [
+      "#b73838",
+      "#981e30"
+    ],
+    "summary": "Red tubing and small red glass bead.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 200R",
+        "variant": "#18–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Glass bead",
+        "variant": "Extra small, red"
+      },
+      {
+        "role": "Thread / underbody",
+        "item": "UNI 8/0",
+        "variant": "Red"
+      },
+      {
+        "role": "Body",
+        "item": "Micro Tubing",
+        "variant": "Red"
+      }
+    ],
+    "steps": [
+      "Seat the bead and wrap red tubing over the thread underbody."
+    ],
+    "credit": "Dorsey's documented dressing, Sporting Road."
+  },
+  {
+    "id": "dorsey-flashback-black-beauty",
+    "name": "Mercury Flashback Black Beauty",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#18–24",
+    "colors": [
+      "#252525",
+      "#e7e3dc",
+      "#ad714b"
+    ],
+    "summary": "Flashback variation of a dark midge pupa.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2488",
+        "variant": "#18–24"
+      },
+      {
+        "role": "Bead",
+        "item": "Silver-lined glass bead",
+        "variant": "Extra small, clear"
+      },
+      {
+        "role": "Thread / abdomen",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Flashback",
+        "item": "Pearl Mylar Tinsel",
+        "variant": "Small"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra small, copper"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Build the black thread abdomen, secure a pearl flashback using the wire rib and dub the black collar."
+    ],
+    "credit": "Dorsey's documented dressing, Sporting Road."
+  },
+  {
+    "id": "dorsey-tungsten-flashback-black-beauty",
+    "name": "Tungsten Flashback Black Beauty",
+    "category": "Midge",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#18–24",
+    "colors": [
+      "#252525",
+      "#e7e3dc",
+      "#ad714b"
+    ],
+    "summary": "Weighted variation with the glass bead replaced by black tungsten.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2488",
+        "variant": "#18–24"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Black, match hook"
+      },
+      {
+        "role": "Thread / body",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Flashback",
+        "item": "Pearl Mylar Tinsel",
+        "variant": "Small"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Extra small, copper"
+      },
+      {
+        "role": "Thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Follow the flashback Black Beauty recipe with the black tungsten bead."
+    ],
+    "credit": "Dorsey's tungsten substitution documented in his Umpqua Black Beauty description."
+  },
+  {
+    "id": "dorsey-mercury-flashback-pt",
+    "name": "Mercury Flashback Pheasant Tail",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://bluequillangler.com/products/dorseys-mercury-flashback-pheasant-tail",
+    "size": "#16–22",
+    "colors": [
+      "#79553e",
+      "#697944",
+      "#e7e3dc"
+    ],
+    "summary": "Sparse pheasant tail with glass bead and reflective wingcase.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 101",
+        "variant": "#16–22"
+      },
+      {
+        "role": "Bead",
+        "item": "Mercury glass bead",
+        "variant": "Clear"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Tail / abdomen / legs",
+        "item": "Pheasant tail fibers",
+        "variant": "Natural"
+      },
+      {
+        "role": "Rib",
+        "item": "UTC Ultra Wire",
+        "variant": "Small, gold"
+      },
+      {
+        "role": "Thorax",
+        "item": "Peacock herl",
+        "variant": ""
+      },
+      {
+        "role": "Wingcase",
+        "item": "Pearl tinsel",
+        "variant": "Medium"
+      }
+    ],
+    "steps": [
+      "Tie a pheasant tail abdomen and gold rib, add the peacock thorax, pull the tinsel over the top and form the legs."
+    ],
+    "credit": "Pat Dorsey's published recipe."
+  },
+  {
+    "id": "dorsey-sparkle-rs2",
+    "name": "Sparkle Wing RS2",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#16–24",
+    "colors": [
+      "#949a9b",
+      "#e7e3dc"
+    ],
+    "summary": "Tailwater mayfly emerger with a pearl wing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 101",
+        "variant": "#16–24"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Gray"
+      },
+      {
+        "role": "Tail",
+        "item": "Rooster hackle fibers",
+        "variant": "Medium dun"
+      },
+      {
+        "role": "Abdomen / thorax",
+        "item": "Super Fine Dubbing",
+        "variant": "Adams gray"
+      },
+      {
+        "role": "Wing",
+        "item": "Pearl braid",
+        "variant": ""
+      }
+    ],
+    "steps": [
+      "Tie in a split or sparse tail, dub the body, add the pearl braid wing and finish the thorax."
+    ],
+    "credit": "Dorsey's documented RS2 variation, Sporting Road."
+  },
+  {
+    "id": "dorsey-hi-vis-griffith",
+    "name": "Hi-Vis Griffith's Gnat",
+    "category": "Dry fly",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#18–26",
+    "colors": [
+      "#252525",
+      "#697944",
+      "#e2749a"
+    ],
+    "summary": "Visible version of a classic midge cluster dry.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 101",
+        "variant": "#18–26"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Body",
+        "item": "Peacock herl",
+        "variant": ""
+      },
+      {
+        "role": "Post",
+        "item": "McFlylon",
+        "variant": "Cerise"
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Grizzly"
+      }
+    ],
+    "steps": [
+      "Secure the bright post, wrap peacock herl and palmer grizzly hackle."
+    ],
+    "credit": "Dorsey's published dressing of a classic pattern, Sporting Road."
+  },
+  {
+    "id": "dorsey-hi-vis-baetis",
+    "name": "Hi-Vis Baetis",
+    "category": "Dry fly",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#16–24",
+    "colors": [
+      "#778b50",
+      "#949a9b",
+      "#e2749a"
+    ],
+    "summary": "Visible parachute mayfly with a cerise post.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 101",
+        "variant": "#16–24"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Light Cahill"
+      },
+      {
+        "role": "Tail",
+        "item": "Saddle hackle fibers",
+        "variant": "Dun"
+      },
+      {
+        "role": "Body",
+        "item": "Super Fine Dubbing",
+        "variant": "Blue Winged Olive"
+      },
+      {
+        "role": "Post",
+        "item": "McFlylon",
+        "variant": "Cerise"
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Dun, parachute"
+      }
+    ],
+    "steps": [
+      "Tie a dun tail and a thin olive abdomen, form the high-vis post and wrap parachute hackle."
+    ],
+    "credit": "Dorsey's documented dressing; Sporting Road also notes PMD, red quill and trico variations."
+  },
+  {
+    "id": "dorsey-buckskin",
+    "name": "Buckskin",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://www.mtfa-springfield.org/resources/fly-tying-recipes-patterns/caddisfly/buckskin/",
+    "size": "#16–20",
+    "colors": [
+      "#bba17b",
+      "#79553e",
+      "#252525"
+    ],
+    "summary": "Chamois-bodied caddis larva.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 100 or 101",
+        "variant": "#16–20"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Tail",
+        "item": "Hen hackle fibers",
+        "variant": "Brown"
+      },
+      {
+        "role": "Body",
+        "item": "Chamois strip",
+        "variant": "Natural"
+      }
+    ],
+    "steps": [
+      "Tie in the brown hackle fibers, wrap a slim chamois strip body and finish a black thread head."
+    ],
+    "credit": "Dorsey dressing as documented by Missouri Trout Fishermen's Association."
+  },
+  {
+    "id": "dorsey-mercury-cased-caddis",
+    "name": "Mercury Cased Caddis",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#16–18",
+    "colors": [
+      "#bba17b",
+      "#697944",
+      "#252525"
+    ],
+    "summary": "Hare's ear and chartreuse dubbing cased larva with a Mercury bead.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 200R",
+        "variant": "#16–18"
+      },
+      {
+        "role": "Bead",
+        "item": "Silver-lined glass bead",
+        "variant": "Small, clear"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Tan"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Hare's Ear Dubbing",
+        "variant": "Natural"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Ice Dub",
+        "variant": "Chartreuse"
+      },
+      {
+        "role": "Thorax",
+        "item": "Hare's Ear Dubbing",
+        "variant": "Black"
+      }
+    ],
+    "steps": [
+      "Seat the glass bead, blend the natural and chartreuse dubbing, then form the black thorax."
+    ],
+    "credit": "Dorsey's documented dressing, Sporting Road."
+  },
+  {
+    "id": "dorsey-tungsten-mercury-caddis",
+    "name": "Tungsten Mercury Caddis",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#16–18",
+    "colors": [
+      "#bba17b",
+      "#697944",
+      "#252525"
+    ],
+    "summary": "Weighted caddis variant with a tungsten bead instead of black dubbing.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 200R",
+        "variant": "#16–18"
+      },
+      {
+        "role": "Bead",
+        "item": "Tungsten bead",
+        "variant": "Black, match hook"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Tan"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Hare's Ear Dubbing",
+        "variant": "Natural"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Ice Dub",
+        "variant": "Chartreuse"
+      }
+    ],
+    "steps": [
+      "Use black tungsten at the hook eye in place of the dubbed black thorax and form the blended body."
+    ],
+    "credit": "Dorsey's documented tungsten variant, Sporting Road."
+  },
+  {
+    "id": "dorsey-breadcrust",
+    "name": "Bead Head Breadcrust",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#10–18",
+    "colors": [
+      "#79553e",
+      "#d1ac4c",
+      "#949a9b"
+    ],
+    "summary": "Grouse-quill body and hen collar.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 5262",
+        "variant": "#10–18"
+      },
+      {
+        "role": "Bead",
+        "item": "Brass or tungsten bead",
+        "variant": "Gold, 5/32 in #10; 1/8 in #12–14; 3/32 in #16–18"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 6/0 or 8/0",
+        "variant": "Brown, 8/0 for #18"
+      },
+      {
+        "role": "Underbody",
+        "item": "Yarn",
+        "variant": "Brown"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Ruffed grouse quill",
+        "variant": "Red phase"
+      },
+      {
+        "role": "Collar",
+        "item": "Hen hackle",
+        "variant": "Grizzly"
+      }
+    ],
+    "steps": [
+      "Mount bead, build yarn underbody, wrap grouse quill and add hen hackle collar."
+    ],
+    "credit": "Dorsey's published dressing of a classic pattern, Sporting Road."
+  },
+  {
+    "id": "dorsey-puterbaugh",
+    "name": "Puterbaugh Caddis",
+    "category": "Dry fly",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#14–18",
+    "colors": [
+      "#79553e",
+      "#bba17b"
+    ],
+    "summary": "Foam-bodied elk hair caddis.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 100",
+        "variant": "#14–18"
+      },
+      {
+        "role": "Thread",
+        "item": "UNI 8/0",
+        "variant": "Black"
+      },
+      {
+        "role": "Abdomen",
+        "item": "Closed-cell foam",
+        "variant": "1.5–2 mm"
+      },
+      {
+        "role": "Wing",
+        "item": "Elk hair",
+        "variant": "Natural"
+      },
+      {
+        "role": "Hackle",
+        "item": "Rooster hackle",
+        "variant": "Brown"
+      }
+    ],
+    "steps": [
+      "Tie on foam body, add natural elk wing and finish with brown hackle."
+    ],
+    "credit": "Don Puterbaugh design; Pat Dorsey's documented dressing, Sporting Road."
+  },
+  {
+    "id": "dorsey-uv-scud",
+    "name": "UV Scud",
+    "category": "Nymph",
+    "collection": "Pat Dorsey",
+    "source": "https://sportingroad.com/2019/02/26/pat-dorsey-flies/",
+    "size": "#10–18",
+    "colors": [
+      "#e2749a",
+      "#e78743",
+      "#dfe7df"
+    ],
+    "summary": "UV dubbed scud with plastic shellback and monofilament segments.",
+    "materials": [
+      {
+        "role": "Hook",
+        "item": "Tiemco 2457 or 2487",
+        "variant": "#10–18"
+      },
+      {
+        "role": "Thread",
+        "item": "Danville 6/0",
+        "variant": "Orange"
+      },
+      {
+        "role": "Tail / antennae",
+        "item": "Antron",
+        "variant": "Orange"
+      },
+      {
+        "role": "Rib",
+        "item": "Monofilament tippet",
+        "variant": "5X"
+      },
+      {
+        "role": "Shellback",
+        "item": "Plastic bag strip",
+        "variant": "Clear"
+      },
+      {
+        "role": "Body",
+        "item": "Ice Dub",
+        "variant": "UV shrimp pink"
+      }
+    ],
+    "steps": [
+      "Tie in the Antron, monofilament rib and shellback strip.",
+      "Dub a scud body, draw the shellback forward and segment.",
+      "Pick out the dubbed legs."
+    ],
+    "credit": "Dorsey's dressing, Sporting Road; other documented colors include olive, dark olive and tan."
+  }
+]
