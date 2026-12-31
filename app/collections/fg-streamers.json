@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "fg-streamers-mohair-leech",
+    "name": "Mo-Hair Leech",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mohair-leech/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": ""
+        },
+        {
+          "role": "Bead",
+          "item": "Bead",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Woolly Bugger marabou",
+          "variant": "One shank length"
+        },
+        {
+          "role": "Body",
+          "item": "Mohair yarn",
+          "variant": "Two colors, about six inches each"
+        }
+      ],
+      "steps": [
+        "Seat the bead and take the thread to the bend.",
+        "Tie in a shank-length marabou tail."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mohair-leech/",
+          "supports": "Written steps identify the listed components. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Only the sequence identifies materials. Bead and hook specifications are unresolved."
+    ]
+  },
+  {
+    "id": "fg-streamers-wooly-bugger",
+    "name": "Wooly Bugger",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-wooly-bugger/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "2-10"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": "Body color"
+        },
+        {
+          "role": "Body",
+          "item": "Chenille",
+          "variant": "Olive"
+        },
+        {
+          "role": "Rib",
+          "item": "Wire",
+          "variant": "Gold, silver or copper"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".20"
+        },
+        {
+          "role": "Hackle",
+          "item": "Saddle hackle",
+          "variant": "Brown"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-wooly-bugger/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Optional crystal flash. Check against Humongous Woolly Bugger. Confirm the printed .20 lead diameter before tying."
+    ]
+  },
+  {
+    "id": "fg-streamers-brad-wrights-taneycomo-sculpin",
+    "name": "Brad Wright’s Taneycomo Sculpin",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-brad-wrights-taneycomo-sculpin/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "6,8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5363",
+          "variant": "6,8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, body color"
+        },
+        {
+          "role": "Eyes",
+          "item": "Presentation eyes",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-brad-wrights-taneycomo-sculpin/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The listed small bead sizes conflict with the hook sizes and sculpin instructions. The steps discuss presentation eyes, rabbit, hackle and dubbing. Verify the entire list."
+    ]
+  },
+  {
+    "id": "fg-streamers-dale-fultons-arkansas-beadhead",
+    "name": "Dale Fulton’s Arkansas Beadhead",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-dale-fultons-arkansas-beadhead/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "4,6,8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 9394 NP",
+          "variant": "4,6,8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, red"
+        },
+        {
+          "role": "Wing",
+          "item": "Marabou",
+          "variant": "Gray and white"
+        },
+        {
+          "role": "Throat",
+          "item": "Thread",
+          "variant": "Red"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-on eyes",
+          "variant": "Silver prism, 3/32"
+        },
+        {
+          "role": "Body",
+          "item": "Holographic chenille",
+          "variant": "Silver, medium"
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-dale-fultons-arkansas-beadhead/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The published list and steps describe a two-tone minnow with stick-on eyes. No bead specification confirmed. Compare Beadhead Scud separately."
+    ]
+  },
+  {
+    "id": "fg-streamers-mickey-finn",
+    "name": "Mickey Finn",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mickey-finn/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Streamer hook",
+          "variant": "4XL, down eye · 2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0"
+        },
+        {
+          "role": "Body",
+          "item": "Flat tinsel",
+          "variant": "Large"
+        },
+        {
+          "role": "Wing",
+          "item": "Bucktail",
+          "variant": "Yellow and red"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-on eyes",
+          "variant": "Yellow"
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mickey-finn/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Painted eyes are an alternative to stick-ons."
+    ]
+  },
+  {
+    "id": "fg-streamers-black-nose-dace",
+    "name": "Black Nose Dace",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-black-nose-dance/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Streamer hook",
+          "variant": "4XL, down eye · 2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0"
+        },
+        {
+          "role": "Body",
+          "item": "Flat tinsel",
+          "variant": "Large"
+        },
+        {
+          "role": "Wing",
+          "item": "Bucktail",
+          "variant": "White, black and brown"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-on eyes",
+          "variant": "Yellow"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-black-nose-dance/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The linked page spells the title Black Nose Dance. Its hackle and wire sequence conflicts with the bucktail list. Retain the gallery spelling and check the sequence."
+    ]
+  },
+  {
+    "id": "fg-streamers-conehead-bunny-leech",
+    "name": "Conehead Bunny Leech",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-cone-head-bunny-leech-purple/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5363",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, black"
+        },
+        {
+          "role": "Cone",
+          "item": "Tungsten cone",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Rabbit strip",
+          "variant": "Purple, straight cut"
+        },
+        {
+          "role": "Body",
+          "item": "Wapsi palmer chenille",
+          "variant": "Purple"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-cone-head-bunny-leech-purple/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The second Cone field describes purple chenille. The linked version is purple."
+    ]
+  },
+  {
+    "id": "fg-streamers-thunder-creek-minnow",
+    "name": "Thunder Creek Minnow",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-thunder-creek-minnow-chartruese-white/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Body",
+          "item": "Tinsel",
+          "variant": "Pearl"
+        },
+        {
+          "role": "Wing",
+          "item": "Bucktail",
+          "variant": "Chartreuse and white"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-on eyes",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-thunder-creek-minnow-chartruese-white/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Hook field repeats the title. A bead and wire passage conflicts with the bucktail instructions. Saltwater Flashabou is an alternative body."
+    ]
+  },
+  {
+    "id": "fg-streamers-zonker",
+    "name": "Zonker",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-flexi-cord-zonker/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5262",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Body",
+          "item": "Flexi-Cord",
+          "variant": "Silver"
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit strip",
+          "variant": "White"
+        },
+        {
+          "role": "Eyes",
+          "item": "Prisma stick-ons",
+          "variant": "Black"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-flexi-cord-zonker/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Gallery links to Flexi Cord Zonker. Collar field gives incompatible small bead sizes. Do not merge with Prism Zonker."
+    ]
+  },
+  {
+    "id": "fg-streamers-double-bunny",
+    "name": "Double Bunny",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-scott-sanchezs-double-bunny/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "2-8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead",
+          "variant": ".30"
+        },
+        {
+          "role": "Wing",
+          "item": "Zonker strips",
+          "variant": "White and chinchilla"
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": "Silver, 4–5 strands"
+        },
+        {
+          "role": "Eyes",
+          "item": "Plastic stick-ons",
+          "variant": ""
+        },
+        {
+          "role": "Head",
+          "item": "Epoxy",
+          "variant": "5-minute, two coats"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-scott-sanchezs-double-bunny/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Confirm the published .30 lead notation before tying."
+    ]
+  },
+  {
+    "id": "fg-streamers-prism-zonker",
+    "name": "Prism Zonker",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-prism-zonker/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "4-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 300",
+          "variant": "4-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Prism dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit",
+          "variant": ""
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten",
+          "variant": "Faceted"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-prism-zonker/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-streamers-schmueckers-pine-cone",
+    "name": "Schmuecker’s Pine Cone",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-pine-cone-natural/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 5263 or 5262",
+          "variant": "2-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Cone",
+          "item": "Tungsten cone",
+          "variant": "Match hook"
+        },
+        {
+          "role": "Body",
+          "item": "Pine squirrel",
+          "variant": "Barred"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-pine-cone-natural/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Gallery links to the natural Pine Cone version."
+    ]
+  },
+  {
+    "id": "fg-streamers-zuddler",
+    "name": "Zuddler",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-zuddler-minnow-white/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 300",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Weight",
+          "item": "Tungsten cone",
+          "variant": "Large"
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Tail",
+          "item": "Rabbit",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Accent flash",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Aunt Lydia’s sparkle yarn",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Round rubber legs",
+          "variant": ""
+        },
+        {
+          "role": "Head",
+          "item": "Deer hair",
+          "variant": "Body or belly"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-zuddler-minnow-white/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked version is white. The publisher permits a dubbing blend instead of sparkle yarn."
+    ]
+  },
+  {
+    "id": "fg-streamers-rag-sculpin",
+    "name": "Rag Sculpin",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mike-mercers-rag-sculpin/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 700",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, tail only"
+        },
+        {
+          "role": "Thread",
+          "item": "Waxed monocord",
+          "variant": "3/0"
+        },
+        {
+          "role": "Tail",
+          "item": "EZE Bug yarn",
+          "variant": "Tan"
+        },
+        {
+          "role": "Fins",
+          "item": "Medallion sheeting",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Eyes",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-mike-mercers-rag-sculpin/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The steps add eyes without a complete matching specification."
+    ]
+  },
+  {
+    "id": "fg-streamers-slumpbuster",
+    "name": "Slumpbuster",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-john-barrs-slumpbuster/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 5263 or 5252",
+          "variant": "2-8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, black"
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "Medium, black"
+        },
+        {
+          "role": "Body",
+          "item": "Sparkle Braid",
+          "variant": "Rainbow"
+        },
+        {
+          "role": "Wing",
+          "item": "Pine squirrel",
+          "variant": "Black"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-john-barrs-slumpbuster/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Published bead sizes and small hooks in the first step conflict with the cone and streamer sizes later. Verify model 5252."
+    ]
+  },
+  {
+    "id": "fg-streamers-hare-sculpin",
+    "name": "Hare Sculpin",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-dave-whitlocks-hare-sculpin/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 700",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210"
+        },
+        {
+          "role": "Eyes",
+          "item": "Presentation eyes",
+          "variant": "7/32"
+        },
+        {
+          "role": "Gills",
+          "item": "Hackle",
+          "variant": "Red"
+        },
+        {
+          "role": "Fins",
+          "item": "Pheasant rump",
+          "variant": "Natural"
+        },
+        {
+          "role": "Body",
+          "item": "Rabbit",
+          "variant": "White above, sculpin olive below"
+        },
+        {
+          "role": "Adhesive",
+          "item": "Tear Mender",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-dave-whitlocks-hare-sculpin/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-streamers-butt-monkey",
+    "name": "Butt Monkey",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-butt-monkey/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 300 or 5263",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Eyes",
+          "item": "Real Eyes",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Stick-on eyes",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": "Yellow, ¾ hook length"
+        },
+        {
+          "role": "Body",
+          "item": "Palmer chenille",
+          "variant": "Gold"
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit strip",
+          "variant": "Rust, Texas cut, two shank lengths past bend"
+        },
+        {
+          "role": "Collar",
+          "item": "Pheasant rump",
+          "variant": ""
+        },
+        {
+          "role": "Head",
+          "item": "Wool",
+          "variant": "White"
+        },
+        {
+          "role": "Gill",
+          "item": "Wool",
+          "variant": "Red"
+        }
+      ],
+      "steps": [
+        "Secure the eyes on a thread base.",
+        "Bind in the yellow tail along the shank.",
+        "Anchor chenille and rabbit at the bend.",
+        "Sweep the chenille back as you wrap forward.",
+        "Draw the rabbit over the body and secure it.",
+        "Wind the rump feather into a collar.",
+        "Tie in a sparse red gill.",
+        "Pack white wool around the eyes.",
+        "Whip finish and sculpt the head.",
+        "Glue the inserts in place."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-butt-monkey/",
+          "supports": "Published dressing lists the materials for this version. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Kelly Galloup design. The tutorial allows gold tinsel chenille instead of palmer chenille."
+    ]
+  },
+  {
+    "id": "fg-streamers-wooly-sculpin",
+    "name": "Wooly Sculpin",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-wooly-sculpin/",
+    "recipe": null,
+    "researchNotes": [
+      "Exact Kelly Galloup catalog name. Photo labels refer to a conehead. Check variant before merging. No text list confirmed."
+    ]
+  },
+  {
+    "id": "fg-streamers-zoo-cougar",
+    "name": "Zoo Cougar",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-zoo-cougar/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5262 or 300",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, hopper yellow"
+        },
+        {
+          "role": "Tail",
+          "item": "Arctic fox",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Mallard flank",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Calf tail",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Diamond braid",
+          "variant": ""
+        },
+        {
+          "role": "Head",
+          "item": "Deer body hair",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-zoo-cougar/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Exact Kelly Galloup catalog name. Compare materials before merging. Marabou and Hareline flat braid are listed alternatives."
+    ]
+  },
+  {
+    "id": "fg-streamers-kiwi-muddler",
+    "name": "Kiwi Muddler",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-jack-dennis-kiwi-muddler/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 5262",
+          "variant": "6-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, red body and white head"
+        },
+        {
+          "role": "Rib",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Mylar",
+          "variant": "Silver or gold"
+        },
+        {
+          "role": "Head",
+          "item": "Deer hair",
+          "variant": "Spun"
+        },
+        {
+          "role": "Collar",
+          "item": "Deer hair",
+          "variant": "Natural"
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit zonker strip",
+          "variant": "Texas cut, natural or white"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": "Match shank diameter"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-jack-dennis-kiwi-muddler/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The steps add lead wire to the published list."
+    ]
+  },
+  {
+    "id": "fg-streamers-rattle-snake",
+    "name": "Rattle Snake",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-ray-schmidt-rattle-snake/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10-12 & 6-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2499 SPBL",
+          "variant": "10-12"
+        },
+        {
+          "role": "Hook",
+          "item": "Tiemco 105",
+          "variant": "6-8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, olive"
+        },
+        {
+          "role": "Connection",
+          "item": "Mono",
+          "variant": "20 lb"
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit strip",
+          "variant": "Texas cut"
+        },
+        {
+          "role": "Body",
+          "item": "Bead chain",
+          "variant": "Silver and gold"
+        },
+        {
+          "role": "Head",
+          "item": "Deer body hair",
+          "variant": "Natural"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-ray-schmidt-rattle-snake/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-streamers-sculpinator",
+    "name": "Sculpinator",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-eric-schmueckers-sculpinator/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Lightning Strike Hopper",
+          "variant": "6-10"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, olive"
+        },
+        {
+          "role": "Tail",
+          "item": "Grizzly marabou",
+          "variant": "Olive"
+        },
+        {
+          "role": "Eyes",
+          "item": "Painted lead eyes",
+          "variant": "Gold, small or medium"
+        },
+        {
+          "role": "Rib",
+          "item": "Sparkle braid",
+          "variant": "Peacock green"
+        },
+        {
+          "role": "Body",
+          "item": "Davy’s Bug Dub",
+          "variant": "Olive"
+        },
+        {
+          "role": "Gill",
+          "item": "SLF",
+          "variant": "Red"
+        },
+        {
+          "role": "Top fin",
+          "item": "Grizzly marabou",
+          "variant": ""
+        },
+        {
+          "role": "Collar",
+          "item": "Hen saddle",
+          "variant": "Natural"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-eric-schmueckers-sculpinator/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-streamers-damsel-bugger",
+    "name": "Damsel Bugger",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-eric-schmueckers-damsel-bugger/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2312",
+          "variant": "6-10"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, olive"
+        },
+        {
+          "role": "Tail",
+          "item": "Grizzly marabou",
+          "variant": "Olive"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".025"
+        },
+        {
+          "role": "Body",
+          "item": "Davy’s Bug Dub",
+          "variant": "Olive"
+        },
+        {
+          "role": "Back",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Peacock herl",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-eric-schmueckers-damsel-bugger/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Black tungsten bead is optional."
+    ]
+  },
+  {
+    "id": "fg-streamers-lead-eye-pine-squirrel",
+    "name": "Lead Eye Pine Squirrel",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-lead-eye-pine-squirrel/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-12",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3769",
+          "variant": "6-12"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Pine squirrel strip",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Presentation eyes",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Pine squirrel strip",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-lead-eye-pine-squirrel/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-streamers-circus-peanut",
+    "name": "Circus Peanut",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-russ-maddin-circus-peanut/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-4",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "Two hooks, 3XL · 2-4"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": ""
+        },
+        {
+          "role": "Connection",
+          "item": "Mono",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Eyes",
+          "item": "Heavy eyes",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Crystal chenille",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Sili-Legs",
+          "variant": "Body color"
+        },
+        {
+          "role": "Hackle",
+          "item": "Schlappen",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-russ-maddin-circus-peanut/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Russ Maddin design. The list labels mono as a weed guard but the steps use it to join the hooks."
+    ]
+  },
+  {
+    "id": "fg-streamers-ta-rainbow-trout",
+    "name": "T&A Rainbow Trout",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-ta-rainbow/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Marabou",
+          "variant": ""
+        },
+        {
+          "role": "Connection",
+          "item": "Hard Mason mono",
+          "variant": ""
+        },
+        {
+          "role": "Spacer",
+          "item": "Beads",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-ta-rainbow/",
+          "supports": "Written steps identify the listed components."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Gallery link returned a 404. The matching Kelly Galloup streamer page describes the joint but lacks a complete written list. Compare Mini Bangtail T&A separately."
+    ]
+  },
+  {
+    "id": "fg-streamers-two-banger-series-smolt",
+    "name": "“Two” Banger Series – Smolt",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-articulated-smolt/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2/0",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 811S",
+          "variant": "2/0"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Attractor",
+          "item": "Killer Caddis bead",
+          "variant": "Scarlet, medium or large"
+        },
+        {
+          "role": "Weight",
+          "item": "Eyes or cone",
+          "variant": ""
+        },
+        {
+          "role": "Connection",
+          "item": "Hard Mason mono",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Body",
+          "item": "Select marabou",
+          "variant": "Two plumes"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-articulated-smolt/",
+          "supports": "Materials panel and tying text support the recorded details. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked as Articulated Smolt. The panel mostly covers hardware. Check the dressing and alternative TMC 8089 bass hook."
+    ]
+  },
+  {
+    "id": "fg-streamers-shad-daddy",
+    "name": "Shad Daddy",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-tom-rogers-suspending-floating-shad/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263 or TMC 777SP",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, white"
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": "White"
+        },
+        {
+          "role": "Gill",
+          "item": "UTC",
+          "variant": "70, red"
+        },
+        {
+          "role": "Body",
+          "item": "Marabou",
+          "variant": "White"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-tom-rogers-suspending-floating-shad/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The linked title is Tom Rogers Suspending Floating Shad. Confirm the suspension mechanism and gallery alias."
+    ]
+  },
+  {
+    "id": "fg-streamers-hunts-high-water-sculpin-stream-line",
+    "name": "Hunt’s High Water Sculpin – Stream Line",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-hunts-white-river-high-water-sculpin/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "14-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "14-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Eyes",
+          "item": "Metz Eyes",
+          "variant": ""
+        },
+        {
+          "role": "Tail support",
+          "item": "Foam",
+          "variant": "2 mm"
+        },
+        {
+          "role": "Tail",
+          "item": "Hareline barred rabbit",
+          "variant": "Olive"
+        },
+        {
+          "role": "Body",
+          "item": "Select marabou",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Bucktail",
+          "variant": ""
+        },
+        {
+          "role": "Fins",
+          "item": "Hareline barred marabou",
+          "variant": ""
+        },
+        {
+          "role": "Head",
+          "item": "Wool",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-hunts-white-river-high-water-sculpin/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Verify the unusually small 2457 hook range. The source also suggests 30 lb hard mono in place of foam."
+    ]
+  },
+  {
+    "id": "fg-streamers-the-dw",
+    "name": "The “DW”",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-michael-kyles-dw/",
+    "recipe": null,
+    "researchNotes": [
+      "The same pearl Flashabou and small bead block appears on unrelated flies. No reliable match to the DW photo sequence."
+    ]
+  },
+  {
+    "id": "fg-streamers-mojo-leech",
+    "name": "Mojo Leech",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-michael-kyles-mojo-leech/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-12",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Diachi 1720 or TMC 5263",
+          "variant": "6-12"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Bead",
+          "item": "Bead",
+          "variant": "Nickel, match hook"
+        },
+        {
+          "role": "Body",
+          "item": "BCO Mo-hair Leech dubbing",
+          "variant": "Custom blend"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-michael-kyles-mojo-leech/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Hook brand printed as Diachi. Check Daiichi spelling. Lead is specified in the steps."
+    ]
+  },
+  {
+    "id": "fg-streamers-night-hawk-b52",
+    "name": "Night Hawk- B52",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-jeremy-hunts-night-hawk-b-52/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Tail",
+          "item": "Rabbit",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Rabbit",
+          "variant": ""
+        },
+        {
+          "role": "Collar",
+          "item": "Schlappen",
+          "variant": "Black"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": "12–18 turns"
+        },
+        {
+          "role": "Body",
+          "item": "Hackle Flash",
+          "variant": ""
+        }
+      ],
+      "steps": [
+        "Weight the middle of the shank with lead wire.",
+        "Anchor the rabbit at the rear.",
+        "Wind Hackle Flash forward.",
+        "Pull the rabbit over the body and bind it down.",
+        "Wind a black schlappen collar.",
+        "Whip finish."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-jeremy-hunts-night-hawk-b-52/",
+          "supports": "Materials panel and tying text support the recorded details. The steps supplement the material panel. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The steps add lead wire and Hackle Flash. Hook size and precise dressing remain unresolved."
+    ]
+  },
+  {
+    "id": "fg-streamers-booby-fly",
+    "name": "Booby Fly",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-booby-fly/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Chenille",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Foam",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-booby-fly/",
+          "supports": "Written steps identify the listed components."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The bead and Flashabou block conflicts with the written foam-eye sequence. Details taken from the steps only."
+    ]
+  },
+  {
+    "id": "fg-streamers-peanut-envy",
+    "name": "Peanut Envy",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-peanut-envy/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-4",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "Two hooks, 3XL · 2-4"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Cone",
+          "item": "Tungsten",
+          "variant": "Large"
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": ""
+        },
+        {
+          "role": "Bead",
+          "item": "Killer Caddis bead",
+          "variant": "Red"
+        },
+        {
+          "role": "Connection",
+          "item": "Hard Mason mono",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Hackle",
+          "item": "Schlappen",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Sili-Legs",
+          "variant": "Body color"
+        },
+        {
+          "role": "Body",
+          "item": "Prism dubbing",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-peanut-envy/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Exact Kelly Galloup catalog name. Compare the articulation and color before creating another record."
+    ]
+  },
+  {
+    "id": "fg-streamers-bottoms-up",
+    "name": "Bottom’s Up",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-bottoms-up/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "2-4",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "Two hooks, 3XL · 2-4"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Eyes",
+          "item": "Painted dumbbell eyes",
+          "variant": "Large"
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": "Red"
+        },
+        {
+          "role": "Bead",
+          "item": "Killer Caddis bead",
+          "variant": "Red"
+        },
+        {
+          "role": "Hackle",
+          "item": "Schlappen",
+          "variant": ""
+        },
+        {
+          "role": "Connection",
+          "item": "Hard Mason mono",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Front body",
+          "item": "Ice chenille",
+          "variant": "Large"
+        },
+        {
+          "role": "Legs",
+          "item": "Barred Sili-Legs",
+          "variant": "Clear pearl"
+        },
+        {
+          "role": "Rear body",
+          "item": "Rainy’s Pee Wee Pops",
+          "variant": "Body color"
+        },
+        {
+          "role": "Head finish",
+          "item": "Epoxy or gloss coat",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-bottoms-up/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "UTC 140 and large tinsel chenille are listed alternatives."
+    ]
+  },
+  {
+    "id": "fg-streamers-murdich-minnow-rainbow",
+    "name": "Murdich Minnow – Rainbow",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-magnum-murdich-minnow/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Tail",
+          "item": "Bucktail",
+          "variant": "Twice shank length"
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": "8–10 strands"
+        },
+        {
+          "role": "Body",
+          "item": "E.P. fiber",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-magnum-murdich-minnow/",
+          "supports": "Written steps identify the listed components."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The linked Magnum Murdich tutorial has a conflicting small-bead list. Steps support only selected materials. Verify the Rainbow finish."
+    ]
+  },
+  {
+    "id": "fg-streamers-stacked-blonde",
+    "name": "Stacked Blonde",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-stacked-blonde/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "4 to 8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Mustad 79666",
+          "variant": "Keel · 4 to 8"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, white"
+        },
+        {
+          "role": "Tail",
+          "item": "Krystal Flash",
+          "variant": "Silver"
+        },
+        {
+          "role": "Body",
+          "item": "Select marabou",
+          "variant": "Two white feathers, four bunches"
+        },
+        {
+          "role": "Head",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Stick-on eyes",
+          "variant": "3/32–1/8"
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": "5-minute"
+        },
+        {
+          "role": "Wing",
+          "item": "Bucktail",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-kelly-galloups-stacked-blonde/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Exact Kelly Galloup catalog name. The steps also use bucktail. The source describes the keel hook as discontinued."
+    ]
+  },
+  {
+    "id": "fg-streamers-flash-fly-streamer-trailer",
+    "name": "Flash Fly Streamer – Trailer",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-flashy-fly-streamer-trailer/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 777SP",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "170, olive"
+        },
+        {
+          "role": "Tail",
+          "item": "Grizzly marabou",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "UV Polar Chenille",
+          "variant": "Olive copper"
+        },
+        {
+          "role": "Wing",
+          "item": "Flashabou",
+          "variant": "Rainbow and ocean green"
+        },
+        {
+          "role": "Thorax",
+          "item": "Beaver",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-flashy-fly-streamer-trailer/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The page says Flashy Fly. A wire segment in the steps does not match the material panel. Verify UTC 170."
+    ]
+  },
+  {
+    "id": "fg-streamers-taylors-articulated-wooly-worm",
+    "name": "Taylor’s Articulated Wooly Worm",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-taylors-articulated-wooly-worm/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "Size 8, front fly; Size 6 back fly",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "8 front, 6 rear"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, fluorescent chartreuse"
+        },
+        {
+          "role": "Body",
+          "item": "Holo tinsel",
+          "variant": "Medium green"
+        },
+        {
+          "role": "Hackle",
+          "item": "Saddle hackle",
+          "variant": "Olive"
+        },
+        {
+          "role": "Connection",
+          "item": "Wire",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-taylors-articulated-wooly-worm/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  }
+]

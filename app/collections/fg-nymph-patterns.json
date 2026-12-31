@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "fg-nymph-patterns-primerose-pearl",
+    "name": "Primerose & Pearl",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-primrose-pearl/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "14-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "14-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": "6/0, off-white"
+        },
+        {
+          "role": "Body",
+          "item": "Flashabou",
+          "variant": "Pearl, two strands"
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "BR, copper or gold"
+        },
+        {
+          "role": "Head",
+          "item": "Tungsten bead",
+          "variant": "3/32 for 14, 5/64 for 16 and 18"
+        }
+      ],
+      "steps": [
+        "Seat the bead.",
+        "Start the thread behind it.",
+        "Anchor the wire and two pearl strands.",
+        "Bind them down to the bend.",
+        "Wind the pearl strands to the bead.",
+        "Rib evenly with wire.",
+        "Whip finish."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-primrose-pearl/",
+          "supports": "Materials panel and tying text support the recorded details. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Gallery says Primerose. Tutorial says Primrose. The thread brand is printed as UTC Danvill and needs confirmation."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-zebra-midge",
+    "name": "Zebra Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-zebra-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "14, 16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457, TMC 2499SPBL or TMC 2488H",
+          "variant": "14, 16"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "Brassie, copper, silver or gold"
+        },
+        {
+          "role": "Head",
+          "item": "Tungsten bead",
+          "variant": "3/32 for 14, 5/64 for 16"
+        }
+      ],
+      "steps": [
+        "Seat the bead and build a small thread taper behind it.",
+        "Bind the wire down to the bend.",
+        "Return the thread to the bead in smooth turns.",
+        "Wind the wire forward with even spacing.",
+        "Secure and remove the excess wire.",
+        "Cement the finishing wraps."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-zebra-midge/",
+          "supports": "Published dressing lists the materials for this version. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Hook sizes inferred from the explicit bead-to-hook chart. Compare Mercury Zebra Midge separately."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-serendipity",
+    "name": "Serendipity",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-serendipity/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#14-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "#14-20"
+        },
+        {
+          "role": "Thread",
+          "item": "UNI-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Z-Lon",
+          "variant": "Black, twisted"
+        },
+        {
+          "role": "Thorax",
+          "item": "Deer hair",
+          "variant": "White or natural, trimmed short"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-serendipity/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-vrib-midge",
+    "name": "V-Rib Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-v-rib-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, body color"
+        },
+        {
+          "role": "Head",
+          "item": "Tungsten bead",
+          "variant": "3/32 or 5/64"
+        },
+        {
+          "role": "Body",
+          "item": "UTC V-Rib",
+          "variant": "Spool"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-v-rib-midge/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-rs2",
+    "name": "RS2",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rs2/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#14- 20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Standard nymph hook or 200 R",
+          "variant": "#14- 20"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, olive"
+        },
+        {
+          "role": "Tail",
+          "item": "Hackle fibers",
+          "variant": "Dun, 8–12 fibers"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "CDC",
+          "variant": "White or gray"
+        },
+        {
+          "role": "Thorax",
+          "item": "Antron",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rs2/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Compare Sparkle Wing RS2 separately."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-wd-prism-40",
+    "name": "WD “Prism” 40",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-wd40/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "16-24",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2487",
+          "variant": "16-24"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, brown"
+        },
+        {
+          "role": "Wingcase",
+          "item": "Mallard flank or partridge",
+          "variant": ""
+        },
+        {
+          "role": "Thorax",
+          "item": "Prism dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Mallard flank or partridge",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-wd40/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Tutorial title WD40. Prism dubbing confirms the gallery variant."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-pure-midge-larvea",
+    "name": "Pure Midge Larvea",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-brian-chans-pure-midge-larvea/",
+    "recipe": null,
+    "researchNotes": [
+      "Brian Chan photo sequence. No written materials verified. Also search Pure Midge Larvae."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-the-chromie",
+    "name": "The Chromie",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-chromie/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2457",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Flat tinsel",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "Copper wire",
+          "variant": "Red, BR"
+        },
+        {
+          "role": "Gills",
+          "item": "Antron yarn",
+          "variant": "White"
+        },
+        {
+          "role": "Thorax",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": "Black"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-chromie/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The list repeats wire for body and rib. The steps specify flat tinsel, so the body needs review."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-green-chironomid",
+    "name": "Green Chironomid",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-green-chironomid/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2457",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, olive"
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "Copper wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Gills",
+          "item": "Antron yarn",
+          "variant": "White"
+        },
+        {
+          "role": "Thorax",
+          "item": "Peacock herl",
+          "variant": ""
+        }
+      ],
+      "steps": [
+        "Secure white Antron at the eye.",
+        "Fit the bead with the small opening toward the bend.",
+        "Restart the thread behind the bead.",
+        "Bind the copper wire back to the bend.",
+        "Return the thread forward and rib the body evenly.",
+        "Wind peacock herl for the thorax.",
+        "Whip finish."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-green-chironomid/",
+          "supports": "Published dressing lists the materials for this version. Written instructions support the sequence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-maroon-chironomid",
+    "name": "Maroon Chironomid",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-maroon-chironomid/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2457",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Thread",
+          "variant": "6/0, maroon"
+        },
+        {
+          "role": "Wingcase",
+          "item": "Pheasant tail",
+          "variant": "Four strands"
+        },
+        {
+          "role": "Rib",
+          "item": "Silver wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Body",
+          "item": "Stretch tubing",
+          "variant": "Medium, wine"
+        },
+        {
+          "role": "Thorax",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Thorax",
+          "item": "Ostrich herl",
+          "variant": "White or cream"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-maroon-chironomid/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-rusty-midge",
+    "name": "Rusty Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rusty-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "18-12",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2499SPBL",
+          "variant": "18-12"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "Rust brown"
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": "Black, 3/32 for 14 or 5/64 for 16"
+        },
+        {
+          "role": "Rib",
+          "item": "Wire",
+          "variant": "Black, BR"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rusty-midge/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Hook range printed in descending order."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-disco-midge",
+    "name": "Disco Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-disco-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "16-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 200R",
+          "variant": "16-20"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, red"
+        },
+        {
+          "role": "Head",
+          "item": "Strung peacock herl",
+          "variant": "Bright green"
+        },
+        {
+          "role": "Abdomen",
+          "item": "Accent Flash",
+          "variant": "Red"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-disco-midge/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-red-ass",
+    "name": "Red Ass",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-red-ass-soft-hackle/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "16-14",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Nymph hook",
+          "variant": "Sproat bend · 16-14"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, red"
+        },
+        {
+          "role": "Body",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Hackle",
+          "item": "Partridge",
+          "variant": ""
+        },
+        {
+          "role": "Bead",
+          "item": "Killer Caddis bead",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-red-ass-soft-hackle/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-sparrow",
+    "name": "Sparrow",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-sparrow/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "12-14",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 3769",
+          "variant": "12-14"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Ringneck pheasant filoplume",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Antron dubbing",
+          "variant": "Matching color"
+        },
+        {
+          "role": "Hackle",
+          "item": "Pheasant rump",
+          "variant": "Body color"
+        },
+        {
+          "role": "Head",
+          "item": "Ringneck pheasant filoplume",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-sparrow/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "A wire rib instruction is inconsistent with the material panel. Verify before using."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-drowning-midge",
+    "name": "Drowning Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": null,
+    "recipe": null,
+    "researchNotes": [
+      "The gallery routes Drowning Midge to the Damsel Nymph page. No matching tutorial verified."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-ray-charles",
+    "name": "Ray Charles",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-ray-charles/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "14-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 3769",
+          "variant": "14-20"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, red"
+        },
+        {
+          "role": "Body",
+          "item": "Ostrich herl",
+          "variant": ""
+        },
+        {
+          "role": "Shellback",
+          "item": "Mirage sheet",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-ray-charles/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-soft-hackle",
+    "name": "Soft Hackle",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-soft-hackle/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "16-22",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3761",
+          "variant": "16-22"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, olive"
+        },
+        {
+          "role": "Thorax",
+          "item": "Sow-scud dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Collar",
+          "item": "Hungarian partridge",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-soft-hackle/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-gabes-micro-egg",
+    "name": "Gabe’s Micro Egg",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-micro-egg-pattern/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#14- 20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Standard nymph hook or 200 R",
+          "variant": "#14- 20"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, red"
+        },
+        {
+          "role": "Body",
+          "item": "McFly Foam",
+          "variant": "Early Girl"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-micro-egg-pattern/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-hunts-easy-egg",
+    "name": "Hunt’s Easy Egg",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-mcfly-foam-easy-egg/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Body",
+          "item": "McFly Foam",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-mcfly-foam-easy-egg/",
+          "supports": "Title identifies the foam material."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The linked title identifies McFly Foam. Photo sequence does not establish the full recipe."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-y2k",
+    "name": "Y2K",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-y2k/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#12,14",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2499 SP",
+          "variant": "#12,14"
+        },
+        {
+          "role": "Thread",
+          "item": "GSP",
+          "variant": "50, white or yellow"
+        },
+        {
+          "role": "Body",
+          "item": "Glo Yarn",
+          "variant": "Fluorescent yellow and fluorescent orange"
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": "Gold"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-y2k/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-sjw",
+    "name": "SJW",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-san-juan-worm-red/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3769",
+          "variant": "10-8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Standard chenille",
+          "variant": "Red"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-san-juan-worm-red/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "SJW expands to San Juan Worm. Gallery links to red."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-glass-midge",
+    "name": "Glass Midge",
+    "collection": "Flys and Guides",
+    "category": "Midge",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-glass-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 200R",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Stretch tubing",
+          "variant": "Large"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-glass-midge/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-hunts-perfect-scud",
+    "name": "Hunt’s Perfect Scud",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-thinskin-perfect-scud/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "14-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "14-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, tan"
+        },
+        {
+          "role": "Body",
+          "item": "Antron dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Back",
+          "item": "Thin Skin",
+          "variant": "Gray-brown"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".15"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-thinskin-perfect-scud/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Source prints .15 for wire. Confirm diameter before use."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-ostrich-herl-scud",
+    "name": "Ostrich Herl Scud",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-ostrich-herl-scud/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "14-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457",
+          "variant": "14-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Ostrich herl",
+          "variant": "One strand"
+        },
+        {
+          "role": "Head",
+          "item": "Thread",
+          "variant": "Red"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-ostrich-herl-scud/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-plain-ole-dubbed-scuds",
+    "name": "Plain Ole’ “Dubbed” Scud’s",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-dubbed-body-scuds/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457, 2487, 2488 or 2499",
+          "variant": "12-20"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Sow-scud dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".010, .015 or .020 to suit shank"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-dubbed-body-scuds/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Gallery label retained. Check for overlap with UV Scud and other scuds before merging."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-beadhead-scud",
+    "name": "Beadhead Scud",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-white-river-arkansas-beadhead/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "8, 10, 12, 14, 16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2457 or 2488H",
+          "variant": "8, 10, 12, 14, 16"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "Rusty dun or tan, 6/0 for #8–14 or 8/0 for #16"
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": "Gold or copper, 7/64 for #12"
+        },
+        {
+          "role": "Body",
+          "item": "Wapsi Rabbit Dubbing",
+          "variant": "Natural"
+        },
+        {
+          "role": "Rib",
+          "item": "Flashabou 10% Thinner",
+          "variant": "Micro, pearl"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-white-river-arkansas-beadhead/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked title White River Arkansas Beadhead. Compare with Dale Fulton’s Arkansas Beadhead. Their listed materials differ."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-eric-schmueckers-pheasant-tail",
+    "name": "Eric Schmuecker’s Pheasant Tail",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-eric-schmueckers-pheasant-tail-nymph/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 3769",
+          "variant": "12-16"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Thorax",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "Wire",
+          "variant": "Chartreuse, BR"
+        },
+        {
+          "role": "Legs",
+          "item": "Pheasant tail tips",
+          "variant": "Dyed green"
+        },
+        {
+          "role": "Wingcase",
+          "item": "Pheasant tail",
+          "variant": "Golden yellow"
+        },
+        {
+          "role": "Abdomen",
+          "item": "Pheasant tail",
+          "variant": ""
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".020"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-eric-schmueckers-pheasant-tail-nymph/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-beadhead-pheasant-tail",
+    "name": "Beadhead Pheasant Tail",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-pheasant-tail/",
+    "recipe": null,
+    "researchNotes": [
+      "Photo sequence titled Pheasant Tail. Verify bead and variant before using another pheasant tail recipe."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-beadhead-hares-ear",
+    "name": "Beadhead Hare’s Ear",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-gold-ribbed-hares-ear/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#12-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3761",
+          "variant": "#12-16"
+        },
+        {
+          "role": "Thread",
+          "item": "UNI-Thread",
+          "variant": "6/0, tan"
+        },
+        {
+          "role": "Bead",
+          "item": "Tungsten bead",
+          "variant": "Gold, 3/32 or 5/64"
+        },
+        {
+          "role": "Rib",
+          "item": "Oval tinsel",
+          "variant": "Fine, gold"
+        },
+        {
+          "role": "Abdomen",
+          "item": "Hare’s ear dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Wingcase",
+          "item": "Pheasant",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Hare’s mask",
+          "variant": ""
+        },
+        {
+          "role": "Thorax",
+          "item": "Hare’s ear dubbing",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-gold-ribbed-hares-ear/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked as Gold Ribbed Hares Ear. The list gives alternative wingcases including turkey quill, Flashabou and diamond braid."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-the-usual",
+    "name": "The Usual",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-usual/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 101",
+          "variant": "12-16"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, red"
+        },
+        {
+          "role": "Body",
+          "item": "Snowshoe rabbit",
+          "variant": "Natural"
+        },
+        {
+          "role": "Tail",
+          "item": "Snowshoe rabbit",
+          "variant": "Natural"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-the-usual/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-nymph-patterns-damsel-nymph",
+    "name": "Damsel Nymph",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-shane-stalcups-damsel-nymph/",
+    "recipe": null,
+    "researchNotes": [
+      "Shane Stalcup page repeats the RS2 materials. The photo sequence has no matching written list. Drowning Midge also links here."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-copper-john",
+    "name": "Copper John",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-john-barrs-copper-john/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 5262",
+          "variant": "10-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Ultra Thread",
+          "variant": "70 denier, black"
+        },
+        {
+          "role": "Bead",
+          "item": "Cyclops or tungsten bead",
+          "variant": "Gold"
+        },
+        {
+          "role": "Tail",
+          "item": "Goose biots",
+          "variant": "Brown"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".015"
+        },
+        {
+          "role": "Abdomen",
+          "item": "Ultra Wire",
+          "variant": "Copper"
+        },
+        {
+          "role": "Wingcase",
+          "item": "Thin Skin",
+          "variant": "Olive"
+        },
+        {
+          "role": "Wingcase",
+          "item": "Flashabou",
+          "variant": "Pearl"
+        },
+        {
+          "role": "Coating",
+          "item": "Epoxy",
+          "variant": ""
+        },
+        {
+          "role": "Thorax",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Hen neck",
+          "variant": "Mottled brown"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-john-barrs-copper-john/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "John Barr pattern. Compare Copper John Skwala separately."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-sac-fry",
+    "name": "Sac Fry",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-mike-mercers-sac-fry/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "12",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 2457",
+          "variant": "12"
+        },
+        {
+          "role": "Thread",
+          "item": "Monocord",
+          "variant": "3/0, white"
+        },
+        {
+          "role": "Eyes",
+          "item": "3D stick-on eyes",
+          "variant": "Silver prismatic"
+        },
+        {
+          "role": "Sac",
+          "item": "Glo Yarn",
+          "variant": ""
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": "5-minute"
+        },
+        {
+          "role": "Body",
+          "item": "Ultra Lace or stretch tubing",
+          "variant": "Tan or clear"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-mike-mercers-sac-fry/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "A bead and Flashabou passage conflicts with the sac fry list. Verify the sequence. UTC 140 is a listed thread alternative."
+    ]
+  },
+  {
+    "id": "fg-nymph-patterns-rubber-leg-stone",
+    "name": "Rubber Leg Stone",
+    "collection": "Flys and Guides",
+    "category": "Nymph",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rubber-leg-stone/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-14",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 5262",
+          "variant": "6-14"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Legs",
+          "item": "Metz Superfloss Legs or Spanflex",
+          "variant": ""
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".015–.025"
+        },
+        {
+          "role": "Body",
+          "item": "Variegated chenille",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-nymph-patterns/how-to-tie-rubber-leg-stone/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Compare Pat’s Rubber Leg Stone Variation."
+    ]
+  }
+]

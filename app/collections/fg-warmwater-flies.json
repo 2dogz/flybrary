@@ -1,0 +1,832 @@
+[
+  {
+    "id": "fg-warmwater-flies-snoeshow-rabbit-hair-mouse",
+    "name": "Snoeshow Rabbit “Hair’ Mouse",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-snowshoe-rabbit-hair-mouse/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2/0-1",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco Special Use bass hook",
+          "variant": "2/0-1"
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": ""
+        },
+        {
+          "role": "Whiskers",
+          "item": "Moose mane",
+          "variant": ""
+        },
+        {
+          "role": "Ears",
+          "item": "Shammy",
+          "variant": "Painted brown"
+        },
+        {
+          "role": "Body",
+          "item": "Snowshoe rabbit",
+          "variant": "Natural"
+        },
+        {
+          "role": "Underbody",
+          "item": "Closed-cell foam",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Shammy",
+          "variant": "Painted brown"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-snowshoe-rabbit-hair-mouse/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Tutorial spelling Snowshoe Rabbit Hair Mouse. The instructions add foam and thread. Confirm the full dressing."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-eric-schmueckers-no-thread-pond-frog",
+    "name": "Eric Schmuecker’s “No Thread” Pond frog",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-foam-frog/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 8089",
+          "variant": "10"
+        },
+        {
+          "role": "Rattle",
+          "item": "Rattle",
+          "variant": "Micro"
+        },
+        {
+          "role": "Marker",
+          "item": "Prismacolor",
+          "variant": "Green, red, black and yellow"
+        },
+        {
+          "role": "Glue",
+          "item": "Zap-A-Gap",
+          "variant": ""
+        },
+        {
+          "role": "Eyes",
+          "item": "Doll eyes",
+          "variant": "4 mm"
+        },
+        {
+          "role": "Body",
+          "item": "Foam bug body",
+          "variant": "4 mm"
+        },
+        {
+          "role": "Legs",
+          "item": "Foam ant body",
+          "variant": "8 mm"
+        },
+        {
+          "role": "Legs",
+          "item": "Round rubber",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-foam-frog/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked as Eric Schmuecker’s Foam Frog. The source explicitly omits thread."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-hunts-hybrid-crayfish-crawdad",
+    "name": "Hunt’s “Hybrid” Crayfish / Crawdad",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-hunts-hybrid-crayfish-crawdad/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "4,6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Di-Riki 700b",
+          "variant": "4,6"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Swiss straw",
+          "variant": ""
+        },
+        {
+          "role": "Claws",
+          "item": "Wapsi barred squirrel",
+          "variant": ""
+        },
+        {
+          "role": "Rib",
+          "item": "UTC Wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Antennae",
+          "item": "UTC Wire",
+          "variant": "BR, copper or gold"
+        },
+        {
+          "role": "Body",
+          "item": "Dave Whitlock SLF",
+          "variant": "Crayfish blends"
+        },
+        {
+          "role": "Shellback",
+          "item": "Swiss straw",
+          "variant": ""
+        },
+        {
+          "role": "Mandibles",
+          "item": "Spanflex SX4",
+          "variant": "Body color"
+        },
+        {
+          "role": "Legs",
+          "item": "Grizzly hen saddle",
+          "variant": ""
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-hunts-hybrid-crayfish-crawdad/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-eric-schmueckers-wee-craw",
+    "name": "Eric Schmuecker’s Wee Craw",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-wee-craw/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6, 8, 10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2312",
+          "variant": "6, 8, 10"
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": ""
+        },
+        {
+          "role": "Antennae",
+          "item": "Spanflex SX3",
+          "variant": "Two each in orange, brown, black, ginger and red"
+        },
+        {
+          "role": "Body",
+          "item": "Crawdub",
+          "variant": "Shellfish, orange and brick"
+        },
+        {
+          "role": "Hackle",
+          "item": "Indian hen saddle",
+          "variant": "Burnt orange"
+        },
+        {
+          "role": "Action",
+          "item": "Propellers",
+          "variant": "Extra small, gold"
+        },
+        {
+          "role": "Flash",
+          "item": "Krystal Flash",
+          "variant": "Orange"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".025"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-wee-craw/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The steps add tying thread. Copper cones are an alternative to lead wire."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-wildcat-streamer",
+    "name": "Wildcat Streamer",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-wildcat-streamer/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Sproat-bend bass hook or down-eye streamer hook",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Rabbit strips",
+          "variant": "Yellow with orange tail tip"
+        },
+        {
+          "role": "Eyes",
+          "item": "Weighted lead eyes",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-streamers/how-to-tie-wildcat-streamer/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-swimming-sheep-shad",
+    "name": "Swimming Sheep Shad",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-dave-whitlocks-swimming-sheep-shad-series/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 9394 NP",
+          "variant": "Bent"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, white"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-ons",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Midge Flash",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Wing-N-Flash",
+          "variant": ""
+        },
+        {
+          "role": "Rattle",
+          "item": "Rattle",
+          "variant": "Mini"
+        },
+        {
+          "role": "Cheeks",
+          "item": "Mallard drake belly",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Ultra Wing",
+          "variant": ""
+        },
+        {
+          "role": "Gill",
+          "item": "SLF dubbing",
+          "variant": "Minnow gill"
+        },
+        {
+          "role": "Lateral line",
+          "item": "Saddle hackle",
+          "variant": "Dun"
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-dave-whitlocks-swimming-sheep-shad-series/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-eric-schmueckers-wool-frog",
+    "name": "Eric Schmueckers Wool Frog",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-wool-frog/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Mustad Signature R50 or Mustad 3366",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, brown"
+        },
+        {
+          "role": "Eyes",
+          "item": "Painted lead eyes",
+          "variant": "Large"
+        },
+        {
+          "role": "Legs",
+          "item": "Pine squirrel",
+          "variant": ""
+        },
+        {
+          "role": "Adhesive",
+          "item": "Zap-A-Gap",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Wool",
+          "variant": "Cream and olive"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-wool-frog/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-clousers-minnow",
+    "name": "Clousers Minnow",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-bob-clousers-minnow/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "2-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Mustad 34007",
+          "variant": "2-6"
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": "6/0, off-white"
+        },
+        {
+          "role": "Eyes",
+          "item": "Weighted barbell eyes",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Krystal Flash",
+          "variant": "Match bucktail"
+        },
+        {
+          "role": "Wing",
+          "item": "Bucktail",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Danville",
+          "variant": "210, white"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-bob-clousers-minnow/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Also search Clouser Minnow. The page mixes Danville 210 and UTC Danvill 6/0. Confirm the thread."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-lefty-classic-popper",
+    "name": "Lefty \"Classic\" Popper",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-leftys-kreh-classic-smallmouth-popper/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Pencil popper hook",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Thread",
+          "variant": "6/0, off-white"
+        },
+        {
+          "role": "Body",
+          "item": "Preformed Styrofoam head",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Squirrel tail",
+          "variant": "Gray or natural"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-leftys-kreh-classic-smallmouth-popper/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Lefty Kreh smallmouth version. Confirm the original head molding and ambiguous thread brand."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-ep-bluegill",
+    "name": "E.P. Bluegill",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-enrico-pluglisi-peanut-butter-fly-bluegill/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "3/0",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Saltwater hook",
+          "variant": "3/0"
+        },
+        {
+          "role": "Thread",
+          "item": "Monofilament",
+          "variant": ".006"
+        },
+        {
+          "role": "Gill",
+          "item": "SLF Hank",
+          "variant": "Crimson red"
+        },
+        {
+          "role": "Wing",
+          "item": "E-P Fiber",
+          "variant": "Olive body, yellow and orange belly"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat plastic stick-ons",
+          "variant": "Black"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-enrico-pluglisi-peanut-butter-fly-bluegill/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Bluegill version of the Peanut Butter Fly. Keep the shad version separate."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-ep-peanut-butter-baitfish",
+    "name": "E.P. “Peanut Butter” Baitfish",
+    "collection": "Flys and Guides",
+    "category": "Streamer",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-enrico-pluglisi-peanut-butter-fly-shad/",
+    "recipe": null,
+    "researchNotes": [
+      "Linked as Peanut Butter Fly Shad. Photo steps only. Do not reuse the Bluegill materials."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-perfect-popper-frog",
+    "name": "Perfect Popper Frog",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-perfect-popper-frog/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "1,2,4",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Pencil Popper Set PPR",
+          "variant": "1,2,4"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, body color"
+        },
+        {
+          "role": "Legs",
+          "item": "Round rubber",
+          "variant": "Medium"
+        },
+        {
+          "role": "Collar",
+          "item": "Grizzly hackle",
+          "variant": "Chartreuse"
+        },
+        {
+          "role": "Eyes",
+          "item": "Flat stick-ons",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Hard foam",
+          "variant": ""
+        },
+        {
+          "role": "Color",
+          "item": "Prismacolor markers",
+          "variant": ""
+        },
+        {
+          "role": "Finish",
+          "item": "Epoxy",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Marabou",
+          "variant": "Chartreuse"
+        },
+        {
+          "role": "Flash",
+          "item": "Krystal Flashabou",
+          "variant": "Pearl and chartreuse"
+        },
+        {
+          "role": "Tail",
+          "item": "Bass or saltwater rooster",
+          "variant": "Chartreuse"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-perfect-popper-frog/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-gulley-worm",
+    "name": "Gulley Worm",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-john-gulleys-worm/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "1/0,2/0,3/0",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Gamakatsu 65113",
+          "variant": "1/0,2/0,3/0"
+        },
+        {
+          "role": "Thread",
+          "item": "Monofilament",
+          "variant": ".006"
+        },
+        {
+          "role": "Eyes",
+          "item": "Painted lead eyes",
+          "variant": "Large"
+        },
+        {
+          "role": "Tail",
+          "item": "Foam",
+          "variant": "2 mm, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Ice Chenille",
+          "variant": "Three large strands"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-john-gulleys-worm/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-warmwater-flies-mackie-bug",
+    "name": "Mackie Bug",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-mackie-bug/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3769",
+          "variant": "10"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, fluorescent chartreuse"
+        },
+        {
+          "role": "Rib",
+          "item": "Copper wire",
+          "variant": "BR"
+        },
+        {
+          "role": "Thorax",
+          "item": "Super Bright Dubbing",
+          "variant": "Fluorescent chartreuse"
+        },
+        {
+          "role": "Abdomen",
+          "item": "Super Bright Dubbing",
+          "variant": "Black"
+        },
+        {
+          "role": "Weight",
+          "item": "Lead wire",
+          "variant": ".025"
+        },
+        {
+          "role": "Legs",
+          "item": "Sili-Legs",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-mackie-bug/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Ed and Bob Story design. The instructions specify lead wire and Sili-Legs."
+    ]
+  },
+  {
+    "id": "fg-warmwater-flies-pine-craw",
+    "name": "Pine craw",
+    "collection": "Flys and Guides",
+    "category": "Other",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-pine-craw/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 777SP",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "GSP",
+          "variant": "50, orange"
+        },
+        {
+          "role": "Body",
+          "item": "Pine squirrel",
+          "variant": ""
+        },
+        {
+          "role": "Claws",
+          "item": "Pine squirrel",
+          "variant": ""
+        },
+        {
+          "role": "Antennae",
+          "item": "Flashabou",
+          "variant": ""
+        },
+        {
+          "role": "Antennae",
+          "item": "Sili-Legs",
+          "variant": ""
+        },
+        {
+          "role": "Weight",
+          "item": "Lead eyes",
+          "variant": "Painted to match"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-warmwater-flies/how-to-tie-eric-schmueckers-pine-craw/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Instructions mention rabbit while the panel specifies pine squirrel. Verify the fur."
+    ]
+  }
+]

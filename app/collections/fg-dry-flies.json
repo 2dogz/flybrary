@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "fg-dry-flies-elk-hair-caddis-prism-body",
+    "name": "Elk Hair Caddis , Prism Body",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-elk-hair-caddis/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#12-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 101",
+          "variant": "#12-16"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "8/0, match elk hair"
+        },
+        {
+          "role": "Body",
+          "item": "Prism dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Hackle",
+          "item": "Rooster neck",
+          "variant": "Brown"
+        },
+        {
+          "role": "Wing",
+          "item": "Elk hair",
+          "variant": "Natural"
+        },
+        {
+          "role": "Rib",
+          "item": "Wire",
+          "variant": "Small"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-elk-hair-caddis/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Small wire is confirmed in the tying sequence."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-stimulator",
+    "name": "Stimulator",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-stimulator/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "4-10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 200R or 2303",
+          "variant": "4-10"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70, fluorescent orange"
+        },
+        {
+          "role": "Body",
+          "item": "Dubbing",
+          "variant": "Yellow"
+        },
+        {
+          "role": "Tail",
+          "item": "Elk hair",
+          "variant": "Light"
+        },
+        {
+          "role": "Lower hackle",
+          "item": "Hackle",
+          "variant": "Furnace brown"
+        },
+        {
+          "role": "Thorax",
+          "item": "Dubbing",
+          "variant": "Orange"
+        },
+        {
+          "role": "Upper hackle",
+          "item": "Hackle",
+          "variant": "Grizzly"
+        },
+        {
+          "role": "Wing",
+          "item": "Elk hair",
+          "variant": "Light"
+        },
+        {
+          "role": "Flash",
+          "item": "Krystal Flash",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-stimulator/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-crackleback",
+    "name": "Crackleback",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-crackleback/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Dai-riki 300, Daiichi 1170, Mustad 94840 or TMC 100",
+          "variant": "12-16"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "70"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Shellback",
+          "item": "Peacock herl",
+          "variant": "Four strands"
+        },
+        {
+          "role": "Hackle",
+          "item": "Metz",
+          "variant": "Brown or furnace, match hook"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-crackleback/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-griffiths-knat",
+    "name": "Griffith’s Knat",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-griffiths-knat-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "#16-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "100",
+          "variant": "#16-20"
+        },
+        {
+          "role": "Thread",
+          "item": "Tying thread",
+          "variant": "Black"
+        },
+        {
+          "role": "Body",
+          "item": "Peacock herl",
+          "variant": "Three strands"
+        },
+        {
+          "role": "Hackle",
+          "item": "Grizzly hackle",
+          "variant": "Palmered"
+        }
+      ],
+      "steps": [
+        "Start black thread near the eye.",
+        "Anchor the hackle butt with the shiny face down.",
+        "Bind three herls back to the bend.",
+        "Return the thread to the eye.",
+        "Twist and wind the herl forward.",
+        "Palmer the hackle closely over the body.",
+        "Trim the excess and clear the eye.",
+        "Whip finish and cement the head."
+      ],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-griffiths-knat-midge/",
+          "supports": "Published dressing lists the materials for this version. Written instructions support the sequence."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Also search Griffith’s Gnat. The page only gives model 100. Keep Hi-Vis Griffith’s Gnat separate."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-hunts-big-dry",
+    "name": "Hunt’s Big Dry",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-big-dry/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "# 4",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Standard dry fly hook",
+          "variant": "# 4"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "3/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Peacock herl",
+          "variant": "Four strands"
+        },
+        {
+          "role": "Wing",
+          "item": "Foam cylinder",
+          "variant": "1/8 inch"
+        },
+        {
+          "role": "Wing",
+          "item": "Calf tail",
+          "variant": ""
+        },
+        {
+          "role": "Flash",
+          "item": "Flashabou",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Round rubber",
+          "variant": "Medium, black"
+        },
+        {
+          "role": "Hackle",
+          "item": "Grizzly hackle",
+          "variant": "Two feathers"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-big-dry/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-big-ugly",
+    "name": "Big Ugly",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-taneycomo-big-ugly/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Mustad Signature R50",
+          "variant": "6-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Adhesive foam",
+          "variant": "2 mm"
+        },
+        {
+          "role": "Hackle",
+          "item": "Whiting",
+          "variant": "Grizzly"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-taneycomo-big-ugly/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-daves-hopper",
+    "name": "Dave’s Hopper",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-daves-hopper/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12,10,8 & 6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "12,10,8 & 6"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "3/0, tan or yellow"
+        },
+        {
+          "role": "Body",
+          "item": "Polypropylene yarn",
+          "variant": "Yellow"
+        },
+        {
+          "role": "Rib",
+          "item": "Neck hackle",
+          "variant": "Brown"
+        },
+        {
+          "role": "Cement",
+          "item": "Dave’s Flexament",
+          "variant": ""
+        },
+        {
+          "role": "Glue",
+          "item": "Zap-A-Gap",
+          "variant": ""
+        },
+        {
+          "role": "Fixative",
+          "item": "Tuff Film",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Deer hair",
+          "variant": "Dyed red"
+        },
+        {
+          "role": "Foundation",
+          "item": "Hard nylon",
+          "variant": "Match shank diameter"
+        },
+        {
+          "role": "Weed guard",
+          "item": "Mason hard nylon",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Wing",
+          "item": "Wing quill",
+          "variant": "Speckled brown"
+        },
+        {
+          "role": "Legs",
+          "item": "Golden or ringneck pheasant",
+          "variant": ""
+        },
+        {
+          "role": "Collar and head",
+          "item": "Deer hair",
+          "variant": "Pale yellow"
+        },
+        {
+          "role": "Underwing",
+          "item": "Deer hair",
+          "variant": "Pale yellow"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-daves-hopper/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Wapsi T-N-T legs are an alternative. Do not merge with Whit Hopper."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-whit-hopper",
+    "name": "Whit Hopper",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-whitlock-hopper/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12,10,8 & 6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "12,10,8 & 6"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "3/0, tan or yellow"
+        },
+        {
+          "role": "Body",
+          "item": "Deer hair",
+          "variant": "Coarse yellow"
+        },
+        {
+          "role": "Rib",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Underwing",
+          "item": "Deer hair",
+          "variant": "Pale yellow"
+        },
+        {
+          "role": "Wing",
+          "item": "Wing quill",
+          "variant": "Speckled brown"
+        },
+        {
+          "role": "Legs",
+          "item": "Golden or ringneck pheasant",
+          "variant": ""
+        },
+        {
+          "role": "Collar and head",
+          "item": "Deer hair",
+          "variant": "Pale yellow"
+        },
+        {
+          "role": "Foundation",
+          "item": "Hard nylon",
+          "variant": "Match shank diameter"
+        },
+        {
+          "role": "Weed guard",
+          "item": "Mason hard nylon",
+          "variant": "25 lb"
+        },
+        {
+          "role": "Cement",
+          "item": "Dave’s Flexament",
+          "variant": ""
+        },
+        {
+          "role": "Glue",
+          "item": "Zap-A-Gap",
+          "variant": ""
+        },
+        {
+          "role": "Fixative",
+          "item": "Tuff Film",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-whitlock-hopper/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked as Whitlock Hopper. Antennae optional. Deer hair body differs from Dave’s Hopper."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-chernobyl-ant",
+    "name": "Chernobyl Ant",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-ant/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "4-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Dry fly hook",
+          "variant": "2XL · 4-8"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, body color"
+        },
+        {
+          "role": "Legs",
+          "item": "Round rubber",
+          "variant": ""
+        },
+        {
+          "role": "Overbody",
+          "item": "Foam",
+          "variant": "Two pieces, 2 mm"
+        },
+        {
+          "role": "Indicator",
+          "item": "Foam",
+          "variant": "Red, 2 mm"
+        },
+        {
+          "role": "Underbody",
+          "item": "Krystal chenille",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-ant/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-chernobyl-club-sandwich-hopper",
+    "name": "Chernobyl “Club Sandwich” Hopper",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-hopper/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 300",
+          "variant": "10"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Razor foam",
+          "variant": ""
+        },
+        {
+          "role": "Adhesive",
+          "item": "Super 77",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Spirit River round rubber legs",
+          "variant": "Barred"
+        },
+        {
+          "role": "Post",
+          "item": "Hi-Vis",
+          "variant": "Green"
+        },
+        {
+          "role": "Rib",
+          "item": "Uni-Thread",
+          "variant": "Underbody color"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-hopper/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked title is Chernobyl Hopper. Verify Club Sandwich identity before combining with other Chernobyl patterns."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-adult-dragon-fly",
+    "name": "Adult Dragon Fly",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-adult-dragon-fly/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "10",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Mustad Signature R50",
+          "variant": "10"
+        },
+        {
+          "role": "Thread",
+          "item": "Monofilament",
+          "variant": ".006"
+        },
+        {
+          "role": "Body",
+          "item": "SLF Standard",
+          "variant": "Body color"
+        },
+        {
+          "role": "Tail",
+          "item": "Hareline Damsel Body",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Hareline Medallion Sheeting",
+          "variant": "Clear"
+        },
+        {
+          "role": "Eyes",
+          "item": "Eyes",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-adult-dragon-fly/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Hook row repeats and the steps mention eyes without a material specification."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-cdc-dun",
+    "name": "CDC Dun",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-oliver-edwards-cdc-dun/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "14-16",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 3769",
+          "variant": "14-16"
+        },
+        {
+          "role": "Thread",
+          "item": "Thread",
+          "variant": "14/0, light yellow"
+        },
+        {
+          "role": "Tail",
+          "item": "Coq de León or lemon duck",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "CDC",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "CDC",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "CDC",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-oliver-edwards-cdc-dun/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-tent-wing-sedge-caddis",
+    "name": "Tent Wing “Sedge” Caddis",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tent-wing-sedge-caddis/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "8/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Superfine dry fly dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Hair",
+          "item": "Deer hair",
+          "variant": "Superfine"
+        },
+        {
+          "role": "Wing",
+          "item": "Hen saddle",
+          "variant": "Natural, taped"
+        },
+        {
+          "role": "Backing",
+          "item": "Scotch tape",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tent-wing-sedge-caddis/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The hook field repeats the title. No reliable hook model or size."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-brooks-midge",
+    "name": "Brook’s “Midge”",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-brook-sprout-midge/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-20",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 2488",
+          "variant": "12-20"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Goose biot",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Hackle",
+          "variant": "Black, grade #1"
+        },
+        {
+          "role": "Post",
+          "item": "Cylinder foam",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-brook-sprout-midge/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Linked as Brook Sprout Midge. Kept under dry flies because the version uses a foam post."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-sparkle-dun",
+    "name": "Sparkle Dun",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-sparkle-dun/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Tiemco 100",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "8/0, body color"
+        },
+        {
+          "role": "Body",
+          "item": "Superfine dubbing",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Antron yarn",
+          "variant": ""
+        },
+        {
+          "role": "Wing",
+          "item": "Deer hair",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-sparkle-dun/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-mono-eye-ant",
+    "name": "Mono EYE Ant",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-mono-eye-ant/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 100",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Mono eyes",
+          "variant": ""
+        },
+        {
+          "role": "Dubbing",
+          "item": "Beaver or Superfine",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Neck hackle",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-mono-eye-ant/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-chernobyl-yellow-j",
+    "name": "Chernobyl “Yellow J”",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-yellow-j-hopper/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "6"
+        },
+        {
+          "role": "Thread",
+          "item": "Danville",
+          "variant": "210, black"
+        },
+        {
+          "role": "Body",
+          "item": "Foam",
+          "variant": "Black and yellow, 2 mm"
+        },
+        {
+          "role": "Underbody",
+          "item": "Peacock herl",
+          "variant": "3–4 strands"
+        },
+        {
+          "role": "Legs",
+          "item": "Sili-Legs",
+          "variant": ""
+        },
+        {
+          "role": "Wingcase",
+          "item": "Sheer Wing",
+          "variant": ""
+        },
+        {
+          "role": "Coating",
+          "item": "Flex-Seal",
+          "variant": ""
+        },
+        {
+          "role": "Indicator",
+          "item": "Sparkle Yarn or Para Post",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-chernobyl-yellow-j-hopper/",
+          "supports": "Published dressing lists the materials for this version. The steps supplement the material panel."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-pookie-hopper",
+    "name": "Pookie Hopper",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-pookie-hopper/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10-6",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 5263",
+          "variant": "10-6"
+        },
+        {
+          "role": "Thread",
+          "item": "UTC",
+          "variant": "140, body color"
+        },
+        {
+          "role": "Head",
+          "item": "Deer body hair",
+          "variant": "Natural"
+        },
+        {
+          "role": "Legs",
+          "item": "Spirit River barred Sili-Legs",
+          "variant": "Olive and black"
+        },
+        {
+          "role": "Body",
+          "item": "Foam",
+          "variant": "2 mm, chartreuse and olive green"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-pookie-hopper/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-tom-rogers-master-dry",
+    "name": "Tom Roger’s Master Dry",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tom-rogers-dry-fly-master/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": null,
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 8089 NP",
+          "variant": ""
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Thorax",
+          "item": "Badger",
+          "variant": "White and black"
+        },
+        {
+          "role": "Legs",
+          "item": "Peacock swords",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Peacock herl",
+          "variant": ""
+        },
+        {
+          "role": "Body",
+          "item": "Foam pipe insulation",
+          "variant": ""
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tom-rogers-dry-fly-master/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fg-dry-flies-tom-rogers-ant",
+    "name": "Tom Roger’s Ant",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tom-rogers-queen-ant/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "10-14",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 100",
+          "variant": "10-14"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, black"
+        },
+        {
+          "role": "Body",
+          "item": "Cylinder foam",
+          "variant": "¼ inch"
+        },
+        {
+          "role": "Wing",
+          "item": "Turkey biots",
+          "variant": "White"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-tom-rogers-queen-ant/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "The tutorial identifies the Queen Ant version."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-tom-rogers-norfork-crane-fly",
+    "name": "Tom Roger’s “NorforK” Crane Fly",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/tom-rogers-crane-fly-tutorial-ozark-dry-fly-pattern/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "12-18",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "TMC 100",
+          "variant": "12-18"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "8/0, yellow"
+        },
+        {
+          "role": "Hackle",
+          "item": "Whiting",
+          "variant": "Furnace"
+        },
+        {
+          "role": "Body",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Tail",
+          "item": "Watershed-treated mayfly tails",
+          "variant": "Pale yellow"
+        },
+        {
+          "role": "Head",
+          "item": "Uni-Thread",
+          "variant": "Rust brown"
+        },
+        {
+          "role": "Wing",
+          "item": "Deer hair",
+          "variant": "Fine, cream"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/tom-rogers-crane-fly-tutorial-ozark-dry-fly-pattern/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "White hackle wings are an alternative to deer hair."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-western-lady",
+    "name": "Western Lady",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-western-lady/",
+    "recipe": {
+      "status": "partial",
+      "hookSizes": "6-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Straight shank dry fly hook",
+          "variant": "2X heavy, 2XL · 6-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, brown"
+        },
+        {
+          "role": "Underbody",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Hareline Grizzly Rubber Legs",
+          "variant": "White or tan"
+        },
+        {
+          "role": "Underwing",
+          "item": "Deer hair",
+          "variant": "Fine"
+        },
+        {
+          "role": "Indicator",
+          "item": "Foam",
+          "variant": "Yellow, 2 mm"
+        },
+        {
+          "role": "Overbody",
+          "item": "Foam",
+          "variant": "Tan and brown, 2 mm"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-western-lady/",
+          "supports": "Materials panel and tying text support the recorded details."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Conflicting two- and three-piece foam lists. Tutorial uses 2 mm rather than the original 4 mm. Check against Fat Albert."
+    ]
+  },
+  {
+    "id": "fg-dry-flies-fat-albert",
+    "name": "Fat Albert",
+    "collection": "Flys and Guides",
+    "category": "Dry fly",
+    "galleryUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/",
+    "patternUrl": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-fat-albert/",
+    "recipe": {
+      "status": "verified",
+      "hookSizes": "6-8",
+      "materials": [
+        {
+          "role": "Hook",
+          "item": "Straight shank dry fly hook",
+          "variant": "2X heavy, 2XL · 6-8"
+        },
+        {
+          "role": "Thread",
+          "item": "Uni-Thread",
+          "variant": "6/0, contrasting"
+        },
+        {
+          "role": "Indicator",
+          "item": "Hi-Vis",
+          "variant": ""
+        },
+        {
+          "role": "Overbody",
+          "item": "Foam",
+          "variant": "Three pieces, 2 mm"
+        },
+        {
+          "role": "Underbody",
+          "item": "Thread",
+          "variant": ""
+        },
+        {
+          "role": "Legs",
+          "item": "Hareline Grizzly Rubber Legs",
+          "variant": "White or tan"
+        }
+      ],
+      "steps": [],
+      "sources": [
+        {
+          "url": "https://flysandguides.com/fly-tying/how-to-steps-dry-flies/how-to-tie-fat-albert/",
+          "supports": "Published dressing lists the materials for this version."
+        }
+      ]
+    },
+    "researchNotes": [
+      "Wing is optional. The source mentions Hareline Ice Fur and Flashabou."
+    ]
+  }
+]
