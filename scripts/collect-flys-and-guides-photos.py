@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print a Flybrary media index of original photos in the final numbered tutorial rows."""
+"""Print a Flybrary media index of photos in the last photographed tutorial steps."""
 
 import argparse
 import json
@@ -35,23 +35,24 @@ class TutorialRows(HTMLParser):
         super().__init__()
         self.stack = []
         self.rows = []
-        self.row = None
+        self.row_stack = []
         self.heading = None
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
         classes = (attrs.get("class") or "").split()
-        if "et_pb_row" in classes and self.row is None:
-            self.row = {"headings": [], "images": []}
-            self.rows.append(self.row)
+        if "et_pb_row" in classes:
+            row = {"headings": [], "images": []}
+            self.rows.append(row)
+            self.row_stack.append(row)
             self.stack.append((tag, "row"))
-        elif tag in {"h1", "h2", "h3", "h4", "h5", "h6"} and self.row is not None:
+        elif tag in {"h1", "h2", "h3", "h4", "h5", "h6"} and self.row_stack:
             self.heading = []
             self.stack.append((tag, "heading"))
         elif tag not in VOID:
             self.stack.append((tag, None))
-        elif tag == "img" and self.row is not None:
-            self.row["images"].append(attrs)
+        elif tag == "img" and self.row_stack:
+            self.row_stack[-1]["images"].append(attrs)
 
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)
@@ -64,10 +65,10 @@ class TutorialRows(HTMLParser):
                 continue
             for _, marker in reversed(self.stack[index:]):
                 if marker == "heading":
-                    self.row["headings"].append(" ".join("".join(self.heading).split()))
+                    self.row_stack[-1]["headings"].append(" ".join("".join(self.heading).split()))
                     self.heading = None
                 elif marker == "row":
-                    self.row = None
+                    self.row_stack.pop()
             del self.stack[index:]
             break
 
@@ -116,11 +117,14 @@ def get_photo(entry):
              for heading in row["headings"] if (step := STEP.match(heading))]
     if not steps:
         return ident, None, "no numbered steps identified"
-    number, index = max(steps)
-    photo = photo_in_row(page.rows[index], final)
-    if photo is None:
-        return ident, None, f"step {number} has no photo in its row"
-    return ident, {"image": photo, "imageSource": final, "imageLabel": "Flys and Guides · final tying step"}, None
+    photographed = [(number, index, photo_in_row(page.rows[index], final))
+                   for number, index in steps]
+    photographed = [(number, index, photo) for number, index, photo in photographed if photo]
+    if not photographed:
+        return ident, None, "no numbered step has a photo in its row"
+    number, _, photo = max(photographed)
+    label = "final tying step" if number == max(step for step, _ in steps) else "last photographed tying step"
+    return ident, {"image": photo, "imageSource": final, "imageLabel": f"Flys and Guides · {label}"}, None
 
 
 def main():
