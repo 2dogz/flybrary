@@ -1,4 +1,5 @@
 import type { Material } from "./patterns";
+import {normalizeSlottedBead} from "./bead-canonical";
 
 // Stock identity is independent of a material's role in a recipe. Keep recipe
 // text untouched; normalize only the inventory, ownership and shopping keys.
@@ -22,6 +23,7 @@ const aliasGroups: Record<string, string[]> = {
   "Turkey Biots": ["turkey biot", "turkey biots", "turkey biot quills"],
   "Brass Cone Heads": ["brass cone", "brass cones", "brass conehead", "brass coneheads", "brass cone heads"],
   "Tungsten Cone Heads": ["tungsten cone", "tungsten cones", "tungsten conehead", "tungsten coneheads", "tungsten cone heads"],
+  "Tactical Tungsten Drop Beads": ["fulling mill tactical tungsten drop bead", "fulling mill tungsten drop bead", "tactical tungsten drop bead", "fulling mill tactical tungsten drop beads", "fulling mill tungsten drop beads", "tactical tungsten drop beads"],
   "Slotted Tungsten Beads": ["slotted tungsten", "slotted tungsten bead", "slotted tungsten beads"],
   "Wapsi Super Fine Dry Fly Dubbing": ["super fine dubbing", "superfine dubbing", "super fine dry fly dubbing", "wapsi super fine dry fly dubbing"],
   "Dave Whitlock SLF Dubbing": ["dave whitlock slf dubbing", "whitlock slf dubbing"],
@@ -122,6 +124,8 @@ export function canonicalMaterial(material: Material): Material {
     .replace(/\b(cdc) feathers?$/i,"CDC Feathers")
     .replace(/\beuro nymph flash dubbing$/i,"Euro Nymph Flash Dub");
   let variant=normalizeVariant(material.variant);
+  const slotted=normalizeSlottedBead(rawName,variant);
+  if(slotted)return {...material,...slotted};
   for(const [re,family] of threadFamilies) {
     const match=rawName.match(re);
     if(!match)continue;
@@ -143,7 +147,10 @@ export function canonicalMaterial(material: Material): Material {
     variant=simplePair(variant,"thread");
     break;
   }
-  if(item==="Mirage Tinsel"){
+  if(item==="Tactical Tungsten Drop Beads"){
+    variant=variant.replace(/^metallic\s*[-·]\s*metallic pink\s*[-·]\s*·?\s*/i,"Metallic Pink · ").replace(/^size\/color to suit$/i,"").replace(/;\s*size to suit$/i,"");
+    variant=simplePair(variant,"other");
+  } else if(item==="Mirage Tinsel"){
     if(!variant||/^opal$/i.test(variant))variant=variant?"Opal · Size unspecified":"";
     else if(/^size unspecified$/i.test(variant))variant="Opal · Size unspecified";
     else {

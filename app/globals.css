@@ -160,3 +160,18 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .material-type-toggle>svg{color:#698373;flex:none;transition:transform .16s}.material-type-toggle>svg.expanded{transform:rotate(180deg)}
 .material-type-items{margin:9px 0 13px;padding-left:12px;border-left:2px solid #dce5d9}
 @media(max-width:760px){.material-type-toggle{padding:13px 12px;gap:8px}.material-type-name{font-size:19px}.material-type-count{font-size:12px}.material-type-items{padding-left:6px}}
+
+/* Bead inventory is a single family with useful diameter-level disclosures. */
+.bead-group-note{color:var(--muted);font-size:13px;margin:0 0 12px;line-height:1.45}
+.bead-size{border-top:1px solid #edf0ea}
+.bead-size>summary{display:flex;align-items:center;gap:10px;padding:13px 0;cursor:pointer;list-style:none;font-size:14px;color:var(--ink)}
+.bead-size>summary::-webkit-details-marker{display:none}
+.bead-size>summary::before{content:"";width:7px;height:7px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:rotate(-45deg);margin-right:2px}
+.bead-size[open]>summary::before{transform:rotate(45deg)}
+.bead-size>summary>span{margin-left:auto;font-size:12px;color:var(--muted)}
+.bead-size-rows{padding:0 0 5px 13px}
+.material-stock{min-width:150px;flex:0 1 50%;overflow-wrap:anywhere}
+.bead-sources{margin:6px 0 0 27px;font-size:12px;color:var(--muted)}
+.bead-sources>summary{cursor:pointer}
+.bead-sources ul{margin:6px 0 0;padding-left:17px;list-style:disc;line-height:1.45}
+@media(max-width:760px){.material-stock{min-width:0;width:100%}.bead-size-rows{padding-left:4px}.bead-size>summary{padding:12px 0}}
