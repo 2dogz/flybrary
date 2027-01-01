@@ -80,6 +80,11 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .recipe-actions .card-youtube{display:flex;align-items:center;justify-content:center;padding:6px 7px;color:#c63832;border-radius:6px}.card-youtube:hover{background:#f8e5e2}
 .detail-photo{aspect-ratio:2.05;max-height:270px;border:1px solid var(--line);border-radius:11px}
 .detail-photo img{padding:12px}.photo-attribution{font-size:12px;color:#6b8170;display:flex;justify-content:flex-end;margin:7px 0 13px}
+.photo-gallery-options{display:flex;gap:8px;overflow-x:auto;padding:9px 0 2px}
+.photo-gallery-option{display:flex;align-items:center;gap:8px;flex:none;min-width:128px;padding:5px 10px 5px 5px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#47614d;font-size:12px;font-weight:650;cursor:pointer}
+.photo-gallery-option.selected{border-color:#4b7754;background:#f1f7ef;box-shadow:0 0 0 1px #4b7754 inset}
+.photo-gallery-option img{width:48px;height:40px;object-fit:contain;background:#fff;border-radius:4px}
+.photo-gallery-option:focus-visible{outline:2px solid #4b7754;outline-offset:2px}
 .photo-attribution a{display:flex;align-items:center;gap:5px}.photo-attribution a:hover{text-decoration:underline}
 .youtube-link{color:#b72726;border-color:#e7cac6}.youtube-link:hover{background:#fff0ef}
 .commercial-detail{display:flex;gap:12px;align-items:center;border:1px solid #d6e0d4;background:#f3f7f1;border-radius:10px;padding:15px;margin-bottom:19px}

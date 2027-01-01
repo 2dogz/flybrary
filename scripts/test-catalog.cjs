@@ -6,6 +6,7 @@ require.extensions['.ts'] = (module, filename) => module._compile(ts.transpileMo
 }).outputText, filename);
 
 const { catalogFromShards } = require('../app/catalog.ts');
+const { patternMedia, patternPhotos, setPatternMedia } = require('../app/pattern-media.ts');
 const sample = id => ({id,name:id,collection:'Test',category:'Nymph',summary:'',source:'',size:'',colors:[],materials:[],steps:[]});
 const item = { pattern: sample('first'), media: { image: 'https://example.com/fly.jpg' } };
 const snapshot = catalogFromShards([{ schemaVersion: 1, items: [item] }]);
@@ -16,6 +17,14 @@ assert.deepEqual(catalogFromShards([{ schemaVersion: 1, items: [
 ] }]).patterns.map(p => p.id), ['first', 'second']);
 assert.throws(() => catalogFromShards([]));
 assert.throws(() => catalogFromShards([{ schemaVersion: 1, items: [item, item] }]));
+const multi = {photos:[
+  {image:'https://example.com/violet.jpg',label:'Dark Violet'},
+  {image:'https://example.com/copper.jpg',label:'Dark Copper'},
+]};
+setPatternMedia({first:multi});
+assert.equal(patternMedia(sample('first')).image,multi.photos[0].image);
+assert.deepEqual(patternPhotos(patternMedia(sample('first'))).map(photo=>photo.label),['Dark Violet','Dark Copper']);
+assert.throws(()=>catalogFromShards([{schemaVersion:1,items:[{pattern:sample('bad'),media:{photos:[{label:'Missing URL'}]}}]}]));
 
 if (process.env.FLYBRARY_CATALOG_FILE) {
   const catalog = JSON.parse(fs.readFileSync(process.env.FLYBRARY_CATALOG_FILE, 'utf8'));

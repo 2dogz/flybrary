@@ -174,4 +174,6 @@ node scripts/merge-catalog-media.mjs --catalog catalog-backups/catalog.json --me
 node scripts/catalog-firestore.mjs --project flybrary-2dogz --file catalog-backups/updated.json --apply
 ```
 
+For multiple photos, add a `photos` array to that media object. Each photo has an `image` URL, a short `label` for the detail selector, and optional `imageSource` and `imageLabel` for attribution. The first photo is the default on cards and in the detail view; the others appear as selectable thumbnails. Keep the top-level `image` fields aligned with the first photo for older clients.
+
 `scripts/enrich-patterns.py` and `scripts/collect-flys-and-guides-photos.py` accept `--catalog catalog-backups/catalog.json --output catalog-backups/photos.json` to generate photo candidates. Review candidates before merging. The Flys and Guides collector chooses the last numbered step with a working photo. Firestore stores photo URLs and credit, not copies of the images.

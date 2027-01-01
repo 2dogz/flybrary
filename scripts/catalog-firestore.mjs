@@ -81,6 +81,11 @@ if (exportFile) {
     const p = item?.pattern;
     if (!validPattern(p) || seen.has(p.id) ||
         item.media && (typeof item.media !== "object" || Array.isArray(item.media)) ||
+        item.media?.photos && (!Array.isArray(item.media.photos) ||
+          !item.media.photos.every(photo => photo && typeof photo.image === "string" &&
+            typeof photo.label === "string" &&
+            (photo.imageSource === undefined || typeof photo.imageSource === "string") &&
+            (photo.imageLabel === undefined || typeof photo.imageLabel === "string"))) ||
         item.colorways && (!Array.isArray(item.colorways.variants) || typeof item.colorways.tutorialLabel !== "string") ||
         item.order !== undefined && (!Number.isInteger(item.order) || item.order < 0)) {
       throw Error("Invalid or duplicate pattern in upload.");

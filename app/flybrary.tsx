@@ -5,7 +5,7 @@ import { materialKey, type Pattern, type Material } from "./patterns";
 import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./material-canonical";
 import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
 import {type StockEntry,stockMaterial,stockKey,validStock,parseStock} from "./inventory-stock";
-import { patternMedia, photoSearch, safeHttp, setPatternMedia, videoId } from "./pattern-media";
+import { patternMedia, patternPhotos, photoSearch, safeHttp, setPatternMedia, videoId, type PatternImage } from "./pattern-media";
 import { materialReadiness, missingPrimaryKeys } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, setColorways, type ColorRecipe } from "./streamer-colorways";
 import type { CatalogStorage } from "./catalog";
@@ -42,14 +42,30 @@ export function validState(v:unknown):v is State{
  return (s.stock===undefined||validStock(s.stock))&&[s.favorites,s.tied,s.owned,s.hidden].every(x=>Array.isArray(x)&&x.every(y=>typeof y==="string"))&&!!s.notes&&typeof s.notes==="object"&&!Array.isArray(s.notes)&&Object.values(s.notes).every(x=>typeof x==="string")&&Array.isArray(s.custom)&&s.custom.every(p=>p&&["id","name","collection","category","summary","source","size"].every(k=>typeof p[k as keyof Pattern]==="string")&&Array.isArray(p.materials)&&p.materials.every(m=>m&&typeof m.item==="string"&&typeof m.role==="string"&&typeof m.variant==="string")&&Array.isArray(p.steps)&&p.steps.every(x=>typeof x==="string")&&Array.isArray(p.colors));
 }
 function Swatches({p}:{p:Pattern}){return <div className="swatches" aria-label="Pattern palette">{p.colors.slice(0,3).map((c,i)=><span key={i} style={{backgroundColor:c}}/>)}</div>}
-function PatternPhoto({p,detail=false}:{p:Pattern;detail?:boolean}){
+function PatternPhoto({p,detail=false,photo}:{p:Pattern;detail?:boolean;photo?:PatternImage}){
  const media=patternMedia(p); const [failed,setFailed]=useState(false);
- useEffect(()=>setFailed(false),[p.id,media.image]);
- const src=safeHttp(media.image);
+ const image=photo?.image??media.image;
+ const label=photo?.imageLabel??media.imageLabel;
+ useEffect(()=>setFailed(false),[p.id,image]);
+ const src=safeHttp(image);
  return <div className={`pattern-photo ${detail?"detail-photo":""} ${!src||failed?"no-photo":""}`}>
-  {src&&!failed?<img src={src} alt={media.imageLabel==="Tutorial thumbnail"?`${p.name} tying tutorial thumbnail`:`${p.name} fly pattern`} loading={detail?"eager":"lazy"} referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>:<div className="photo-placeholder"><ImageIcon size={26} strokeWidth={1.5}/><span>Photo not verified</span></div>}
-  {src&&!failed&&media.imageLabel==="Tutorial thumbnail"&&<span className="photo-type"><Play size={11}/> Tutorial thumbnail</span>}
+  {src&&!failed?<img src={src} alt={label==="Tutorial thumbnail"?`${p.name} tying tutorial thumbnail`:photo?.label?`${p.name} — ${photo.label}`:`${p.name} fly pattern`} loading={detail?"eager":"lazy"} referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>:<div className="photo-placeholder"><ImageIcon size={26} strokeWidth={1.5}/><span>Photo not verified</span></div>}
+  {src&&!failed&&label==="Tutorial thumbnail"&&<span className="photo-type"><Play size={11}/> Tutorial thumbnail</span>}
  </div>
+}
+function PatternPhotoGallery({p,referencePhoto}:{p:Pattern;referencePhoto:boolean}){
+ const media=patternMedia(p);
+ const photos=patternPhotos(media);
+ const [active,setActive]=useState(0);
+ const photoKey=photos.map(photo=>photo.image).join("|");
+ useEffect(()=>setActive(0),[p.id,photoKey]);
+ const selected=photos[Math.min(active,photos.length-1)];
+ const source=safeHttp(selected?.imageSource??media.imageSource);
+ return <>
+  <PatternPhoto p={p} detail photo={selected}/>
+  {photos.length>1&&<div className="photo-gallery-options" aria-label={`${p.name} photos`}>{photos.map((photo,index)=><button key={photo.image} className={`photo-gallery-option ${index===active?"selected":""}`} type="button" aria-pressed={index===active} onClick={()=>setActive(index)}><img src={safeHttp(photo.image)} alt="" loading="lazy" referrerPolicy="no-referrer"/><span>{photo.label}</span></button>)}</div>}
+  <div className="photo-attribution">{referencePhoto&&<span className="reference-photo-label">Reference photo · color may differ</span>}{source?<a href={source} target="_blank" rel="noreferrer">Photo source: {selected?.imageLabel??media.imageLabel} <ExternalLink size={12}/></a>:<a href={photoSearch(p)} target="_blank" rel="noreferrer">Search for pattern images <ExternalLink size={12}/></a>}</div>
+ </>;
 }
 function VideoLink({p,detail=false}:{p:Pattern;detail?:boolean}){
  const videos=patternMedia(p).youtube||[];
@@ -374,7 +390,7 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
   </main>
   {current&&<div className="modal-backdrop" onClick={()=>setSelected(null)}><section className="detail" role="dialog" aria-modal="true" aria-label={current.name} onClick={e=>e.stopPropagation()}>
    <div className="detail-top"><div className="eyebrow">{current.collection} / {current.category}</div><button className="iconbtn" onClick={()=>setSelected(null)} aria-label="Close recipe"><X size={23}/></button></div>
-   <PatternPhoto p={currentBase!} detail/><div className="photo-attribution">{currentOptions.length>1&&<span className="reference-photo-label">Reference photo · color may differ</span>}{patternMedia(current).imageSource?<a href={safeHttp(patternMedia(current).imageSource)} target="_blank" rel="noreferrer">Photo source: {patternMedia(current).imageLabel} <ExternalLink size={12}/></a>:<a href={photoSearch(current)} target="_blank" rel="noreferrer">Search for pattern images <ExternalLink size={12}/></a>}</div>
+   <PatternPhotoGallery p={currentBase!} referencePhoto={currentOptions.length>1}/>
    <div className="detail-heading"><div><h1>{current.name}</h1><p>{current.summary}</p>{current.tyer&&<p className="credit">Tyer: {current.tyer}</p>}{current.credit&&<p className="credit">{current.credit}</p>}</div><Swatches p={current}/></div>
    {currentOptions.length>1&&<section className="colorway-panel" aria-label="Color recipes">
      <div className="section-heading"><h2>Color recipes</h2><span>{currentOptions.length-1} additional</span></div>

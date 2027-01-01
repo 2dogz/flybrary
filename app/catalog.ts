@@ -41,6 +41,11 @@ export function catalogFromShards(shards: unknown[]): CatalogSnapshot {
             typeof m.role === "string" && typeof m.item === "string" && typeof m.variant === "string") ||
           !Array.isArray(p.steps) || !p.steps.every(value=>typeof value === "string") || ids.has(p.id) ||
           item.media && (typeof item.media !== "object" || Array.isArray(item.media)) ||
+          item.media?.photos && (!Array.isArray(item.media.photos) ||
+            !item.media.photos.every(photo=>photo && typeof photo.image === "string" &&
+              typeof photo.label === "string" &&
+              (photo.imageSource === undefined || typeof photo.imageSource === "string") &&
+              (photo.imageLabel === undefined || typeof photo.imageLabel === "string"))) ||
           item.colorways && (!Array.isArray(item.colorways.variants) ||
             typeof item.colorways.tutorialLabel !== "string")) {
         throw new Error("Invalid or duplicate catalog pattern.");
