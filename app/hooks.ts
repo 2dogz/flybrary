@@ -43,16 +43,22 @@ export function isHookRequirement(material: Material) {
   return /\bhooks?\b/i.test(material.role);
 }
 
-function sizes(material: Material, fallback = "") {
-  const text = material.variant || material.item.match(/(?:#|\bsize\s+)(\d+(?:\/0)?(?:\s*[-–]\s*#?\d+)?)/i)?.[1] || fallback;
-  const match = text.trim().match(/^(?:size\s*)?#?(\d+(?:\/0)?)(?:\s*[-–]\s*#?(\d+))?$/i);
+export function expandHookSizes(text: string): string[] | undefined {
+  const match = text.trim().match(/^(?:sizes?\s*)?#?(\d+(?:\/0)?)(?:\s*[-–—]\s*#?(\d+))?$/i);
   if (!match) return undefined;
   const [, first, last] = match;
-  if (!last) return new Set([first.includes("/") ? first : String(Number(first))]);
+  if (!last) return [first.includes("/") ? first : String(Number(first))];
   const min = Math.min(Number(first), Number(last));
   const max = Math.max(Number(first), Number(last));
   if (!Number.isFinite(min) || max - min > 40) return undefined;
-  return new Set(Array.from({ length: max - min + 1 }, (_, i) => String(min + i)));
+  const step = (max - min) % 2 === 0 ? 2 : 1;
+  return Array.from({ length: (max - min) / step + 1 }, (_, i) => String(min + i * step));
+}
+
+function sizes(material: Material, fallback = "") {
+  const text = material.variant || material.item.match(/(?:#|\bsize\s+)(\d+(?:\/0)?(?:\s*[-–]\s*#?\d+)?)/i)?.[1] || fallback;
+  const accepted = expandHookSizes(text);
+  return accepted ? new Set(accepted) : undefined;
 }
 
 export const hookApprovalKey = (p: Pattern, m: Material) =>

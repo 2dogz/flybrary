@@ -6,7 +6,7 @@ import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./materi
 import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
 import {type StockEntry,stockMaterial,stockKey,validStock,parseStock} from "./inventory-stock";
 import { patternMedia, patternPhotos, photoSearch, safeHttp, setPatternMedia, videoId, type PatternImage } from "./pattern-media";
-import { getOwnedHooks, hookApprovalKey, hookChoices, hookFamily, isHookRequirement } from "./hooks";
+import { expandHookSizes, getOwnedHooks, hookApprovalKey, hookChoices, hookFamily, isHookRequirement } from "./hooks";
 import { materialReadiness, missingPrimaryKeys, requiredMaterialGroups } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, setColorways, type ColorRecipe } from "./streamer-colorways";
 import type { CatalogStorage } from "./catalog";
@@ -286,6 +286,50 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
    <div className="mat-uses">{!v.patterns.length&&<span>No matching recipes yet</span>}{v.patterns.slice(0,3).map(p=><button key={p.id} onClick={()=>openRecipe(p.id,v.uses[p.id]?.id)}>{p.name}{v.uses[p.id]?.label&&" · "+v.uses[p.id].label}</button>)}{v.patterns.length>3&&<span title={v.patterns.slice(3).map(p=>p.name).join(", ")}>+{v.patterns.length-3} more</span>}</div>
   </div>
  );
+ const renderHookGroup=(name:string,rows:typeof inventory)=>{
+  const bySize=new Map<string,typeof inventory>();
+  const unspecified:typeof inventory=[];
+  for(const row of rows){
+   const sizes=expandHookSizes(row[1].m.variant);
+   if(!sizes){unspecified.push(row);continue;}
+   for(const size of sizes){
+    const bucket=bySize.get(size)??[];
+    bucket.push(row);
+    bySize.set(size,bucket);
+   }
+  }
+  const sizeRank=(size:string)=>size.endsWith("/0")?-parseInt(size,10):Number(size);
+  const sizes=[...bySize.keys()].sort((a,b)=>sizeRank(a)-sizeRank(b));
+  const sizeLabels=sizes.map(size=>`#${size}`);
+  const sizeSummary=sizes.length>1?`#${sizes[0]}–${sizes.at(-1)}`:sizeLabels[0];
+  return <section className="mat-group" key={name}>
+   <h3>{name}{sizeSummary&&<span>{sizeSummary}</span>}</h3>
+   {sizes.map(size=>{
+    const rows=bySize.get(size)!;
+    const material={...rows[0][1].m,variant:`#${size}`};
+    const key=materialKey(material);
+    const recipes=new Map<string,{pattern:Pattern;id:string;label:string}>();
+    for(const [,row] of rows)for(const pattern of row.patterns){
+     const use=row.uses[pattern.id];
+     recipes.set(pattern.id,{pattern,id:use?.id||"tutorial",label:use?.label||""});
+    }
+    const stock=rows.filter(([rowKey])=>rowKey===key).flatMap(([,row])=>row.stock);
+    return <div className="mat-row hook-size-row" key={size}>
+     <div className="material-stock">
+      <label><input type="checkbox" checked={ownedKeys.has(key)} aria-label={`Own ${material.item} #${size}`}
+       onChange={()=>toggle("owned",key)}/><strong>#{size}</strong></label>
+      {stock.length>0&&<div className="stock-notes">{stock.map((entry,i)=><small key={i}>{[entry.supplier,entry.note].filter(Boolean).join(" · ")||"Added to inventory"}</small>)}</div>}
+     </div>
+     <div className="mat-uses">
+      {[...recipes.values()].sort((a,b)=>a.pattern.name.localeCompare(b.pattern.name)).map(({pattern,id,label})=>
+       <button key={pattern.id} onClick={()=>openRecipe(pattern.id,id)}>{pattern.name}{label&&` · ${label}`}</button>)}
+      {!recipes.size&&<span>No matching recipes yet</span>}
+     </div>
+    </div>;
+   })}
+   {unspecified.map(row=>renderMaterialRow(row))}
+  </section>;
+ };
  const renderMaterialGroup=(name:string,rows:typeof inventory)=>{
   if(![SLOTTED_BEADS,ROUND_TUNGSTEN_BEADS,CYCLOPS_BEADS].includes(name))return rows.map(row=>renderMaterialRow(row));
   const bySize=new Map<string,typeof inventory>();
@@ -409,7 +453,7 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
      <div className="toolbar"><div className="searchbox"><Search size={19}/><input value={materialFilter} onChange={e=>{setMaterialFilter(e.target.value);setOpenMaterialTypes(e.target.value.trim()?[...materialTypes]:typeFilter==="All types"?[]:[typeFilter])}} placeholder="Search materials or pattern names"/></div><select className="collection-select" value={collection} onChange={e=>{setCollection(e.target.value);setTypeFilter("All types");setOpenMaterialTypes(materialFilter.trim()?[...materialTypes]:[])}}><option>All collections</option>{collections.map(c=><option key={c}>{c}</option>)}</select><label className="checklabel"><input type="checkbox" checked={onlyMissing} onChange={e=>setOnlyMissing(e.target.checked)}/> Missing only</label></div>
      <div className="material-type-filters" aria-label="Filter by material type"><button className={typeFilter==="All types"?"selected":""} aria-pressed={typeFilter==="All types"} onClick={()=>{setTypeFilter("All types");setOpenMaterialTypes(materialFilter.trim()?[...materialTypes]:[])}}>All types <span>{inventory.length}</span></button>{materialTypes.filter(type=>typeStats.has(type)).map(type=><button key={type} className={typeFilter===type?"selected":""} aria-pressed={typeFilter===type} onClick={()=>{setTypeFilter(type);setOpenMaterialTypes([type])}}>{type} <span>{typeStats.get(type)?.total}</span></button>)}</div>
      <p className="inventory-hint">Expand a material type or use the filters. Missing materials use one documented recipe per pattern; open a pattern for its color-specific checklist.</p>
-     <div className="material-groups">{inventoryGroups.map(({type,groups})=>{const isOpen=openMaterialTypes.includes(type);return <section key={type} className="material-type-section"><h2 className="material-type-heading"><button className="material-type-toggle" aria-expanded={isOpen} onClick={()=>setOpenMaterialTypes(prev=>prev.includes(type)?prev.filter(t=>t!==type):[...prev,type])}><span className="material-type-name">{type}</span><span className="material-type-count"><strong>{typeStats.get(type)?.owned||0}</strong> / {typeStats.get(type)?.total||0} owned</span><ChevronDown size={19} className={isOpen?"expanded":""}/></button></h2>{isOpen&&<div className="material-type-items">{groups.map(([name,rows])=><section className="mat-group" key={name}><h3>{name}<span>{rows.length} {rows.length===1?"variant":"variants"}</span></h3>{renderMaterialGroup(name,rows)}</section>)}</div>}</section>})}</div>
+     <div className="material-groups">{inventoryGroups.map(({type,groups})=>{const isOpen=openMaterialTypes.includes(type);return <section key={type} className="material-type-section"><h2 className="material-type-heading"><button className="material-type-toggle" aria-expanded={isOpen} onClick={()=>setOpenMaterialTypes(prev=>prev.includes(type)?prev.filter(t=>t!==type):[...prev,type])}><span className="material-type-name">{type}</span><span className="material-type-count"><strong>{typeStats.get(type)?.owned||0}</strong> / {typeStats.get(type)?.total||0} owned</span><ChevronDown size={19} className={isOpen?"expanded":""}/></button></h2>{isOpen&&<div className="material-type-items">{groups.map(([name,rows])=>type==="Hooks"?renderHookGroup(name,rows):<section className="mat-group" key={name}><h3>{name}<span>{rows.length} {rows.length===1?"variant":"variants"}</span></h3>{renderMaterialGroup(name,rows)}</section>)}</div>}</section>})}</div>
      {!inventoryGroups.length&&<div className="empty"><Package size={32}/><h2>No matching materials</h2></div>}
     </>}
     <footer>Original sources are linked with each pattern. New creator collections retain published materials; some Devin Olsen recipes use Fulling Mill-focused equivalents.</footer>
