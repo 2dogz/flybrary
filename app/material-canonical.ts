@@ -15,7 +15,6 @@ const aliasGroups: Record<string, string[]> = {
   "Senyo's Laser Dub": ["senyo's laser dub", "laser dub"],
   "UTC Ultra Wire": ["utc ultra wire", "ultra wire"],
   "Semperfli Tying Wire": ["semperfli tying wire", "semperfli wire"],
-  "Pheasant Tail Fibers": ["pheasant tail fibers", "pheasant tail fibres", "pheasant tail barbs"],
   "CDC Feathers": ["cdc", "cdc feather", "cdc feathers"],
   "CDC Puffs": ["cdc puff", "cdc puffs"],
   "Coq de Leon": ["coq de leon", "coq de león"],
@@ -114,6 +113,31 @@ function hookVariant(v: string): string {
   if(desc) return "#"+desc[1];
   return v;
 }
+
+function pheasantTail(material: Material, name: string, variant: string): Material | undefined {
+  const count = /^(?:(?:\d+(?:\s*-\s*\d+)?|one|two|three|four|five|six|several)\s+(?:pairs?(?:\s+of)?\s+)?)/i;
+  const rawName = name.replace(count, "");
+  const picric = /^(?:semperfli\s+)?picric acid dyed pheasant tails?(?:\s+(?:fibers|fibres|barbs|feathers?))?$/i;
+  const standard = /^(?:nature's spirit\s+)?(?:(natural|black|olive|brown|yellow|red|green)\s+)?(?:(?:ring[- ]?neck|rooster)\s+)?pheasant\s+(?:center\s+)?tails?(?:\s+(?:fibers|fibres|barbs|feathers?|tips?|strands?))?$/i;
+  const plain = rawName.match(standard) ??
+    rawName.replace(/\bblack natural\b/i, "black").match(standard);
+  if (!plain && !picric.test(rawName)) return;
+
+  const quantityOrHandling = /^(?:(?:\d+(?:\s*-\s*\d+)?|one|two|three|four|five|six|several)\s+(?:pairs?|fibers|fibres|barbs|strands?)\b|reuse\s+(?:the\s+)?fibers\b|use\s+the\s+remaining\s+abdomen\s+fibers\b)/i;
+  const shade = variant.replace(/^dyed\s+/i, "")
+    .replace(/;\s*alternate\b.*$/i, "")
+    .split(/\s*[,;]\s*(?=(?:\d|one\b|two\b|three\b|four\b|double knotted\b))/i)[0].trim();
+  const unspecified = !shade || /^(?:natural|not specified)$/i.test(shade) || quantityOrHandling.test(shade);
+  const color = unspecified ? plain?.[1] : shade;
+  return {
+    ...material,
+    item: "Pheasant Tail Fibers",
+    variant: picric.test(rawName)
+      ? ["Picric Acid Dyed", color && title(color.toLowerCase())].filter(Boolean).join(" · ")
+      : title((color || "natural").toLowerCase()),
+  };
+}
+
 export function canonicalMaterial(material: Material): Material {
   const rawName=clean(material.item); const lower=identity(rawName);
   // Singular/plural of identical named product lines, without losing brand.
@@ -124,6 +148,8 @@ export function canonicalMaterial(material: Material): Material {
     .replace(/\b(cdc) feathers?$/i,"CDC Feathers")
     .replace(/\beuro nymph flash dubbing$/i,"Euro Nymph Flash Dub");
   let variant=normalizeVariant(material.variant);
+  const tail=pheasantTail(material,rawName,variant);
+  if(tail)return tail;
   const slotted=normalizeSlottedBead(rawName,variant)||normalizeRoundBead(rawName,variant);
   if(slotted)return {...material,...slotted};
   for(const [re,family] of threadFamilies) {

@@ -72,4 +72,18 @@ assert.equal(sampleStock.length,2);
 assert.equal(mergeStock(sampleStock,sampleStock).length,2);
 assert.equal(stockKey(sampleStock[0]),key('Slotted Tungsten Beads','Hot Pink · 4.3 mm'));
 assert.throws(()=>parseStock('Just a material name'));
+const pheasantNatural=key('Pheasant tail','Natural');
+assert.equal(key('Ringneck Pheasant Tail',''),pheasantNatural);
+assert.equal(key('Natural Pheasant Tail Fibers','Four strands'),pheasantNatural);
+assert.equal(key('Pheasant tail barbs','4–8 barbs (4 for #14)'),pheasantNatural);
+assert.equal(key('Pheasant tail fibers','Use the remaining abdomen fibers as a shellback over the thorax.'),pheasantNatural);
+assert.equal(key("Nature's Spirit Ringneck Pheasant Center Tails",'Muskrat Gray'),
+  key('Ringneck pheasant tail','Muskrat gray; alternate black'));
+assert.equal(key('2-3 black natural pheasant tail barbs',''),key('Pheasant Tail','Dyed black'));
+for (const different of [m('Pheasant tail','Black'),m('Pheasant rump','Natural'),
+  m('Pheasant Side Tails',''),m('Semperfli Picric Acid Dyed Pheasant Tail','Not specified')]) {
+  assert.notEqual(materialKey(different),pheasantNatural);
+}
+assert.deepEqual(materialReadiness({materials:[m('Pheasant tail barbs','4–8 barbs'),m('Pheasant tail','Black')]},
+  new Set(normalizeOwnedKeys(['pheasant tail fibres|']))),{total:2,covered:1});
 console.log('Inventory stock and lead-free wire tests passed');
