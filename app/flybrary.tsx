@@ -313,6 +313,9 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
      const use=row.uses[pattern.id];
      recipes.set(pattern.id,{pattern,id:use?.id||"tutorial",label:use?.label||""});
     }
+    const sortedRecipes=[...recipes.values()].sort((a,b)=>a.pattern.name.localeCompare(b.pattern.name));
+    const recipeButton=({pattern,id,label}:typeof sortedRecipes[number])=>
+     <button key={pattern.id} onClick={()=>openRecipe(pattern.id,id)}>{pattern.name}{label&&` · ${label}`}</button>;
     const stock=rows.filter(([rowKey])=>rowKey===key).flatMap(([,row])=>row.stock);
     return <div className="mat-row hook-size-row" key={size}>
      <div className="material-stock">
@@ -321,8 +324,11 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
       {stock.length>0&&<div className="stock-notes">{stock.map((entry,i)=><small key={i}>{[entry.supplier,entry.note].filter(Boolean).join(" · ")||"Added to inventory"}</small>)}</div>}
      </div>
      <div className="mat-uses">
-      {[...recipes.values()].sort((a,b)=>a.pattern.name.localeCompare(b.pattern.name)).map(({pattern,id,label})=>
-       <button key={pattern.id} onClick={()=>openRecipe(pattern.id,id)}>{pattern.name}{label&&` · ${label}`}</button>)}
+      {sortedRecipes.slice(0,3).map(recipeButton)}
+      {sortedRecipes.length>3&&<details className="hook-size-more">
+       <summary>+{sortedRecipes.length-3} more</summary>
+       <div className="mat-uses">{sortedRecipes.slice(3).map(recipeButton)}</div>
+      </details>}
       {!recipes.size&&<span>No matching recipes yet</span>}
      </div>
     </div>;

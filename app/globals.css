@@ -201,3 +201,6 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .hook-options select{min-width:0;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:#fff}
 .hook-options small{color:var(--muted)}
 .tying-hook-status{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.hook-size-more summary{cursor:pointer;color:var(--green);font-size:12px;padding:4px}
+.hook-size-more[open]{flex-basis:100%}
+.hook-size-more .mat-uses{margin:4px 0 0}
