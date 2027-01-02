@@ -188,9 +188,11 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .tying-list ul{list-style:none;padding:0;margin:12px 0}
 .tying-list li{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:10px 0}
 .tying-list input{width:18px;height:18px;accent-color:#375846;flex:none}
-.tying-task-name{border:0;background:none;color:inherit;text-align:left;font:inherit;font-weight:650;flex:1;cursor:pointer}
-.tying-task-name:hover{text-decoration:underline}
-.tying-task-done .tying-task-name{text-decoration:line-through;color:var(--muted)}
+.tying-task-name{display:flex;align-items:center;gap:10px;min-width:0;border:0;background:none;color:inherit;text-align:left;font:inherit;font-weight:650;flex:1;cursor:pointer}
+.tying-task-name:hover>span:last-child{text-decoration:underline}
+.tying-task-done .tying-task-name>span:last-child{text-decoration:line-through;color:var(--muted)}
+.tying-task-thumbnail{display:grid;place-items:center;flex:none;width:52px;height:38px;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff;color:var(--muted)}
+.tying-task-thumbnail img{width:100%;height:100%;min-height:0;object-fit:contain}
 .tying-list-note{color:var(--muted);font-size:13px}
 .recipe-actions{flex-wrap:wrap}
 .recipe-actions button{white-space:nowrap}
