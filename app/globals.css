@@ -192,3 +192,5 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .tying-task-name:hover{text-decoration:underline}
 .tying-task-done .tying-task-name{text-decoration:line-through;color:var(--muted)}
 .tying-list-note{color:var(--muted);font-size:13px}
+.recipe-actions{flex-wrap:wrap}
+.recipe-actions button{white-space:nowrap}
