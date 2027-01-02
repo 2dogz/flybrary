@@ -204,3 +204,11 @@ footer{margin-top:34px;padding:20px 0;border-top:1px solid var(--line);font-size
 .hook-size-more summary{cursor:pointer;color:var(--green);font-size:12px;padding:4px}
 .hook-size-more[open]{flex-basis:100%}
 .hook-size-more .mat-uses{margin:4px 0 0}
+.hook-specs{font-size:13px;color:var(--muted);padding:6px 0 9px}
+.hook-specs summary,.hook-comparisons summary{cursor:pointer;color:var(--green)}
+.hook-specs dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0}
+.hook-specs dt{font-size:11px}
+.hook-specs dd{margin:0;color:var(--ink);font-weight:650}
+.hook-specs a{display:inline-flex;align-items:center;gap:4px;color:var(--green)}
+.hook-comparisons li{margin:6px 0}
+.hook-comparisons li span{display:block}

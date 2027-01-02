@@ -1,4 +1,5 @@
 import { canonicalMaterial, canonicalMaterialKey } from "./material-canonical";
+import { compareHookSpecs, hookCatalog, hookSpecDetails } from "./hook-catalog";
 import type { Material, Pattern } from "./patterns";
 
 const models: Record<string, string> = {
@@ -27,16 +28,40 @@ const models: Record<string, string> = {
   "fulling mill 5050": "Standard dry",
 };
 
+const modelMatchers = Object.keys(models).sort((a,b)=>b.length-a.length)
+  .map(model=>({model, pattern:new RegExp(`\\b${model}\\b`)}));
+
 export function hookModel(material: Material) {
   const name = canonicalMaterial(material).item.toLowerCase().replace(/\b(?:tmc\s*|tiemco\s+(?:tmc\s*)?)(\d+)/g, "tiemco $1");
   // A string with several alternatives does not identify a single model.
   if (/\bor\b|;/.test(name)) return undefined;
-  return Object.keys(models).find(model => new RegExp(`\\b${model}\\b`).test(name));
+  return modelMatchers.find(({pattern}) => pattern.test(name))?.model;
 }
 
 export function hookFamily(material: Material) {
   const model = hookModel(material);
   return model ? models[model] : undefined;
+}
+
+export function getHookSpecs(material: Material) {
+  const model = hookModel(material);
+  return model ? hookCatalog[model] : undefined;
+}
+
+function normalizeHookSearch(value: string) {
+  return value.toLowerCase().replace(/nickle/g, "nickel").replace(/°/g, " degree")
+    .replace(/(\d)\s*x\s*/g, "$1x ").replace(/\bgap\b/g, "gape")
+    .replace(/\bdegrees\b/g, "degree").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+export function matchesHookSpecs(material: Material, query: string) {
+  const spec = getHookSpecs(material);
+  if (!spec) return false;
+  const words = normalizeHookSearch(query).split(" ").filter(Boolean);
+  const source = normalizeHookSearch([material.item, material.variant, hookFamily(material),
+    ...hookSpecDetails(spec).flat()].join(" "));
+  const tokens = new Set(source.split(" "));
+  return words.length > 0 && words.every(word => tokens.has(word));
 }
 
 export function isHookRequirement(material: Material) {
@@ -81,6 +106,9 @@ export function hookChoices(p: Pattern, m: Material, stock: ReturnType<typeof ge
   return stock.flatMap(hook => {
     if (hook.family !== family) return [];
     const sizeMatches = !!accepted && !!hook.sizes && [...hook.sizes].every(size => accepted.has(size));
-    return [{ ...hook, exact: model === hook.model && sizeMatches, sizeMatches }];
-  }).sort((a, b) => Number(b.exact) - Number(a.exact) || Number(b.sizeMatches) - Number(a.sizeMatches));
+    const comparison = compareHookSpecs(hookCatalog[model], hookCatalog[hook.model]);
+    return [{ ...hook, exact: model === hook.model && sizeMatches, sizeMatches, comparison }];
+  }).sort((a, b) => Number(b.exact) - Number(a.exact) || Number(b.sizeMatches) - Number(a.sizeMatches) ||
+    a.comparison.differences.length - b.comparison.differences.length ||
+    b.comparison.shared.length - a.comparison.shared.length);
 }

@@ -6,13 +6,21 @@ import { canonicalMaterial, materialItemKey, normalizeOwnedKeys } from "./materi
 import { SLOTTED_BEADS, ROUND_TUNGSTEN_BEADS, CYCLOPS_BEADS, slottedBeadSection, compareBeadSections, slottedBeadLabel } from "./bead-canonical";
 import {type StockEntry,stockMaterial,stockKey,validStock,parseStock} from "./inventory-stock";
 import { patternMedia, patternPhotos, photoSearch, safeHttp, setPatternMedia, videoId, type PatternImage } from "./pattern-media";
-import { expandHookSizes, getOwnedHooks, hookApprovalKey, hookChoices, hookFamily, isHookRequirement } from "./hooks";
+import { expandHookSizes, getHookSpecs, getOwnedHooks, hookApprovalKey, hookChoices, hookFamily, isHookRequirement, matchesHookSpecs } from "./hooks";
+import { hookSpecDetails, type HookSpecs } from "./hook-catalog";
 import { materialReadiness, missingPrimaryKeys, requiredMaterialGroups } from "./material-requirements";
 import { colorRecipes, applyColor, bestRecipe, colorEvidence, setColorways, type ColorRecipe } from "./streamer-colorways";
 import type { CatalogStorage } from "./catalog";
 import { TyingList, useTyingList } from "./tying-list";
 import { publicCatalogStorage } from "./public-catalog";
 import { materialType, materialTypes, type MaterialType } from "./material-types";
+function HookSpecsDetails({ spec }: { spec: HookSpecs }) {
+ return <details className="hook-specs">
+  <summary>Hook specs</summary>
+  <dl>{hookSpecDetails(spec).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+  <a href={spec.source} target="_blank" rel="noreferrer">Source <ExternalLink size={12}/></a>
+ </details>;
+}
 const needsRecipe=(p:Pattern)=>p.materials.length===0;
 const flysAndGuidesTyer="Jeremy Hunt";
 const guideGallery=(url:string)=>/^https:\/\/flysandguides\.com\/fly-tying\/how-to-steps-(?:dry-flies|nymph-patterns|streamers|warmwater-flies)\/$/.test(url);
@@ -270,7 +278,7 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
   const names=new Map<string,string>();
   for(const row of inventory){
    const [key,v]=row;if(onlyMissing&&!neededKeys.has(key))continue;
-   if(materialFilter&&!([v.m.item,v.m.variant,hookFamily(v.m),...v.aliases,...v.stock.flatMap(s=>[s.item,s.variant,s.supplier,s.note]),...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
+   if(materialFilter&&!matchesHookSpecs(v.m,materialFilter)&&!([v.m.item,v.m.variant,hookFamily(v.m),...v.aliases,...v.stock.flatMap(s=>[s.item,s.variant,s.supplier,s.note]),...v.patterns.map(p=>p.name+" "+(v.uses[p.id]?.label||""))].join(" ").toLowerCase().includes(materialFilter.toLowerCase())))continue;
    const type=v.type;if(typeFilter!=="All types"&&type!==typeFilter)continue;
    const map=groups.get(type)||new Map<string,typeof inventory>();const itemKey=materialItemKey(v.m.item);if(!names.has(itemKey)){const family=type==="Hooks"?hookFamily(v.m):undefined;names.set(itemKey,family?`${family} · ${v.m.item}`:v.m.item);}const rows=map.get(itemKey)||[];rows.push(row);map.set(itemKey,rows);groups.set(type,map);
   }
@@ -300,10 +308,11 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
   }
   const sizeRank=(size:string)=>size.endsWith("/0")?-parseInt(size,10):Number(size);
   const sizes=[...bySize.keys()].sort((a,b)=>sizeRank(a)-sizeRank(b));
-  const sizeLabels=sizes.map(size=>`#${size}`);
-  const sizeSummary=sizes.length>1?`#${sizes[0]}–${sizes.at(-1)}`:sizeLabels[0];
+  const sizeSummary=sizes.length>1?`#${sizes[0]}–${sizes.at(-1)}`:sizes[0]&&`#${sizes[0]}`;
+  const spec=getHookSpecs(rows[0][1].m);
   return <section className="mat-group" key={name}>
    <h3>{name}{sizeSummary&&<span>{sizeSummary}</span>}</h3>
+   {spec&&<HookSpecsDetails spec={spec}/>}
    {sizes.map(size=>{
     const rows=bySize.get(size)!;
     const material={...rows[0][1].m,variant:`#${size}`};
@@ -477,12 +486,15 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
    <div className="detail-actions"><button className="secondary" disabled={!tyingList.loaded||queuedPatterns.has(current.id)} onClick={()=>addToTyingList(current.id)}><ListChecks size={17}/>{queuedPatterns.has(current.id)?"On tying list":"Add to tying list"}</button><button className={`secondary ${state.favorites.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("favorites",current.id)}><Bookmark size={17} fill={state.favorites.includes(current.id)?"currentColor":"none"}/>{state.favorites.includes(current.id)?"Favorited":"Favorite"}</button><button className={`secondary ${state.tied.includes(current.id)?"active-btn":""}`} onClick={()=>toggle("tied",current.id)}><CircleCheck size={17}/>{state.tied.includes(current.id)?"Tied":"Mark tied"}</button>{safeUrl(current.source)&&!videoId(current.source)&&<a className="primary" href={safeUrl(current.source)} target="_blank" rel="noreferrer">{guideGallery(current.source)?"How-to gallery":current.custom?"View source":"Original tutorial"} <ExternalLink size={16}/></a>}<VideoLink p={current} detail/></div>
    {patternMedia(current).commercial&&<div className="commercial-detail"><ShoppingBag size={22}/><div><small>COMMERCIALLY TIED BY</small><strong>{patternMedia(current).commercial?.brand}</strong><span>{patternMedia(current).commercial?.title}</span></div><a className="secondary" href={safeHttp(patternMedia(current).commercial?.url)} target="_blank" rel="noreferrer">View fly <ExternalLink size={15}/></a></div>}
    {needsRecipe(current)?<div className="detail-section"><strong className="needs-recipe">Needs recipe</strong><p className="detail-info">{current.custom?"Add materials to check what you own and what’s missing.":"A complete materials list hasn’t been added yet."}</p>{current.custom&&<button className="secondary" onClick={()=>edit(current)}><Plus size={16}/> Add recipe</button>}</div>:<div className="detail-section"><div className="section-heading"><h2>Materials</h2><span>{currentReadiness.covered}/{currentReadiness.total} covered</span></div><div className="progress detail-progress"><span style={{width:currentReadiness.total?currentReadiness.covered/currentReadiness.total*100+"%":"0%"}}/></div><div className="recipe-materials">{current.materials.map((m,i)=>{
-    const choices=isHookRequirement(m)?hookChoices(current,m,hookStock):[];
+    const isHook=isHookRequirement(m);
+    const choices=isHook?hookChoices(current,m,hookStock):[];
+    const spec=isHook?getHookSpecs(m):undefined;
     const approvalKey=hookApprovalKey(current,m);
     const approved=state.hookApprovals?.[approvalKey];
     const exact=choices.find(hook=>hook.exact);
     return <div key={i}>
      <label className="recipe-material"><input type="checkbox" checked={state.owned.includes(materialKey(m))} onChange={()=>toggle("owned",materialKey(m))}/><span className="material-role">{m.role}</span><span><strong>{m.item}</strong>{m.variant&&<small>{m.variant}</small>}</span></label>
+     {spec&&<HookSpecsDetails spec={spec}/>}
      {choices.length>0&&<div className="hook-options">
       {exact&&<strong>In inventory · {exact.material.item} {exact.material.variant}</strong>}
       {choices.some(hook=>!hook.exact)&&<><label>Hook substitute
@@ -502,7 +514,17 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
         </option>)}
        </select>
       </label>
-      <small>Choose a substitute after checking shank length, wire weight and bead fit.</small></>}
+      <small>Choose a substitute after checking shank length, wire weight and bead fit.</small>
+      <details className="hook-comparisons">
+       <summary>Compare owned hooks</summary>
+       <ul>{choices.filter(hook=>!hook.exact).map(hook=><li key={hook.key}>
+        <strong>{hook.material.item} {hook.material.variant}</strong>
+        {hook.comparison.shared.length>0&&<span>Matches {hook.comparison.shared.join(", ")}</span>}
+        {hook.comparison.differences.length>0&&<span>Differs in {hook.comparison.differences.join("; ")}</span>}
+        {hook.comparison.unknown>0&&<span>Some recipe hook specs are unverified for this model</span>}
+        {!hook.sizeMatches&&<span>Check size</span>}
+       </li>)}</ul>
+      </details></>}
      </div>}
     </div>;
    })}</div>{currentOptions.length>1&&<button className="secondary color-shopping" onClick={copyColorShopping}><ListChecks size={17}/>{colorShoppingCopied?"Copied!":"Copy missing materials for this color"}</button>}{!current.custom&&<p className="detail-info">{currentColor&&currentColor.kind!=="tutorial"?"Material checklist is for the selected color recipe. The original tutorial gives the tying method.":current.collection==="Devin Olsen"?"Selected materials and suggested hook sizes are bench-friendly equivalents; check the original tutorial for the exact variants and bead fit.":"Materials reflect the linked recipe. Explicit alternates satisfy the same requirement, and optional items do not count as missing. Check the original for substitutions and bead fit."}</p>}</div>}

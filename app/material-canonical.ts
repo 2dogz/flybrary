@@ -41,7 +41,7 @@ const aliases = new Map(Object.entries(aliasGroups).flatMap(([name, names]) => n
 // unspecified models, other brands or a generic hook to a particular numbered hook.
 function hookName(name: string): string | undefined {
   if (/\bor\b|\/|\+|\balternat/i.test(name)) return;
-  const fm = name.match(/^fulling mill\s+(?:fm\s*)?(\d{4,5})(?:\s+.*)?$/i);
+  const fm = name.match(/^(?:fulling mill\s+(?:fm[- ]*)?|fm[- ]*)(\d{4,5})(?:\s+.*)?$/i);
   if (fm) {
     const models: Record<string,string>={"5045":"Jig Force","5125":"Jig Force Short","5130":"Jig Force Long","5140":"Jig Force Straight Point","5027":"Grab Gape Heavy","5050":"Ultimate Dry","5150":"Tactical Shorty","5115":"Heavy Grub","35005":"Heavyweight Champ","35045":"Jig Hook","35050":"Ultimate Dry Fly","35105":"Competition Heavyweight","36040":"Streamer Stripper"};
     return "Fulling Mill " + fm[1] + (models[fm[1]]?" "+models[fm[1]]:"");
