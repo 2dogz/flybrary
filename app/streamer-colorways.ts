@@ -1,5 +1,5 @@
 import type {Material, Pattern} from "./patterns";
-import {materialReadiness} from "./material-requirements";
+import {materialReadiness, type MaterialCoverage} from "./material-requirements";
 
 export type ColorRecipe = {
  id:string;
@@ -21,11 +21,11 @@ export function colorRecipes(p:Pattern):ColorRecipe[]{
 export function applyColor(p:Pattern,recipe?:ColorRecipe):Pattern{
  return recipe?{...p,materials:recipe.materials,colors:recipe.colors}:p;
 }
-export function bestRecipe(p:Pattern,owned:ReadonlySet<string>){
+export function bestRecipe(p:Pattern,owned:ReadonlySet<string>,extra?:MaterialCoverage){
  const options=colorRecipes(p).filter(v=>v.kind!=="suggested");
- let best={recipe:undefined as ColorRecipe|undefined,pattern:p,...materialReadiness(p,owned)};
+ let best={recipe:undefined as ColorRecipe|undefined,pattern:p,...materialReadiness(p,owned,extra)};
  for(const recipe of options){
-  const pattern=applyColor(p,recipe),r=materialReadiness(pattern,owned);
+  const pattern=applyColor(p,recipe),r=materialReadiness(pattern,owned,extra);
   const fraction=r.total?r.covered/r.total:0,oldFraction=best.total?best.covered/best.total:0;
   if(fraction>oldFraction||(fraction===oldFraction&&r.covered>best.covered))best={recipe,pattern,...r};
  }

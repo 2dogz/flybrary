@@ -17,7 +17,7 @@ export function materialType(m:Material):MaterialType{
  if(has(/dubbin\b/))return "Dubbing";
 
  if(has(/resin|cement|super.?glue|adhesive|varnish|solarez|raidzap|tear mender|uv cure|uv finish|uv clear fly finish|marker|sharpie|loon.*(?:finish|glue)|brush.on|head finish|dubbing wax|powder|floatant|tool|scissors|bobbin|bodkin|finisher|comb\/brush|dubbing spinner/ )||/adhesive|finish|marker|tool/.test(role)&&!has(/tinsel|feather|flash|thread|hair|dubbing/))return "Utilities";
- if(has(/\bhooks?\b|daiichi|dai.riki|tiemco|\btmc\b|gamakatsu|hanak|ahrex|partridge.*(?:predator|hook)|fulling mill\s*(?:[0-9]|jig force)|\bmfc\s*70\d{2}|\bumpqua\s*u\d/)||/^(?:front |rear )?hooks?\b/.test(role))return "Hooks";
+ if(has(/\bhooks?\b|daiichi|dai.riki|tiemco|\btmc\b|gamakatsu|hanak|ahrex|partridge.*(?:predator|hook)|fulling mill\s*(?:[0-9]|jig force)|\bmfc\s*7[02]\d{2}|\bkona\s*bc1\b|\bumpqua\s*u\d/)||/^(?:front |rear )?hooks?\b/.test(role))return "Hooks";
  if(has(/\beyes?\b|ballzeyes|dumbbell|fish skull living|jurassic eyes/)||/\beyes?\b/.test(role))return "Eyes";
  if(has(/\bbeads?\b|coneheads?|\bcones?\b|tungsten|weighting wire|lead.free (?:round )?wire|lead wire|\blead shot\b|popper heads|fish skull(?:\s+head)?/)||/^(?:weight|beads?|cone|spacer)(?:\b|\/)/.test(role))return "Beads & weights";
  if(has(/body quill|perdigon body quill|stretch floss|\bchenille\b|\bfritz\b|\bestaz\b|micro tubing|scud back/))return "Chenille & body materials";

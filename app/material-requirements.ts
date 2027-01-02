@@ -23,14 +23,16 @@ export function requiredMaterialGroups(p: Pattern): Material[][] {
   }
   return groups;
 }
-export function materialReadiness(p: Pattern, owned: ReadonlySet<string>) {
+export type MaterialCoverage = (pattern: Pattern, material: Material) => boolean;
+
+export function materialReadiness(p: Pattern, owned: ReadonlySet<string>, extra?: MaterialCoverage) {
   const groups = requiredMaterialGroups(p);
-  return {total: groups.length, covered: groups.filter(g => g.some(m => owned.has(materialKey(m)))).length};
+  return {total: groups.length, covered: groups.filter(g => g.some(m => owned.has(materialKey(m)) || extra?.(p, m))).length};
 }
-export function missingPrimaryKeys(patterns: Pattern[], owned: ReadonlySet<string>) {
+export function missingPrimaryKeys(patterns: Pattern[], owned: ReadonlySet<string>, extra?: MaterialCoverage) {
   const keys = new Set<string>();
   for (const p of patterns) for (const g of requiredMaterialGroups(p)) {
-    if (!g.some(m => owned.has(materialKey(m)))) keys.add(materialKey(g[0]));
+    if (!g.some(m => owned.has(materialKey(m)) || extra?.(p, m))) keys.add(materialKey(g[0]));
   }
   return keys;
 }

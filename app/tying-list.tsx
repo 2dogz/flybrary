@@ -47,13 +47,14 @@ function PatternThumbnail({ src }: { src: string }) {
   </span>;
 }
 
-export function TyingList({ tasks, patterns, openRecipe, onToggle, onRemove, storageError }: {
+export function TyingList({ tasks, patterns, openRecipe, onToggle, onRemove, storageError, hookStatus }: {
   tasks: TyingTask[];
   patterns: Pattern[];
   openRecipe: (id: string) => void;
   onToggle: (id: string) => void;
   onRemove: (id: string) => void;
   storageError: boolean;
+  hookStatus?: (pattern: Pattern) => string | undefined;
 }) {
   const names = new Map(patterns.map(pattern => [pattern.id, pattern]));
   const remaining = tasks.filter(task => !task.done).length;
@@ -66,12 +67,13 @@ export function TyingList({ tasks, patterns, openRecipe, onToggle, onRemove, sto
         {[...tasks].sort((a, b) => Number(a.done) - Number(b.done)).map(task => {
           const pattern = names.get(task.patternId);
           const name = pattern?.name ?? "Unavailable pattern";
+          const status = pattern && hookStatus?.(pattern);
           const photo = pattern ? safeHttp(patternMedia(pattern).image) : "";
           return <li key={task.patternId} className={task.done ? "tying-task-done" : undefined}>
             <input type="checkbox" checked={task.done} aria-label={`Mark ${name} ${task.done ? "to tie" : "done"}`}
               onChange={() => onToggle(task.patternId)} />
             <button type="button" className="tying-task-name" disabled={!pattern}
-              onClick={() => openRecipe(task.patternId)}><PatternThumbnail key={photo} src={photo} /><span>{name}</span></button>
+              onClick={() => openRecipe(task.patternId)}><PatternThumbnail key={photo} src={photo} /><span><span>{name}</span>{status && <small className="tying-hook-status">{status}</small>}</span></button>
             <button type="button" className="secondary" aria-label={`Remove ${name} from tying list`}
               onClick={() => onRemove(task.patternId)}>Remove</button>
           </li>;
