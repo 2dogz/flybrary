@@ -42,14 +42,18 @@ export function validState(v:unknown):v is State{
  return (s.stock===undefined||validStock(s.stock))&&[s.favorites,s.tied,s.owned,s.hidden].every(x=>Array.isArray(x)&&x.every(y=>typeof y==="string"))&&!!s.notes&&typeof s.notes==="object"&&!Array.isArray(s.notes)&&Object.values(s.notes).every(x=>typeof x==="string")&&Array.isArray(s.custom)&&s.custom.every(p=>p&&["id","name","collection","category","summary","source","size"].every(k=>typeof p[k as keyof Pattern]==="string")&&Array.isArray(p.materials)&&p.materials.every(m=>m&&typeof m.item==="string"&&typeof m.role==="string"&&typeof m.variant==="string")&&Array.isArray(p.steps)&&p.steps.every(x=>typeof x==="string")&&Array.isArray(p.colors));
 }
 function Swatches({p}:{p:Pattern}){return <div className="swatches" aria-label="Pattern palette">{p.colors.slice(0,3).map((c,i)=><span key={i} style={{backgroundColor:c}}/>)}</div>}
+const attractorTilePhoto:PatternImage = {
+ image:"https://tacticalflyfisher.com/cdn/shop/products/img_proxy_aacbd57f-11d5-4537-bd86-731ce7f164bc.jpg?v=1680668263&width=1646",
+ label:"Attractor fly",
+};
 function PatternPhoto({p,detail=false,photo}:{p:Pattern;detail?:boolean;photo?:PatternImage}){
  const media=patternMedia(p); const [failed,setFailed]=useState(false);
  const image=photo?.image??media.image;
- const label=photo?.imageLabel??media.imageLabel;
+ const label=photo?photo.imageLabel:media.imageLabel;
  useEffect(()=>setFailed(false),[p.id,image]);
  const src=safeHttp(image);
  return <div className={`pattern-photo ${detail?"detail-photo":""} ${!src||failed?"no-photo":""}`}>
-  {src&&!failed?<img src={src} alt={label==="Tutorial thumbnail"?`${p.name} tying tutorial thumbnail`:photo?.label?`${p.name} — ${photo.label}`:`${p.name} fly pattern`} loading={detail?"eager":"lazy"} referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>:<div className="photo-placeholder"><ImageIcon size={26} strokeWidth={1.5}/><span>Photo not verified</span></div>}
+  {src&&!failed?<img src={src} alt={label==="Tutorial thumbnail"?`${p.name} tying tutorial thumbnail`:photo?.label?(detail?`${p.name} — ${photo.label}`:photo.label):`${p.name} fly pattern`} loading={detail?"eager":"lazy"} referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>:<div className="photo-placeholder"><ImageIcon size={26} strokeWidth={1.5}/><span>Photo not verified</span></div>}
   {src&&!failed&&label==="Tutorial thumbnail"&&<span className="photo-type"><Play size={11}/> Tutorial thumbnail</span>}
  </div>
 }
@@ -363,7 +367,7 @@ function App({initialUser,storage,catalogStorage,...account}:AppProps){
       </div>
       {featured[0]&&<button className="hero-feature" onClick={()=>openRecipe(featured[0].id)}><PatternPhoto p={featured[0]}/><div className="hero-feature-caption"><div><small>FEATURED PATTERN</small><strong>{featured[0].name}</strong><span>{featured[0].collection}</span></div><ChevronRight size={22}/></div></button>}
      </section>
-     <section className="home-section"><div className="section-header"><div><h2>Browse by fly type</h2><p>Find a pattern for the way you fish.</p></div><button className="subtle" onClick={()=>navigate("recipes")}>All patterns <ChevronRight size={16}/></button></div><div className="type-tiles">{typeCounts.map(({category:type,patterns:items},i)=>{const sample=(type==="Streamer"?items.find(p=>p.id==="kelly-sex-dungeon"&&patternMedia(p).image):undefined)||items.find(p=>patternMedia(p).commercial&&patternMedia(p).image)||items.find(p=>patternMedia(p).image&&patternMedia(p).imageLabel!=="Tutorial thumbnail")||items.find(p=>patternMedia(p).image)||items[0];return <button className="type-tile" key={type} onClick={()=>navigate("recipes","All collections",type)}><PatternPhoto p={sample}/><div><strong>{plural(type)}</strong><span>{items.length} {items.length===1?"pattern":"patterns"}</span></div><ChevronRight size={17}/></button>})}</div></section>
+     <section className="home-section"><div className="section-header"><div><h2>Browse by fly type</h2><p>Find a pattern for the way you fish.</p></div><button className="subtle" onClick={()=>navigate("recipes")}>All patterns <ChevronRight size={16}/></button></div><div className="type-tiles">{typeCounts.map(({category:type,patterns:items},i)=>{const sample=(type==="Streamer"?items.find(p=>p.id==="kelly-sex-dungeon"&&patternMedia(p).image):undefined)||items.find(p=>patternMedia(p).commercial&&patternMedia(p).image)||items.find(p=>patternMedia(p).image&&patternMedia(p).imageLabel!=="Tutorial thumbnail")||items.find(p=>patternMedia(p).image)||items[0];return <button className="type-tile" key={type} onClick={()=>navigate("recipes","All collections",type)}><PatternPhoto p={sample} photo={type==="Attractor"?attractorTilePhoto:undefined}/><div><strong>{plural(type)}</strong><span>{items.length} {items.length===1?"pattern":"patterns"}</span></div><ChevronRight size={17}/></button>})}</div></section>
      <section className="home-section"><div className="section-header"><div><h2>Your tying bench</h2><p>Keep your next session organized.</p></div></div><div className="bench-grid">
       <button className="bench-tile" onClick={showReady}><span className="bench-icon"><CircleCheck size={23}/></span><div><strong>{readyPatterns.length}</strong><span>Ready to tie</span><small>{state.owned.length?"All required materials covered":"Add materials to find ready recipes"}</small></div><ChevronRight size={18}/></button>
       <button className="bench-tile" onClick={()=>navigate("favorites")}><span className="bench-icon amber"><Bookmark size={22}/></span><div><strong>{favoritePatterns.length}</strong><span>Favorites</span><small>Patterns you've saved</small></div><ChevronRight size={18}/></button>
